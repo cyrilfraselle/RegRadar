@@ -21,36 +21,39 @@
    ═══════════════════════════════════════════════════════════════ */
 (function () {
   var MENU = [
-    { id: "max", label: "Max", items: [
-      { href: "home.html",                  t: "Briefing",           d: "What is due, waiting, coming up" },
-      { href: "board.html",                 t: "Work board",         d: "Tasks and findings, assigned and tracked" },
-      { href: "workspace.html",             t: "Register",           d: "Obligations, the law, coverage" },
-      { href: "topics.html",                t: "Topics",             d: "Law, AMLA, guidance and your controls by theme" },
-      { href: "workspace.html?view=controls", t: "Controls",         d: "Your controls and their tests" },
-      { href: "policies.html",              t: "Policies",           d: "Versions, sign-off, attestations" },
-      { href: "risk-assessment.html",       t: "Risk",               d: "Business-wide risk assessment" },
-      { href: "customer-risk.html",         t: "Customer risk",      d: "Scoring and onboarding checks", sub: true },
-      { href: "cases.html",                 t: "Cases",              d: "Alerts, case files, reports to the FIU" },
-      { href: "actions.html",               t: "Issues and actions", d: "Findings, remediation, board report" },
-      { href: "impact.html",                t: "Change impact",      d: "What a new rule touches in your firm" },
-      { href: "ask.html",                   t: "Ask the law",        d: "Cited answers, checked against the text" }
-    ]},
+    { id: "max", label: "Max", href: "home.html" },
     { id: "academy", label: "Academy", items: [
       { href: "academy.html",          t: "AMLR path",  d: "Topic by topic: watch, answer, decide" },
       { href: "glossary.html",         t: "Glossary",   d: "AML and KYC terms, plainly" },
       { href: "academy-register.html", t: "Evidence",   d: "Certificates and the team register" }
     ]},
     { id: "regwatch", label: "RegWatch",     href: "regwatch.html" },
-    { id: "calendar", label: "Calendar",     href: "calendar.html" },
     { id: "country",  label: "Country risk", href: "country-risk.html" },
     { id: "law",      label: "Read the law", href: "law.html" }
+  ];
+
+  /* Max is one product with five areas. The top bar opens its home (the
+     briefing); a second bar on every Max page shows the areas and where
+     you are, so the pages read as parts of one tool, not copies. */
+  var MAX_NAV = [
+    { id: "overview", label: "Overview", d: "What is due today and who does what", items: [
+      { href: "home.html", t: "Briefing" }, { href: "board.html", t: "Work board" }, { href: "calendar.html", t: "Deadlines" } ] },
+    { id: "comply", label: "Comply", d: "From the law to your obligations, controls and policies", items: [
+      { href: "workspace.html", t: "Obligations" }, { href: "workspace.html?view=controls", t: "Controls" },
+      { href: "policies.html", t: "Policies" }, { href: "gaps.html", t: "Gaps" }, { href: "topics.html", t: "Topics" } ] },
+    { id: "assess", label: "Assess", d: "Your firm's risks, customers and what new rules change", items: [
+      { href: "risk-assessment.html", t: "Business risk" }, { href: "customer-risk.html", t: "Customer risk" },
+      { href: "impact.html", t: "Change impact" } ] },
+    { id: "act", label: "Act", d: "Fix findings, work alerts and report", items: [
+      { href: "actions.html", t: "Issues and actions" }, { href: "cases.html", t: "Cases" } ] },
+    { id: "ask", label: "Ask", d: "Cited answers from the law", items: [ { href: "ask.html", t: "Ask the law" } ] }
   ];
 
   var GROUP_OF = {
     "home.html": "max", "topics.html": "max", "board.html": "max", "workspace.html": "max", "obligations.html": "max",
     "controls.html": "max", "dashboard.html": "max", "policies.html": "max", "risk-assessment.html": "max",
-    "customer-risk.html": "max", "cases.html": "max", "actions.html": "max", "impact.html": "max", "ask.html": "max",
-    "regwatch.html": "regwatch", "calendar.html": "calendar", "country-risk.html": "country", "law.html": "law",
+    "customer-risk.html": "max", "cases.html": "max", "actions.html": "max", "impact.html": "max", "ask.html": "max", "gaps.html": "max",
+    "regwatch.html": "regwatch", "calendar.html": "max", "country-risk.html": "country", "law.html": "law",
     "glossary.html": "academy", "academy.html": "academy", "academy-register.html": "academy",
     "academy-certificate.html": "academy", "film-follow-the-money.html": "academy", "workstation.html": "academy",
     "ownership.html": "academy", "triage.html": "academy", "casefile.html": "academy", "shift.html": "academy",
@@ -221,7 +224,7 @@
   inner.appendChild(right);
 
   var tryMax = el("a", "rrn-try", "Try Max");
-  tryMax.href = "workspace.html";
+  tryMax.href = "home.html";
   right.appendChild(tryMax);
 
   var menuBtn = el("button", "rrn-ic rrn-menu", ICON.menu);
@@ -249,6 +252,65 @@
     if (open) { closeAll(); open.querySelector("button.rrn-btn").focus(); return; }
     if (bar.classList.contains("mob")) { menuBtn.click(); menuBtn.focus(); }
   });
+
+  /* ── Max: area bar, compact page header, breadcrumb, home hub ── */
+  if (activeGroup === "max") {
+    var area = null;
+    MAX_NAV.forEach(function (g) { g.items.forEach(function (it) { if (!area && isCurrent(it.href)) area = g; }); });
+    var MCSS =
+      ".rrs{position:sticky;top:0;z-index:900;background:var(--rr-bg,#fff);color:var(--rr-text,#10131a);border-bottom:1px solid var(--rr-line,rgba(0,0,0,.12));font:500 13px/1.2 " + FONT + "}" +
+      ".rrs-in{display:flex;align-items:stretch;gap:2px;max-width:1440px;margin:0 auto;padding:0 clamp(16px,3vw,40px);overflow-x:auto;scrollbar-width:thin}" +
+      ".rrs-home{display:flex;align-items:center;font-weight:800;letter-spacing:.02em;padding:0 14px 0 0;margin-right:6px;border-right:1px solid var(--rr-line,rgba(0,0,0,.12));color:inherit;text-decoration:none;white-space:nowrap}" +
+      ".rrs-g{display:flex;align-items:center;gap:0;padding:0 8px;border-right:1px solid var(--rr-line,rgba(0,0,0,.08))}.rrs-g:last-child{border-right:0}" +
+      ".rrs-l{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--rr-text-3,#5b6474);margin-right:6px;white-space:nowrap}" +
+      ".rrs a.rrs-it{display:flex;align-items:center;min-height:44px;padding:0 9px;color:var(--rr-text-2,#3a4250);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent}" +
+      ".rrs a.rrs-it:hover{color:var(--rr-text,#10131a)}" +
+      ".rrs a.rrs-it[aria-current=page]{color:var(--rr-text,#10131a);font-weight:700;border-bottom-color:var(--rr-accent,#2f6bff)}" +
+      ".rrs a:focus-visible{outline:2px solid var(--rr-accent,#2f6bff);outline-offset:-2px}" +
+      "body.rr-max .head.rr-maxhead{background:none;border-image:none;padding:20px 0 14px;margin-bottom:14px;border-bottom:1px solid var(--rr-line,rgba(0,0,0,.1))}" +
+      "body.rr-max .head.rr-maxhead h1{font-size:clamp(24px,2.4vw,30px);line-height:1.15;max-width:none;animation:none}" +
+      "body.rr-max .head.rr-maxhead .lead{font-size:15px;margin-top:6px;animation:none}" +
+      ".rrs-crumb{font-size:12px;font-weight:600;color:var(--rr-text-3,#5b6474);margin-bottom:6px}.rrs-crumb a{color:inherit}" +
+      ".rrs-hub{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 20px}" +
+      ".rrs-card{border:1px solid var(--rr-line,rgba(0,0,0,.12));border-radius:12px;padding:14px;background:var(--rr-surface,#fff)}" +
+      ".rrs-card h2{font-size:15px;margin:0 0 4px}.rrs-card p{font-size:13px;color:var(--rr-text-2,#3a4250);margin:0 0 8px}" +
+      ".rrs-card a{display:inline-flex;align-items:center;min-height:32px;margin-right:10px;font-size:13px;font-weight:600}";
+    var mst = el("style"); mst.textContent = MCSS; document.head.appendChild(mst);
+    var sub = el("nav", "rrs"); sub.setAttribute("aria-label", "Max areas"); sub.setAttribute("data-no-glossary", "");
+    var sin = el("div", "rrs-in"); sub.appendChild(sin);
+    var home = el("a", "rrs-home", "Max"); home.href = "home.html"; sin.appendChild(home);
+    MAX_NAV.forEach(function (g) {
+      var gw = el("div", "rrs-g"); gw.setAttribute("role", "group"); gw.setAttribute("aria-label", g.label);
+      gw.appendChild(el("span", "rrs-l", esc(g.label)));
+      g.items.forEach(function (it) {
+        var a = el("a", "rrs-it", esc(it.t)); a.href = it.href;
+        if (isCurrent(it.href)) a.setAttribute("aria-current", "page");
+        gw.appendChild(a);
+      });
+      sin.appendChild(gw);
+    });
+    document.addEventListener("DOMContentLoaded", function () {
+      document.body.classList.add("rr-max");
+      if (bar.parentNode) bar.parentNode.insertBefore(sub, bar.nextSibling); else document.body.insertBefore(sub, document.body.firstChild);
+      var cur = sub.querySelector("[aria-current=page]"); if (cur && cur.scrollIntoView) { try { sub.querySelector(".rrs-in").scrollLeft = cur.offsetLeft - 80; } catch (e) {} }
+      var head = document.querySelector("main .head") || document.querySelector("header.head");
+      if (!head) return;
+      head.classList.remove("rr-band"); head.classList.add("rr-maxhead");
+      var box = head.firstElementChild && head.firstElementChild.tagName === "DIV" ? head.firstElementChild : head;
+      if (area && page !== "home.html") {
+        var cr = el("p", "rrs-crumb", '<a href="home.html">Max</a> › ' + esc(area.label));
+        box.insertBefore(cr, box.firstChild);
+      }
+      if (page === "home.html") {
+        var hub = el("section", "rrs-hub"); hub.setAttribute("aria-label", "Max areas");
+        MAX_NAV.slice(1).forEach(function (g) {
+          hub.appendChild(el("div", "rrs-card", "<h2>" + esc(g.label) + "</h2><p>" + esc(g.d) + "</p>" +
+            g.items.map(function (it) { return '<a href="' + esc(it.href) + '">' + esc(it.t) + "</a>"; }).join("")));
+        });
+        head.parentNode.insertBefore(hub, head.nextSibling);
+      }
+    });
+  }
 
   // Pages with a light/dark scheme define toggleTheme() later in the
   // document; offer it in the bar once the page has loaded.
