@@ -30,15 +30,9 @@ const ENFORCE_GATE=false;
 const MODULES=[
  {id:'learn',      n:'Learn', no:'00', file:'academy.html', needs:0, noTick:true,
   label:'Learning path', tag:'Nine short modules: explainer, risks, questions and the law.'},
- {id:'laundromat', n:'Laundromat', no:'01', file:'laundromat.html',
-  label:'The launderer', needs:0,
-  tag:'Play the adversary: thirteen typologies, eight jurisdictions.'},
  {id:'ownership',  n:'Ownership', no:'02', file:'ownership.html',
   label:'Ownership structures', needs:0,
   tag:'Read an ownership chart and designate the beneficial owners.'},
- {id:'desk',       n:'The Desk', no:'03', file:'desk.html',
-  label:'Alerts and investigations', needs:0,
-  tag:'One day: alerts, and hours you don’t get back.'},
 ];
 
 const RANKS=[
