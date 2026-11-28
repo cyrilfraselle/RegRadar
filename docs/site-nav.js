@@ -40,7 +40,7 @@
       { href: "home.html", t: "Briefing" }, { href: "board.html", t: "Work board" }, { href: "calendar.html", t: "Deadlines" } ] },
     { id: "comply", label: "Comply", d: "From the law to your obligations, controls and policies", items: [
       { href: "workspace.html", t: "Obligations" }, { href: "workspace.html?view=controls", t: "Controls" },
-      { href: "policies.html", t: "Policies" }, { href: "gaps.html", t: "Gaps" }, { href: "topics.html", t: "Topics" } ] },
+      { href: "policies.html", t: "Policies" }, { href: "policy-map.html", t: "Map a policy" }, { href: "gaps.html", t: "Gaps" }, { href: "topics.html", t: "Topics" } ] },
     { id: "assess", label: "Assess", d: "Your firm's risks, customers and what new rules change", items: [
       { href: "risk-assessment.html", t: "Business risk" }, { href: "customer-risk.html", t: "Customer risk" },
       { href: "impact.html", t: "Change impact" } ] },
@@ -52,7 +52,7 @@
   var GROUP_OF = {
     "home.html": "max", "topics.html": "max", "board.html": "max", "workspace.html": "max", "obligations.html": "max",
     "controls.html": "max", "dashboard.html": "max", "policies.html": "max", "risk-assessment.html": "max",
-    "customer-risk.html": "max", "cases.html": "max", "actions.html": "max", "impact.html": "max", "ask.html": "max", "gaps.html": "max",
+    "customer-risk.html": "max", "cases.html": "max", "actions.html": "max", "impact.html": "max", "ask.html": "max", "gaps.html": "max", "policy-map.html": "max",
     "regwatch.html": "regwatch", "calendar.html": "max", "country-risk.html": "country", "law.html": "law",
     "glossary.html": "academy", "academy.html": "academy", "academy-register.html": "academy",
     "academy-certificate.html": "academy", "film-follow-the-money.html": "academy", "workstation.html": "academy",
