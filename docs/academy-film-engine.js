@@ -685,7 +685,8 @@ var Voice = { on: false, voice: null, speaking: false, idx: -1,
   say: function (text, lang) {
     var self = this; window.speechSynthesis.cancel();
     if (!text) { self.speaking = false; return; }
-    var u = new SpeechSynthesisUtterance(text); u.lang = lang === 'en' ? 'en-GB' : lang; u.rate = 1; u.pitch = 1;
+    var u = new SpeechSynthesisUtterance(text);
+    u.onstart = function () { if (self.guard && !self.guard()) window.speechSynthesis.cancel(); }; u.lang = lang === 'en' ? 'en-GB' : lang; u.rate = 1; u.pitch = 1;
     if (self.voice) u.voice = self.voice;
     // Safety net: if the browser never reports the end (or never speaks), stop waiting after
     // a generous estimate of the sentence's length so the film cannot freeze.
@@ -778,6 +779,7 @@ function mount(root, D) {
   function fireSounds(a, b) { if (!Snd.on) return; for (var i = 0; i < EV.length; i++) { var e = EV[i]; if (e.t > a && e.t <= b && b - e.t < .15) Snd.play(e.k, e.i || i); } }
   function capAt(t) { var k = 0; for (var j = 0; j < D.captions.length; j++) if (t >= D.captions[j].t0) k = j; return k; }
   function loop(now) {
+    if (!root.isConnected) { playing = false; Voice.stop(); return; }   // player removed (e.g. the Academy moved on): silence, stop the loop
     if (playing) {
       var dt = Math.min(.1, (now - last) / 1000), prev = T, nT = Math.min(DUR, T + dt);
       if (Voice.on) {
@@ -811,6 +813,7 @@ function mount(root, D) {
     else { Snd.on = false; if (Snd.ac) Snd.ac.suspend(); }
     bSound.setAttribute('aria-pressed', Snd.on ? 'true' : 'false'); q('.slab').textContent = Snd.on ? 'Effects off' : 'Effects on';
   });
+  Voice.guard = function () { return root.isConnected && playing && !document.hidden; };
   if (!Voice.ok) bVoice.hidden = true;
   else {
     Voice.pick('en'); if (window.speechSynthesis.onvoiceschanged !== undefined) window.speechSynthesis.addEventListener('voiceschanged', function () { Voice.pick('en'); });
@@ -818,7 +821,11 @@ function mount(root, D) {
       Voice.on = !Voice.on; Voice.stop();
       bVoice.setAttribute('aria-pressed', Voice.on ? 'true' : 'false'); q('.vlab').textContent = Voice.on ? 'Voice off' : 'Voice on';
     });
-    window.addEventListener('pagehide', function () { Voice.stop(); });
+    // Never speak where the viewer is not looking: stop on page hide, tab switch,
+    // or when the player scrolls out of view; the viewer presses Play to resume.
+    window.addEventListener('pagehide', function () { pause(); });
+    document.addEventListener('visibilitychange', function () { if (document.hidden && playing) pause(); });
+    if (window.IntersectionObserver) new IntersectionObserver(function (es) { es.forEach(function (e) { if (!e.isIntersecting && playing && Voice.on) pause(); }); }, { threshold: 0.25 }).observe(stage);
   }
   document.addEventListener('keydown', function (e) {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
