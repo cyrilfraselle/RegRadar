@@ -127,5 +127,36 @@
     });
   }
 
-  return { build: build, filter: filter, WEIGHTS: WEIGHTS, TAGMAP: TAGMAP };
+  /* Guidance related to one obligation: documents filed under a sub-theme of topics.json that
+     lists the obligation (strong), else documents of the obligation's theme (weaker). Only AML
+     publishers and curated texts; no news, no sanctions-list acts. */
+  var AML_PUBLISHERS = { 'AMLA': 1, 'EBA': 1, 'NBB': 1, 'FSMA': 1, 'FATF': 1, 'Wolfsberg Group': 1, 'CTIF-CFI': 1, 'European Commission (DG FISMA)': 1 };
+  var THEME_OF_TOPIC = { 'Governance': 'gov', 'CDD': 'cdd', 'UBO': 'bo', 'Transaction Monitoring': 'cdd', 'EDD': 'cdd', 'PEP': 'pep', 'STR/SAR': 'str', 'Training': 'train' };
+  function related(lib, topics, ob, n) {
+    if (typeof ob === 'string') ob = { id: ob };
+    var subs = [], themes = [];
+    ((topics && topics.topics) || []).forEach(function (t) { (t.children || []).forEach(function (c) {
+      if ((c.obligations || []).indexOf(ob.id) >= 0) { subs.push(c.id); if (themes.indexOf(t.id) < 0) themes.push(t.id); }
+    }); });
+    if (THEME_OF_TOPIC[ob.topic] && themes.indexOf(THEME_OF_TOPIC[ob.topic]) < 0) themes.push(THEME_OF_TOPIC[ob.topic]);
+    if (!subs.length && !themes.length) return [];
+    var own = THEME_OF_TOPIC[ob.topic] || '', obWords = {};
+    words((ob.what || '') + ' ' + (ob.sub_requirements || []).join(' ')).forEach(function (w) { if (w.length >= 7) obWords[w.slice(0, 7)] = 1; });   // 7-letter stems: 'outsource' meets 'outsourcing'
+    var scored = lib.docs.filter(function (d) {
+      if (d.kind === 'News and communications') return false;
+      if (d.origin !== 'Curated' && !AML_PUBLISHERS[d.publisher]) return false;
+      if (d.themes.length === 1 && d.themes[0] === 'sanctions' && themes.indexOf('sanctions') < 0) return false;
+      return true;
+    }).map(function (d) {
+      var s = d.subtopics.some(function (x) { return subs.indexOf(x) >= 0; }) ? 2 : (d.themes.some(function (x) { return themes.indexOf(x) >= 0; }) ? 1 : 0);
+      if (s && own && d.themes.indexOf(own) >= 0) s += 1;                 // filed under the obligation's own theme
+      var shared = words(d.title).filter(function (w) { return w.length >= 7 && obWords[w.slice(0, 7)]; }).length;   // e.g. 'outsourcing'
+      if (s) s += Math.min(1.5, shared * 0.75); else if (shared >= 1) s = 1 + Math.min(1.5, shared * 0.75);   // same subject in the title, other theme
+      return { d: d, s: s };
+    }).filter(function (x) { return x.s > 0; });
+    scored.sort(function (a, b) { return (b.s - a.s) || (RANK[a.d.weight] - RANK[b.d.weight]) || ((a.d.origin === 'Curated' ? 0 : 1) - (b.d.origin === 'Curated' ? 0 : 1)); });
+    return scored.slice(0, n || 4).map(function (x) { return x.d; });
+  }
+
+  return { build: build, filter: filter, related: related, WEIGHTS: WEIGHTS, TAGMAP: TAGMAP };
 });

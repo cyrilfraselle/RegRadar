@@ -53,5 +53,26 @@ test('search: words and references', () => {
 test('theme filter returns only that theme', () => {
   const s = L.filter(lib, { theme: 'third' }); assert.ok(s.length > 0); assert.ok(s.every((d) => d.themes.includes('third')));
 });
+const OBL = require(path.join(root, 'docs', 'data', 'obligations.json')).obligations;
+const ob = (id) => OBL.find((o) => o.id === id);
+test('related reading: PEP duty points to the NBB PEP page; monitoring to the AMLA monitoring guidelines', () => {
+  assert.match(L.related(lib, topics, ob('AMLR-art42'), 3)[0].title, /Politically exposed/);
+  assert.match(L.related(lib, topics, ob('AMLR-art26'), 3)[0].title, /ongoing monitoring/i);
+});
+test('related reading never offers news or sanctions-list acts for a non-sanctions duty', () => {
+  for (const o of OBL) for (const d of L.related(lib, topics, o, 4)) {
+    assert.notEqual(d.kind, 'News and communications', o.id);
+    assert.ok(!(d.themes.length === 1 && d.themes[0] === 'sanctions' && d.origin !== 'Curated'), `${o.id}: ${d.title}`);
+  }
+});
+const G = require(path.join(root, 'docs', 'data', 'guidance-index.json'));
+test('guidance index: full text only from publishers that allow reuse (AMLA, EBA, Commission)', () => {
+  const allowed = new Set(['AMLA', 'EBA', 'European Commission (DG FISMA)']);
+  const text = G.passages.filter((p) => p.mode === 'text');
+  assert.ok(text.length > 100);
+  for (const p of text) assert.ok(allowed.has(p.name), `full text from ${p.name}: ${p.title}`);
+  assert.ok(G.passages.some((p) => p.name === 'Wolfsberg Group' && p.mode === 'summary'));
+  assert.ok(G.passages.some((p) => p.name === 'NBB' && p.mode === 'title'));
+});
 console.log(`\n${n - failed}/${n} passed`);
 process.exit(failed ? 1 : 0);
