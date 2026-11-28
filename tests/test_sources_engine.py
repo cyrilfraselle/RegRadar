@@ -218,6 +218,18 @@ class RankTest(unittest.TestCase):
         self.assertGreater(classify.rank(weak, "2026-11-14"), classify.rank(news, "2026-11-14"))
         self.assertEqual(classify.tier(news), "info")
 
+    def test_relevance_rules_2026_11_28(self):
+        from regwatch_sources.tagging import Tagger
+        day = "2026-11-28"
+        sanc = {"is_news": False, "in_scope": True, "type": "legislation", "status": "in force", "topics": ["sanctions"], "date": day}
+        amla = {"is_news": False, "in_scope": True, "type": "consultation", "status": "open", "topics": ["cdd"], "date": "2026-11-14"}
+        self.assertGreater(classify.rank(amla, day), classify.rank(sanc, day), "a sanctions-list act must not bury AML texts")
+        dated = {"is_news": False, "in_scope": True, "type": "guideline", "status": "final", "topics": ["cdd"], "date": day}
+        self.assertGreater(classify.rank(dated, day), classify.rank(dict(dated, date_missing=True), day), "an undated page never ranks as fresh")
+        t = Tagger()
+        self.assertNotIn("sanctions", t.tag("Council Decision (CFSP) 2026/2600 amending Decision (CFSP) 2021/1143 on a European Union Military Assistance Mission in Mozambique"))
+        self.assertIn("sanctions", t.tag("Council Decision (CFSP) 2026/2622 amending Decision 2014/512/CFSP concerning restrictive measures"))
+
     def test_text_deadlines(self):
         secs = [{"paras": [{"text": "The consultation runs until 8 May 2026. Other text.", "loc": "p. 1, para 1"}]}]
         d = classify.text_deadlines(secs)
