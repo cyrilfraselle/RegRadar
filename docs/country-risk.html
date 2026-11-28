@@ -384,6 +384,10 @@ function tierOf(c){
   const s=score(c);
   if(s==null)return{tier:"nodata",label:"No data",reasons:[]};
   const lo=+document.getElementById('thrLow').value,hi=+document.getElementById('thrHigh').value;
+  /* Legal floor, not a weight: a country on the EU list of high-risk third
+     countries requires enhanced due diligence (AMLR Art. 29(4)), so a low
+     average on the other indicators can never rate it below High. */
+  if(c.indicators.eu_hrtc&&s<hi)return{tier:"high",label:"High",reasons:[],floor:"EU high-risk third country: enhanced due diligence required (AMLR Art. 29(4)), whatever the score"};
   return{tier:s<lo?"low":s<hi?"med":"high",label:s<lo?"Low":s<hi?"Medium":"High",reasons:[]};
 }
 function divergence(c){
@@ -644,7 +648,7 @@ function openCountry(code){
     verdict=`<b style="color:${col}">Prohibited</b> — triggered by your appetite rules:<br>${t.reasons.map(r=>'· '+r).join('<br>')}`;
   }else{
     const top=cb.slice(0,3).map(x=>`${x.label} (${x.value.toFixed(1)} × ${x.weight}% = ${x.points.toFixed(2)})`).join('<br>· ');
-    verdict=s==null?`<b style="color:${col}">No data</b> — no measured indicator for this country yet. It is shown for completeness and excluded from scoring.`:`<b style="color:${col}">${t.label}</b> — score <b>${s.toFixed(2)}</b>. Largest drivers:<br>· ${top}`;
+    verdict=s==null?`<b style="color:${col}">No data</b> — no measured indicator for this country yet. It is shown for completeness and excluded from scoring.`:`<b style="color:${col}">${t.label}</b> — score <b>${s.toFixed(2)}</b>.${t.floor?` <b>Raised to High by a legal floor:</b> ${t.floor}.`:''} Largest drivers:<br>· ${top}`;
   }
   const reg=c.regulator||{};
   const stale=staleFeeds();
@@ -703,7 +707,7 @@ function closeDrawer(){
 function expRows(){
   return rows().map(x=>({
     Country:x.c.name,Region:x.c.region,Score:x.s==null?null:+x.s.toFixed(2),Rating:x.t.label,
-    "Prohibition trigger":x.t.reasons.join('; '),
+    "Prohibition trigger":x.t.reasons.join('; '),"Legal floor":x.t.floor||'',
     FATF:x.c.indicators.fatf==='black'?'Blacklist':x.c.indicators.fatf==='grey'?'Greylist':'Not listed',
     "EU high-risk":x.c.indicators.eu_hrtc?'Yes':'No',
     CPI:x.c.indicators.cpi,Criminality:x.c.indicators.criminality,
