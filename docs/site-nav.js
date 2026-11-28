@@ -28,6 +28,7 @@
       { href: "academy-register.html", t: "Evidence",   d: "Certificates and the team register" }
     ]},
     { id: "regwatch", label: "RegWatch",     href: "regwatch.html" },
+    { id: "library",  label: "Library",      href: "library.html" },
     { id: "country",  label: "Country risk", href: "country-risk.html" },
     { id: "law",      label: "Read the law", href: "law.html" }
   ];
@@ -53,7 +54,7 @@
     "home.html": "max", "topics.html": "max", "board.html": "max", "workspace.html": "max", "obligations.html": "max",
     "controls.html": "max", "dashboard.html": "max", "policies.html": "max", "risk-assessment.html": "max",
     "customer-risk.html": "max", "cases.html": "max", "actions.html": "max", "impact.html": "max", "ask.html": "max", "gaps.html": "max", "policy-map.html": "max",
-    "regwatch.html": "regwatch", "calendar.html": "max", "country-risk.html": "country", "law.html": "law",
+    "regwatch.html": "regwatch", "library.html": "library", "calendar.html": "max", "country-risk.html": "country", "law.html": "law",
     "glossary.html": "academy", "academy.html": "academy", "academy-register.html": "academy",
     "academy-certificate.html": "academy", "film-follow-the-money.html": "academy", "workstation.html": "academy",
     "ownership.html": "academy", "triage.html": "academy", "casefile.html": "academy", "shift.html": "academy",
