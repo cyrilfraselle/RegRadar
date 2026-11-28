@@ -136,7 +136,7 @@
         .sort(function (x, y) { return (x.isNews - y.isNews); });
       return {
         id: L.id || ('card-' + i), docId: L.doc_id || '', title: head.title, url: L.url || '',
-        date: day(L.date), firstSeen: L.first_seen || '', authority: news ? head.authority : a.name,
+        date: day(L.date), dateMissing: !!L.date_missing, firstSeen: L.first_seen || '', authority: news ? head.authority : a.name,
         authKey: news ? '' : a.key, jur: a.jur, type: type, status: news ? 'info' : status(L.status, type, L.title, L.source),
         statusRaw: L.status || '', topics: (L.topics || []).slice(), themes: [], isNews: news,
         also: also, rank: +c.rank || +L.rank || 0, tier: c.tier || L.tier || 'info', origin: L.origin || 'engine',
@@ -210,7 +210,7 @@
         it.change = e.change || it.change;
         var last = (e.history || []).filter(function (h) { return h.change === 'changed'; }).pop();
         if (last) it.changedAt = last.at;
-        if (!e.date) it.dateMissing = true;
+        if (!e.date || it.dateMissing) it.dateMissing = true;
       }
       var p = P[it.docId] || P[it.id];
       if (p) { it.whatChanged = p.what_changed.summary || ''; it.change = 'changed'; it.changedAt = it.changedAt || p.created; }

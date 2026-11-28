@@ -1,7 +1,8 @@
 -- ═══════════════════════════════════════════════════════════════
 -- RegRadar data spine: portable PostgreSQL schema, version 1
 --
--- Status: DESIGN, NOT DEPLOYED. The prototype stores the spine in the
+-- Status: TESTED ON A REAL POSTGRES ENGINE (tests/spine-db.test.mjs, PGlite),
+-- NOT HOSTED. The prototype stores the spine in the
 -- browser (docs/rr-core.js, localStorage adapter). This file is what the
 -- Postgres adapter will run against once the owner chooses a host and an
 -- EU region (decisions/002-free-prototype-stack.md).
@@ -147,20 +148,20 @@ ALTER TABLE rr_link   ENABLE ROW LEVEL SECURITY;
 ALTER TABLE rr_event  ENABLE ROW LEVEL SECURITY;
 
 DROP POLICY IF EXISTS rr_config_org ON rr_config;
-CREATE POLICY rr_config_org ON rr_config USING (org_id = current_setting('app.org_id', true)::uuid)
-  WITH CHECK (org_id = current_setting('app.org_id', true)::uuid);
+CREATE POLICY rr_config_org ON rr_config USING (org_id = NULLIF(current_setting('app.org_id', true), '')::uuid)
+  WITH CHECK (org_id = NULLIF(current_setting('app.org_id', true), '')::uuid);
 DROP POLICY IF EXISTS rr_meta_org ON rr_meta;
-CREATE POLICY rr_meta_org ON rr_meta USING (org_id = current_setting('app.org_id', true)::uuid)
-  WITH CHECK (org_id = current_setting('app.org_id', true)::uuid);
+CREATE POLICY rr_meta_org ON rr_meta USING (org_id = NULLIF(current_setting('app.org_id', true), '')::uuid)
+  WITH CHECK (org_id = NULLIF(current_setting('app.org_id', true), '')::uuid);
 DROP POLICY IF EXISTS rr_entity_org ON rr_entity;
-CREATE POLICY rr_entity_org ON rr_entity USING (org_id = current_setting('app.org_id', true)::uuid)
-  WITH CHECK (org_id = current_setting('app.org_id', true)::uuid);
+CREATE POLICY rr_entity_org ON rr_entity USING (org_id = NULLIF(current_setting('app.org_id', true), '')::uuid)
+  WITH CHECK (org_id = NULLIF(current_setting('app.org_id', true), '')::uuid);
 DROP POLICY IF EXISTS rr_link_org ON rr_link;
-CREATE POLICY rr_link_org ON rr_link USING (org_id = current_setting('app.org_id', true)::uuid)
-  WITH CHECK (org_id = current_setting('app.org_id', true)::uuid);
+CREATE POLICY rr_link_org ON rr_link USING (org_id = NULLIF(current_setting('app.org_id', true), '')::uuid)
+  WITH CHECK (org_id = NULLIF(current_setting('app.org_id', true), '')::uuid);
 DROP POLICY IF EXISTS rr_event_org ON rr_event;
-CREATE POLICY rr_event_org ON rr_event USING (org_id = current_setting('app.org_id', true)::uuid)
-  WITH CHECK (org_id = current_setting('app.org_id', true)::uuid);
+CREATE POLICY rr_event_org ON rr_event USING (org_id = NULLIF(current_setting('app.org_id', true), '')::uuid)
+  WITH CHECK (org_id = NULLIF(current_setting('app.org_id', true), '')::uuid);
 
 -- The API connects as rr_app (create the role once, outside this file, with a
 -- password from the host's secret store; never in the repo):

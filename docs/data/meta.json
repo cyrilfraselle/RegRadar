@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-23T17:17:18.152430",
+  "last_updated": "2026-11-28T14:58:30.342945",
   "last_run_counts": {
-    "total": 10,
-    "critical": 7,
-    "important": 3,
+    "total": 1,
+    "critical": 0,
+    "important": 1,
     "info": 0
   },
-  "archive_size": 803,
+  "archive_size": 834,
   "exec_summary": "",
   "timeline": [
     {
@@ -16,7 +16,7 @@
       "type": "report",
       "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114",
       "basis": "MiCA Art. 140(1)",
-      "days_away": 219
+      "days_away": 214
     },
     {
       "date": "2027-07-10",
@@ -25,7 +25,7 @@
       "type": "application",
       "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1624",
       "basis": "AMLR Art. 90 and Art. 32(1)",
-      "days_away": 229
+      "days_away": 224
     },
     {
       "date": "2027-07-10",
@@ -34,45 +34,45 @@
       "type": "deadline",
       "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1640",
       "basis": "AMLD6 Art. 78(1)",
-      "days_away": 229
+      "days_away": 224
     }
   ],
   "trends": [
     {
-      "theme": "AML/CFT",
-      "this_week": 6,
-      "avg": 3.1,
-      "pct": 91,
+      "theme": "DORA",
+      "this_week": 2,
+      "avg": 1.0,
+      "pct": 100,
       "arrow": "▲",
       "label": "RISING",
       "color": "#B91C1C",
-      "spark": "▂▆▆▃▃▁▃█",
+      "spark": "▁▁▁▁▁▁▁█",
       "values": [
-        2,
-        5,
-        5,
-        3,
-        3,
         1,
-        3,
-        6
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
       ],
       "weeks": 8
     },
     {
-      "theme": "Sanctions",
+      "theme": "Payments",
       "this_week": 2,
-      "avg": 1.4,
-      "pct": 40,
+      "avg": 1.1,
+      "pct": 75,
       "arrow": "▲",
       "label": "RISING",
       "color": "#B91C1C",
-      "spark": "▁▁▁█▁▁▄▄",
+      "spark": "▁▁▁▁▁▁██",
       "values": [
         1,
         1,
         1,
-        3,
+        1,
         1,
         1,
         2,
@@ -81,14 +81,138 @@
       "weeks": 8
     },
     {
-      "theme": "Solvency/Insurance",
+      "theme": "MiCA/Crypto",
       "this_week": 2,
-      "avg": 1.9,
-      "pct": 8,
+      "avg": 1.7,
+      "pct": 17,
       "arrow": "▬",
       "label": "STABLE",
       "color": "#6B7280",
-      "spark": "▅▃▁▁▁█▁▃",
+      "spark": "███▁█▁██",
+      "values": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "weeks": 8
+    },
+    {
+      "theme": "Retail Investment",
+      "this_week": 1,
+      "avg": 1.0,
+      "pct": 0,
+      "arrow": "▬",
+      "label": "STABLE",
+      "color": "#6B7280",
+      "spark": "▁▁▁▁▁▁",
+      "values": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "weeks": 6
+    },
+    {
+      "theme": "Enforcement/Fines",
+      "this_week": 1,
+      "avg": 1.1,
+      "pct": -12,
+      "arrow": "▬",
+      "label": "STABLE",
+      "color": "#6B7280",
+      "spark": "▁▁█▁▁▁▁▁",
+      "values": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "weeks": 8
+    },
+    {
+      "theme": "Capital/CRR",
+      "this_week": 1,
+      "avg": 1.4,
+      "pct": -30,
+      "arrow": "▼",
+      "label": "COOLING",
+      "color": "#2563EB",
+      "spark": "█▁█▁▁▁█▁",
+      "values": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "weeks": 8
+    },
+    {
+      "theme": "Sanctions",
+      "this_week": 1,
+      "avg": 1.4,
+      "pct": -30,
+      "arrow": "▼",
+      "label": "COOLING",
+      "color": "#2563EB",
+      "spark": "▁▁▁█▁▁▄▁",
+      "values": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        1
+      ],
+      "weeks": 8
+    },
+    {
+      "theme": "AML/CFT",
+      "this_week": 2,
+      "avg": 3.1,
+      "pct": -36,
+      "arrow": "▼",
+      "label": "COOLING",
+      "color": "#2563EB",
+      "spark": "▂██▄▄▁▄▂",
+      "values": [
+        2,
+        5,
+        5,
+        3,
+        3,
+        1,
+        3,
+        2
+      ],
+      "weeks": 8
+    },
+    {
+      "theme": "Solvency/Insurance",
+      "this_week": 1,
+      "avg": 1.9,
+      "pct": -46,
+      "arrow": "▼",
+      "label": "COOLING",
+      "color": "#2563EB",
+      "spark": "▅▃▁▁▁█▁▁",
       "values": [
         3,
         2,
@@ -97,27 +221,6 @@
         1,
         4,
         1,
-        2
-      ],
-      "weeks": 8
-    },
-    {
-      "theme": "MiCA/Crypto",
-      "this_week": 1,
-      "avg": 1.7,
-      "pct": -42,
-      "arrow": "▼",
-      "label": "COOLING",
-      "color": "#2563EB",
-      "spark": "███▁█▁█▁",
-      "values": [
-        2,
-        2,
-        2,
-        1,
-        2,
-        1,
-        2,
         1
       ],
       "weeks": 8
@@ -144,43 +247,22 @@
       "weeks": 8
     },
     {
-      "theme": "Capital/CRR",
-      "this_week": 0,
-      "avg": 1.4,
-      "pct": -100,
+      "theme": "General",
+      "this_week": 1,
+      "avg": 2.1,
+      "pct": -53,
       "arrow": "▼",
       "label": "COOLING",
       "color": "#2563EB",
-      "spark": "██▁█▁▁▁█",
-      "values": [
-        2,
-        2,
-        1,
-        2,
-        1,
-        1,
-        1,
-        2
-      ],
-      "weeks": 8
-    },
-    {
-      "theme": "Enforcement/Fines",
-      "this_week": 0,
-      "avg": 1.1,
-      "pct": -100,
-      "arrow": "▼",
-      "label": "COOLING",
-      "color": "#2563EB",
-      "spark": "▁▁▁█▁▁▁▁",
+      "spark": "▁▁▂▁▁▃█▁",
       "values": [
         1,
         1,
-        1,
         2,
         1,
         1,
-        1,
+        3,
+        6,
         1
       ],
       "weeks": 8
@@ -202,45 +284,6 @@
         1
       ],
       "weeks": 5
-    },
-    {
-      "theme": "Retail Investment",
-      "this_week": 0,
-      "avg": 1.0,
-      "pct": -100,
-      "arrow": "▼",
-      "label": "COOLING",
-      "color": "#2563EB",
-      "spark": "▁▁▁▁▁",
-      "values": [
-        1,
-        1,
-        1,
-        1,
-        1
-      ],
-      "weeks": 5
-    },
-    {
-      "theme": "DORA",
-      "this_week": 0,
-      "avg": 1.0,
-      "pct": -100,
-      "arrow": "▼",
-      "label": "COOLING",
-      "color": "#2563EB",
-      "spark": "▁▁▁▁▁▁▁▁",
-      "values": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1
-      ],
-      "weeks": 8
     },
     {
       "theme": "SFDR/ESG",
@@ -281,27 +324,6 @@
         1,
         1,
         1
-      ],
-      "weeks": 8
-    },
-    {
-      "theme": "General",
-      "this_week": 0,
-      "avg": 1.7,
-      "pct": -100,
-      "arrow": "▼",
-      "label": "COOLING",
-      "color": "#2563EB",
-      "spark": "▃▁▁▂▁▁▃█",
-      "values": [
-        3,
-        1,
-        1,
-        2,
-        1,
-        1,
-        3,
-        6
       ],
       "weeks": 8
     },
@@ -358,27 +380,6 @@
       "weeks": 2
     },
     {
-      "theme": "Payments",
-      "this_week": 0,
-      "avg": 1.0,
-      "pct": -100,
-      "arrow": "▼",
-      "label": "COOLING",
-      "color": "#2563EB",
-      "spark": "▁▁▁▁▁▁▁█",
-      "values": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2
-      ],
-      "weeks": 8
-    },
-    {
       "theme": "FIDA/OpenFinance",
       "this_week": 0,
       "avg": 1.0,
@@ -400,7 +401,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 30,
-      "newest": "2026-11-23T15:18:19",
+      "newest": "2026-11-27T11:58:56",
       "status": "ok"
     },
     {
@@ -408,8 +409,8 @@
       "name": "AMLA — Consultations",
       "country": "EU",
       "kind": "primary",
-      "fetched": 13,
-      "newest": "2026-11-23T14:48:05",
+      "fetched": 18,
+      "newest": "2026-11-26T13:09:31",
       "status": "ok"
     },
     {
@@ -426,35 +427,35 @@
       "name": "BNB / NBB",
       "country": "BE",
       "kind": "primary",
-      "fetched": 0,
-      "newest": null,
-      "status": "error"
+      "fetched": 20,
+      "newest": "2026-11-26T12:56:00",
+      "status": "ok"
     },
     {
       "id": "bnb_publications",
       "name": "BNB / NBB — Publications",
       "country": "BE",
       "kind": "primary",
-      "fetched": 0,
-      "newest": null,
-      "status": "error"
+      "fetched": 20,
+      "newest": "2026-11-27T09:00:00",
+      "status": "ok"
     },
     {
       "id": "bnb_circulaires",
       "name": "BNB — Supervision (circulars, decisions)",
       "country": "BE",
       "kind": "primary",
-      "fetched": 0,
-      "newest": null,
-      "status": "error"
+      "fetched": 10,
+      "newest": "2026-11-18T00:00:00",
+      "status": "ok"
     },
     {
       "id": "eba_rss",
       "name": "EBA",
       "country": "EU",
       "kind": "primary",
-      "fetched": 24,
-      "newest": "2026-11-20T16:00:02",
+      "fetched": 25,
+      "newest": "2026-11-27T16:00:03",
       "status": "ok"
     },
     {
@@ -463,7 +464,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 15,
-      "newest": "2026-11-23T14:30:00",
+      "newest": "2026-11-28T08:00:00",
       "status": "ok"
     },
     {
@@ -490,7 +491,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 30,
-      "newest": "2026-11-22T23:00:00",
+      "newest": "2026-11-23T23:00:00",
       "status": "ok"
     },
     {
@@ -499,7 +500,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 10,
-      "newest": "2026-11-23T17:15:58.986811",
+      "newest": "2026-11-28T14:58:08.827708",
       "status": "ok"
     },
     {
@@ -508,7 +509,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 10,
-      "newest": "2026-11-23T11:51:34",
+      "newest": "2026-11-27T23:00:00",
       "status": "ok"
     },
     {
@@ -517,7 +518,7 @@
       "country": "GLOBAL",
       "kind": "primary",
       "fetched": 10,
-      "newest": "2026-11-23T09:00:00",
+      "newest": "2026-11-25T17:00:00",
       "status": "ok"
     },
     {
@@ -526,7 +527,7 @@
       "country": "BE",
       "kind": "primary",
       "fetched": 30,
-      "newest": "2026-11-23T08:04:55",
+      "newest": "2026-11-27T08:00:00",
       "status": "ok"
     },
     {
@@ -535,7 +536,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 10,
-      "newest": "2026-11-18T08:58:06",
+      "newest": "2026-11-26T07:55:28",
       "status": "ok"
     }
   ]
