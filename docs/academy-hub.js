@@ -162,6 +162,11 @@ function moduleCompleted(t){
 function rxp(k,d){ return ((RMETA.defaults||{}).xp||{})[k]||d; }
 
 /* ── routing ────────────────────────────────────────────────────── */
+/* Silence any film voice before the page content changes (an embedded film's speech can outlive its frame). */
+function stopFilmVoices(){
+  try{ if(window.speechSynthesis) window.speechSynthesis.cancel(); }catch(e){}
+  document.querySelectorAll('iframe.film-frame').forEach(function(f){ try{ var w=f.contentWindow; if(w&&w.speechSynthesis) w.speechSynthesis.cancel(); var b=f.contentDocument&&f.contentDocument.querySelector('.b-play'); if(b&&/pause/i.test(b.getAttribute('aria-label')||'')) b.click(); }catch(e){} });
+}
 function route(){
   var h=location.hash.replace(/^#\/?/,''), p=h.split('/');
   if(p[0]==='m' && BYID[p[1]]){
@@ -730,7 +735,7 @@ APP.addEventListener('change',function(e){
   else QZ.sel=[v];
   var btn=document.querySelector('[data-act="qcheck"]'); if(btn) btn.disabled=!QZ.sel.length;
 });
-window.addEventListener('hashchange',function(){ render(true); });
+window.addEventListener('hashchange',function(){ stopFilmVoices(); render(true); });
 
 /* ── boot ───────────────────────────────────────────────────────── */
 function getJSON(u,opt){ return fetch(u).then(function(r){ if(!r.ok) throw new Error(u+' '+r.status); return r.json(); }).catch(function(e){ if(opt) return null; throw e; }); }
