@@ -532,10 +532,28 @@ class Engine:
     # feed -------------------------------------------------------
     def feed(self):
         items = []
+        topic_scoped = {s["id"] for s in self.sources() if s.get("scope", "all") != "all"}
         for e in self.entries.values():
             if e.get("change") == "withdrawn" or not e.get("in_scope"):
                 continue
-            items.append({"id": e["id"], "title": e["title"], "url": e["url"], "date": (e.get("date") or e["first_seen"])[:10],
+            if e["source"] in topic_scoped:
+                # Topic-filtered sources are re-tagged with today's rules, so a tagging fix
+                # (e.g. CFSP military or diplomatic acts are not sanctions) applies to old entries too.
+                e = dict(e, topics=self.tagger.tag(e["title"] + " " + (e.get("summary") or "")[:400]))
+                if not e["topics"]:
+                    continue
+            d, missing = e.get("date"), not e.get("date")
+            if missing:
+                # A page snapshot (a standing reference page, e.g. the NBB AML guidance chapters) has no
+                # publication date. The day we first read it is not news: show it only once it changes.
+                if (e.get("extra") or {}).get("snapshot"):
+                    changed = [h for h in e.get("history", []) if h.get("change") == "changed"]
+                    if not changed:
+                        continue
+                    d = changed[-1]["at"]
+                else:
+                    d = e["first_seen"]
+            items.append({"id": e["id"], "title": e["title"], "url": e["url"], "date": d[:10], "date_missing": missing,
                           "authority": e["authority"], "source": e["source"], "type": e["type"], "status": e["status"],
                           "topics": e["topics"], "in_scope": True, "is_news": False, "doc_id": e.get("doc_id", ""),
                           "origin": "engine"})

@@ -127,10 +127,16 @@ def rank(item: dict, today: str = None) -> float:
     else:
         band = 2 if item.get("in_scope") else 1
         base = TYPE_WEIGHT.get(item.get("type"), 40) - 15
+        if item.get("topics") == ["sanctions"]:
+            # A sanctions-list amendment matters to screening, not to reading the rules:
+            # rank it with supervisory communications so it never buries AML texts.
+            base = min(base, TYPE_WEIGHT.get("supervisory_communication", 30) - 15)
     st = item.get("status", "")
     if "open" in st or st.startswith("in force") or st.startswith("final") or st.startswith("adopted"):
         base += 5
     base += min(10, 2 * len(item.get("topics", [])))
+    if item.get("date_missing"):
+        base -= 10                                  # the source states no date: never rank it as fresh
     d = (item.get("date") or "")[:10]
     if d:
         try:
