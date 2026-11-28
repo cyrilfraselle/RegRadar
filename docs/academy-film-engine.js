@@ -668,6 +668,35 @@ var Snd = { ac: null, out: null, on: false,
 };
 
 /* =====================================================================
+   Voice (preview): the browser's own speech synthesis reads the captions,
+   which are the signed-off script, so no word is added. Quality depends on
+   the device. A studio recording replaces it once the films are final.
+   ===================================================================== */
+var Voice = { on: false, voice: null, speaking: false, idx: -1,
+  ok: typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined',
+  pick: function (lang) {
+    var vs = window.speechSynthesis.getVoices().filter(function (v) { return v.lang && v.lang.toLowerCase().indexOf(lang) === 0; });
+    // macOS ships novelty voices (Bahh, Boing, Zarvox...): never use them.
+    var silly = /albert|bad news|bahh|bells|boing|bubbles|cellos|deranged|good news|bonnes nouvelles|hysterical|jester|junior|organ|ralph|fred|kathy|superstar|trinoids|whisper|wobble|zarvox|grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley/i;
+    vs = vs.filter(function (v) { return !silly.test(v.name); });
+    var good = /natural|neural|premium|enhanced|google|siri|samantha|daniel|serena|aria|jenny|karen|moira|tessa|kate|oliver/i;
+    this.voice = vs.filter(function (v) { return good.test(v.name); })[0] || vs.filter(function (v) { return v.localService; })[0] || vs[0] || null;
+  },
+  say: function (text, lang) {
+    var self = this; window.speechSynthesis.cancel();
+    if (!text) { self.speaking = false; return; }
+    var u = new SpeechSynthesisUtterance(text); u.lang = lang === 'en' ? 'en-GB' : lang; u.rate = 1; u.pitch = 1;
+    if (self.voice) u.voice = self.voice;
+    // Safety net: if the browser never reports the end (or never speaks), stop waiting after
+    // a generous estimate of the sentence's length so the film cannot freeze.
+    self.speaking = true; self.until = performance.now() + 1500 + text.split(/\s+/).length * 450;
+    u.onend = u.onerror = function () { self.speaking = false; };
+    window.speechSynthesis.speak(u);
+  },
+  stop: function () { if (this.ok) window.speechSynthesis.cancel(); this.speaking = false; this.idx = -1; }
+};
+
+/* =====================================================================
    Player
    ===================================================================== */
 function fmt(s) { s = Math.max(0, Math.floor(s + 1e-6)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
@@ -689,11 +718,12 @@ function mount(root, D) {
     '<div class="row"><button class="pbtn b-play" type="button" aria-label="Play">' + ICON.play + ICON.pause + '</button>' +
     '<button class="pbtn b-replay" type="button" aria-label="Replay from the start">' + ICON.replay + '</button>' +
     '<span class="time" aria-hidden="true"></span><span class="spacer"></span>' +
-    '<button class="pbtn sound" type="button" aria-pressed="false">' + ICON.sound + '<span class="slab">Sound on</span></button></div>' +
+    '<button class="pbtn voice" type="button" aria-pressed="false" title="Read aloud by your browser\'s built-in voice (preview; quality depends on your device)">' + ICON.sound + '<span class="vlab">Voice on</span></button>' +
+    '<button class="pbtn sound" type="button" aria-pressed="false">' + ICON.sound + '<span class="slab">Effects on</span></button></div>' +
     '<nav class="chapters" aria-label="Scenes"></nav>' +
     '<p class="keys"><kbd>Space</kbd> play or pause · <kbd>←</kbd> <kbd>→</kbd> one second · <kbd>Shift</kbd> + arrow five seconds · click the picture to pause</p></div>';
   var q = function (s) { return root.querySelector(s); };
-  var cv = q('canvas'), stage = q('.stage'), range = q('input[type=range]'), bPlay = q('.b-play'), bReplay = q('.b-replay'), bSound = q('.sound'), timeEl = q('.time');
+  var cv = q('canvas'), stage = q('.stage'), range = q('input[type=range]'), bPlay = q('.b-play'), bReplay = q('.b-replay'), bSound = q('.sound'), bVoice = q('.voice'), timeEl = q('.time');
   cv.setAttribute('aria-label', D.alt);
   var T = 0, playing = false, last = 0, dirty = true, wasPlaying = false, scrubbing = false, curCap = -1, curCh = -1;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -746,16 +776,28 @@ function mount(root, D) {
   if (D.end) EV.push({ t: D.end.t0 + .1, k: 'chord' });
   EV.sort(function (a, b) { return a.t - b.t; });
   function fireSounds(a, b) { if (!Snd.on) return; for (var i = 0; i < EV.length; i++) { var e = EV[i]; if (e.t > a && e.t <= b && b - e.t < .15) Snd.play(e.k, e.i || i); } }
+  function capAt(t) { var k = 0; for (var j = 0; j < D.captions.length; j++) if (t >= D.captions[j].t0) k = j; return k; }
   function loop(now) {
-    if (playing) { var dt = Math.min(.1, (now - last) / 1000), prev = T; T = Math.min(DUR, T + dt); fireSounds(prev, T); if (T >= DUR) playing = false; dirty = true; }
+    if (playing) {
+      var dt = Math.min(.1, (now - last) / 1000), prev = T, nT = Math.min(DUR, T + dt);
+      if (Voice.on) {
+        var ni = capAt(nT);
+        if (ni !== Voice.idx) {
+          if (Voice.speaking && now > Voice.until) Voice.speaking = false;
+          if (Voice.speaking && Voice.idx >= 0) nT = T;                 // hold the picture until the sentence ends
+          else { Voice.idx = ni; Voice.say(D.captions[ni].text, D.lang || 'en'); }
+        }
+      }
+      T = nT; fireSounds(prev, T); if (T >= DUR && !(Voice.speaking && now <= Voice.until)) playing = false; dirty = true;
+    }
     last = now;
     if (dirty) { draw(); sync(); dirty = false; }
     requestAnimationFrame(loop);
   }
-  function play() { if (T >= DUR) T = 0; playing = true; last = performance.now(); dirty = true; }
-  function pause() { playing = false; dirty = true; }
+  function play() { if (T >= DUR) T = 0; Voice.stop(); playing = true; last = performance.now(); dirty = true; }
+  function pause() { playing = false; Voice.stop(); dirty = true; }
   function toggle() { playing ? pause() : play(); }
-  function seek(x) { T = clamp(x, 0, DUR); dirty = true; }
+  function seek(x) { T = clamp(x, 0, DUR); Voice.stop(); dirty = true; }
 
   bPlay.addEventListener('click', toggle);
   bReplay.addEventListener('click', function () { T = 0; play(); });
@@ -767,8 +809,17 @@ function mount(root, D) {
   bSound.addEventListener('click', function () {
     if (!Snd.on) { if (!Snd.ac && !Snd.init()) return; Snd.ac.resume(); Snd.on = true; }
     else { Snd.on = false; if (Snd.ac) Snd.ac.suspend(); }
-    bSound.setAttribute('aria-pressed', Snd.on ? 'true' : 'false'); q('.slab').textContent = Snd.on ? 'Sound off' : 'Sound on';
+    bSound.setAttribute('aria-pressed', Snd.on ? 'true' : 'false'); q('.slab').textContent = Snd.on ? 'Effects off' : 'Effects on';
   });
+  if (!Voice.ok) bVoice.hidden = true;
+  else {
+    Voice.pick('en'); if (window.speechSynthesis.onvoiceschanged !== undefined) window.speechSynthesis.addEventListener('voiceschanged', function () { Voice.pick('en'); });
+    bVoice.addEventListener('click', function () {
+      Voice.on = !Voice.on; Voice.stop();
+      bVoice.setAttribute('aria-pressed', Voice.on ? 'true' : 'false'); q('.vlab').textContent = Voice.on ? 'Voice off' : 'Voice on';
+    });
+    window.addEventListener('pagehide', function () { Voice.stop(); });
+  }
   document.addEventListener('keydown', function (e) {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     var el = document.activeElement, tag = el && el.tagName, inPlayer = el && root.contains(el), idle = !el || el === document.body;
