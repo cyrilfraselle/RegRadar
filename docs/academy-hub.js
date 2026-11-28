@@ -9,7 +9,7 @@
                    Questions -> Spot it -> Decide -> Read the law -> Related in Max
    #/soon/<id>     a topic that is not built yet: what it will cover, what is
                    missing, and the verbatim law excerpt
-   #/shift/<n>     a practice room session (the Desk or the workstation)
+   #/shift/<n>     a practice room session (the workstation)
    #/warmup        replay what you missed before
    #/evidence      end of path: your record, the certificate and the team register
    #/programme     one-page programme summary, generated from the data
@@ -386,10 +386,10 @@ function shiftView(s){
     +'<div class="meta"><span class="chip">about '+s.minutes+' min</span>'+(done?'<span class="chip ok">Worked</span>':'<span class="chip">Not worked yet</span>')+'<span class="chip">Fictional cases</span></div></header>';
   html+='<section class="panel" aria-labelledby="shH"><h2 id="shH">'+esc(s.room)+'</h2><p class="lede">'+esc(s.blurb)+'</p>'
     +'<p class="fine" style="margin-top:8px">The simulation is set in a fictional bank, CF Bank. The judgement it trains (how much diligence a case needs, when to escalate) is the same in any obliged entity.</p>';
-  if(phone) html+='<div class="callout warn">The workstation needs a bigger screen. On this device, play the next day at the Desk instead.</div>';
+  if(phone) html+='<div class="callout warn">The workstation needs a bigger screen. On this device, play The Queue instead.</div>';
   html+='<div class="foot-act"><button type="button" class="btn" data-act="shiftdone" data-n="'+s.no+'" aria-pressed="'+done+'">'+(done?'Marked as worked':'Mark as worked')+'</button>'
-    +'<a class="btn pri big" href="'+esc(phone&&s.alt_href? s.alt_href : s.href)+'">Open '+esc(phone&&s.alt_href? 'the Desk' : s.room)+' <span aria-hidden="true">→</span></a></div>'
-    +'<p class="fine" style="margin-top:10px">Ticked automatically once you have worked '+s.desk_days+' days at the Desk (the Desk and the workstation share one journal), or mark it yourself. Practice rooms never block the path.</p></section>';
+    +'<a class="btn pri big" href="'+esc(phone&&s.alt_href? s.alt_href : s.href)+'">Open '+esc(phone&&s.alt_href? 'The Queue' : s.room)+' <span aria-hidden="true">→</span></a></div>'
+    +'<p class="fine" style="margin-top:10px">Ticked automatically once you have worked '+s.desk_days+' days in the workstation journal, or mark it yourself. Practice rooms never block the path.</p></section>';
   APP.innerHTML=html;
 }
 

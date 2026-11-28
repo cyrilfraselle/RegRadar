@@ -42,11 +42,6 @@
   .settings[open]>summary{margin-bottom:13px}
   @media(min-width:981px){.settings>summary{display:none}.settings[open]>summary{margin-bottom:0}}
 
-  .preset{display:block;width:100%;text-align:left;font-size:13px;padding:8px 10px;margin-bottom:5px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--surface-2);color:var(--text-2);cursor:pointer}
-  .preset:hover{border-color:var(--border-strong);color:var(--text)}
-  .preset.on{background:var(--accent-bg);border-color:var(--accent);color:var(--accent)}
-  .preset small{display:block;color:var(--text-2);font-size:12px;margin-top:2px}
-  .preset.on small{color:var(--accent)}
 
   .wrow{margin-bottom:10px}
   .wtop{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2px}
@@ -198,6 +193,23 @@
   @media(prefers-reduced-motion:reduce){
     *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   }
+  .lists-box{border:1px solid var(--border-strong);background:var(--surface);margin-bottom:14px}
+  .lists-box>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 14px;font-size:14px}
+  .lists-box .sum-hint{color:var(--text-2);font-size:12px}
+  #listsBody{padding:4px 14px 14px}
+  .lg-h{font-size:13px;font-weight:700;margin:16px 0 6px;padding-left:8px;border-left:3px solid var(--border-strong)}
+  .lg-h.g-binding{border-color:var(--crit)}.lg-h.g-expected{border-color:var(--imp)}.lg-h.g-context{border-color:var(--ok)}
+  .tblwrap{overflow-x:auto}
+  table.lists{width:100%;border-collapse:collapse;font-size:13px;min-width:640px}
+  table.lists th,table.lists td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid var(--border)}
+  table.lists thead th{font-size:12px;color:var(--text-3);text-transform:uppercase;letter-spacing:.04em}
+  table.lists th[scope=row]{font-weight:600;min-width:180px}
+  table.lists small{display:block;font-weight:400;color:var(--text-2);margin-top:3px;font-size:12px}
+  table.lists blockquote{margin:6px 0 0;padding-left:8px;border-left:2px solid var(--border-strong);color:var(--text-2);font-size:12px}
+  table.lists cite{font-style:normal;display:block;margin-top:2px}
+  .stale{color:var(--imp);font-weight:600}
+  .applies{font-size:13px;padding:8px 0;border-bottom:1px solid var(--border)}
+  .applies .chip{margin-left:6px;font-size:12px;padding:1px 6px;border-radius:10px;border:1px solid var(--border-strong)}
 </style>
 </head>
 <body>
@@ -215,7 +227,6 @@
     <aside aria-label="Model settings">
      <details class="settings" id="settings">
       <summary>Model settings <span class="sum-hint">weights, thresholds, rules, export</span></summary>
-      <div class="panel"><h2 id="h-presets">Risk appetite preset</h2><div id="presets" role="group" aria-labelledby="h-presets"></div></div>
       <div class="panel"><h2>Weights <button type="button" class="lnk" id="resetW">reset</button></h2>
         <div id="weights"></div><div class="wsum" id="wsum"></div></div>
       <div class="panel"><h2>Tier thresholds</h2>
@@ -224,6 +235,7 @@
         <div class="hint" id="distLabel">Countries per tier at these thresholds (bar width = share of all countries)</div>
         <div class="dist" id="dist" role="img" aria-labelledby="distLabel distText"></div>
         <div class="hint distlegend" id="distText"></div></div>
+      <div class="panel"><h2 id="h-floors">Minimum rating from lists</h2><div id="floors" role="group" aria-labelledby="h-floors"></div></div>
       <div class="panel"><h2 id="h-rules">Prohibition rules</h2><div id="rules" role="group" aria-labelledby="h-rules"></div></div>
       <div class="panel" id="export-panel"><h2 tabindex="-1" id="h-export">Export</h2>
         <button type="button" class="btn btn-primary" id="btnXlsx">Scores + methodology (Excel)</button>
@@ -232,6 +244,10 @@
     </aside>
 
     <main id="main" tabindex="-1">
+      <details class="lists-box" id="listsBox">
+        <summary><b>Which lists count, and what each one means</b> <span class="sum-hint">binding, expected, context</span></summary>
+        <div id="listsBody"></div>
+      </details>
       <div class="maptop">
         <label class="maplabel" for="layer">Map layer</label>
         <select class="sel" id="layer">
@@ -294,34 +310,24 @@
 const IND=[
  {k:"fatf",label:"FATF listing",rule:"Blacklist = 10, Greylist = 6.5, else 0"},
  {k:"eu_hrtc",label:"EU high-risk list",rule:"Listed = 10, else 0"},
- {k:"sanctions",label:"Sanctions exposure",rule:"Analyst-assigned 0-10 exposure"},
+ {k:"sanctions",label:"Sanctions estimate (unsourced)",rule:"Analyst-assigned 0-10 estimate, no published method: off by default"},
  {k:"criminality",label:"Organised crime",rule:"OC Index criminality 0-10"},
  {k:"cpi",label:"Corruption (CPI)",rule:"(100 - CPI) / 10"},
- {k:"secrecy",label:"Financial secrecy",rule:"Opacity proxy 0-10"},
+ {k:"secrecy",label:"Secrecy estimate (unsourced)",rule:"Opacity proxy 0-10, no published method: off by default"},
  {k:"resilience",label:"Weak AML resilience",rule:"10 - OC Index resilience"},
  {k:"human_trafficking",label:"Human trafficking",rule:"OC Index human trafficking 0-10"},
 ];
-const PRESETS={
- balanced:{name:"Balanced",desc:"Even view across listings and activity",
-  w:{fatf:20,eu_hrtc:10,sanctions:15,criminality:20,cpi:10,secrecy:10,resilience:10,human_trafficking:5},
-  rules:{fatfBlack:true,sanc9:true,euList:false,crim8:false}},
- conservative:{name:"Conservative bank",desc:"Listing-led, low tolerance",
-  w:{fatf:30,eu_hrtc:20,sanctions:20,criminality:10,cpi:10,secrecy:5,resilience:5,human_trafficking:0},
-  rules:{fatfBlack:true,sanc9:true,euList:true,crim8:false}},
- fintech:{name:"Fintech / PSP",desc:"Greylist tolerated, sanctions strict",
-  w:{fatf:15,eu_hrtc:10,sanctions:30,criminality:15,cpi:10,secrecy:5,resilience:10,human_trafficking:5},
-  rules:{fatfBlack:true,sanc9:true,euList:false,crim8:false}},
- correspondent:{name:"Correspondent banking",desc:"Secrecy and crime activity weighted up",
-  w:{fatf:15,eu_hrtc:10,sanctions:20,criminality:20,cpi:5,secrecy:15,resilience:10,human_trafficking:5},
-  rules:{fatfBlack:true,sanc9:true,euList:false,crim8:true}},
-};
+/* One documented default model; every weight, threshold and rule is visible and editable in Model settings. */
+const DEFAULT={
+  w:{fatf:20,eu_hrtc:10,sanctions:0,criminality:25,cpi:20,secrecy:0,resilience:15,human_trafficking:10},
+  rules:{fatfBlack:true,sanc9:false,euList:false,crim8:false}};
 const RULEDEFS=[
  {k:"fatfBlack",label:"FATF blacklist → Prohibited"},
- {k:"sanc9",label:"Sanctions exposure ≥ 9 → Prohibited"},
+ {k:"sanc9",label:"Sanctions estimate ≥ 9 → Prohibited (unsourced estimate)"},
  {k:"euList",label:"EU high-risk list → Prohibited"},
  {k:"crim8",label:"Criminality ≥ 8 → Prohibited"},
 ];
-let DATA=null,W={},RULES={},activePreset="balanced",sortKey="score",sortDir=-1,
+let LISTS={lists:[],groups:[]},FLOORS={},DATA=null,W={},RULES={},sortKey="score",sortDir=-1,
     onlyDiv=false,onlyProhib=false,mapReady=false;
 const RAMP=["#2EBD85","#8FBF52","#E3A008","#E3701A","#F0616D"];
 const PROHIB="#B4243A",NODATA="#4A5560";
@@ -381,14 +387,26 @@ function tierOf(c){
      blacklist or the EU list we can say "prohibited" even with no
      other indicators. */
   if(p.length)return{tier:"prohib",label:"Prohibited",reasons:p};
-  const s=score(c);
-  if(s==null)return{tier:"nodata",label:"No data",reasons:[]};
+  const s=score(c),fl=floorsFor(c);
   const lo=+document.getElementById('thrLow').value,hi=+document.getElementById('thrHigh').value;
-  /* Legal floor, not a weight: a country on the EU list of high-risk third
-     countries requires enhanced due diligence (AMLR Art. 29(4)), so a low
-     average on the other indicators can never rate it below High. */
-  if(c.indicators.eu_hrtc&&s<hi)return{tier:"high",label:"High",reasons:[],floor:"EU high-risk third country: enhanced due diligence required (AMLR Art. 29(4)), whatever the score"};
-  return{tier:s<lo?"low":s<hi?"med":"high",label:s<lo?"Low":s<hi?"Medium":"High",reasons:[]};
+  let tier=s==null?"nodata":s<lo?"low":s<hi?"med":"high";
+  /* Floors, not weights: a list that triggers a duty (or that your policy
+     treats as a minimum) sets the lowest possible rating, whatever the
+     average of the other indicators says (see docs/data/country-lists.json). */
+  const RANKT={nodata:0,low:1,med:2,high:3};
+  const top=fl.reduce((m,f)=>RANKT[f.floor]>RANKT[m]?f.floor:m,"nodata");
+  const raised=RANKT[top]>RANKT[tier]?fl.filter(f=>f.floor===top):[];
+  if(raised.length)tier=top;
+  const LBL={nodata:"No data",low:"Low",med:"Medium",high:"High"};
+  return{tier,label:LBL[tier],reasons:[],floor:raised.map(f=>f.name+(f.law?' (AMLR Art. '+f.law.art+'('+f.law.para+'))':'')).join('; ')};
+}
+/* Lists that apply to a country, from docs/data/country-lists.json. */
+function listsFor(c){
+  const i=c.indicators||{};
+  return (LISTS.lists||[]).filter(l=>l.field&&(l.value?i[l.field]===l.value:(l.field==="eu_hrtc"&&!!i.eu_hrtc)));
+}
+function floorsFor(c){
+  return listsFor(c).filter(l=>l.floor&&(l.floor_locked||FLOORS[l.id])).map(l=>({id:l.id,name:l.name,floor:l.floor,law:l.law}));
 }
 function divergence(c){
   const i=c.indicators,listed=i.fatf||i.eu_hrtc,cr=i.criminality;
@@ -430,20 +448,22 @@ async function boot(){
     document.getElementById('vintage').textContent='Country data could not be loaded. Reload the page, or try again later.';
     return;
   }
+  try{ LISTS=await fetch('data/country-lists.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}); }catch(e){ LISTS={lists:[],groups:[]}; }
+  (LISTS.lists||[]).forEach(l=>{ if(l.floor&&!l.floor_locked) FLOORS[l.id]=l.floor_default!==false; });
   BY_ISO3={}; DATA.countries.forEach(c=>{ if(c.iso3) BY_ISO3[c.iso3]=c; });
+  buildLists();
   buildVintage();
-  document.getElementById('presets').innerHTML=Object.entries(PRESETS).map(([k,p])=>
-    `<button type="button" class="preset" id="p-${k}" data-preset="${k}" aria-pressed="false"><b>${p.name}</b><small>${p.desc}</small></button>`).join('');
   document.getElementById('rules').innerHTML=RULEDEFS.map(r=>
     `<label class="rule"><input type="checkbox" id="r-${r.k}" data-rule="${r.k}"> ${r.label}</label>`).join('');
-  applyPreset("balanced");
+  document.getElementById('floors').innerHTML=(LISTS.lists||[]).filter(l=>l.floor).map(l=>l.floor_locked
+    ?`<div class="rule"><input type="checkbox" checked disabled aria-describedby="fl-${l.id}"> <span>${esc(l.name)} → at least ${l.floor==='high'?'High':'Medium'} <small id="fl-${l.id}">(required, cannot be switched off)</small></span></div>`
+    :`<label class="rule"><input type="checkbox" data-floor="${l.id}" ${FLOORS[l.id]?'checked':''}> ${esc(l.name)} → at least ${l.floor==='high'?'High':'Medium'}</label>`).join('');
+  document.getElementById('floors').addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.floor;if(k){FLOORS[k]=e.target.checked;render();}});
+  applyDefaults();
   loadMap();
 }
-function applyPreset(k){
-  activePreset=k;const p=PRESETS[k];
-  W={...p.w};RULES={...p.rules};
-  document.querySelectorAll('.preset').forEach(b=>{b.classList.remove('on');b.setAttribute('aria-pressed','false');});
-  const el=document.getElementById('p-'+k); if(el){el.classList.add('on');el.setAttribute('aria-pressed','true');}
+function applyDefaults(){
+  W={...DEFAULT.w};RULES={...DEFAULT.rules};
   RULEDEFS.forEach(r=>{const e=document.getElementById('r-'+r.k);if(e)e.checked=!!RULES[r.k];});
   buildWeights();render();
 }
@@ -648,7 +668,7 @@ function openCountry(code){
     verdict=`<b style="color:${col}">Prohibited</b> — triggered by your appetite rules:<br>${t.reasons.map(r=>'· '+r).join('<br>')}`;
   }else{
     const top=cb.slice(0,3).map(x=>`${x.label} (${x.value.toFixed(1)} × ${x.weight}% = ${x.points.toFixed(2)})`).join('<br>· ');
-    verdict=s==null?`<b style="color:${col}">No data</b> — no measured indicator for this country yet. It is shown for completeness and excluded from scoring.`:`<b style="color:${col}">${t.label}</b> — score <b>${s.toFixed(2)}</b>.${t.floor?` <b>Raised to High by a legal floor:</b> ${t.floor}.`:''} Largest drivers:<br>· ${top}`;
+    verdict=s==null?(t.floor?`<b style="color:${col}">${t.label}</b>, from the lists only: ${esc(t.floor)}. No measured indicator for this country yet.`:`<b style="color:${col}">No data</b> — no measured indicator for this country yet. It is shown for completeness and excluded from scoring.`):`<b style="color:${col}">${t.label}</b> — score <b>${s.toFixed(2)}</b>.${t.floor?` <b>Raised to ${t.label} by a minimum from the lists:</b> ${esc(t.floor)}.`:''} Largest drivers:<br>· ${top}`;
   }
   const reg=c.regulator||{};
   const stale=staleFeeds();
@@ -657,6 +677,7 @@ function openCountry(code){
     <div style="color:var(--text-2);font-size:13px;margin-bottom:14px">${esc(c.region)}</div>
     <div class="verdict" style="background:${bg};border:1px solid ${col}">${verdict}</div>
     ${dv?`<div style="background:var(--surface-2);border-left:3px solid var(--purple);padding:9px 12px;font-size:13px;margin-bottom:16px;color:var(--text-2)"><b style="color:var(--purple)">Divergence:</b> ${dv}. Listing status and observed criminal activity disagree — worth a manual look.</div>`:''}
+    ${appliesHtml(c)}
     <div class="dsec"><h3>Score breakdown</h3>
       ${cb.map(x=>`<div class="contrib">
         <div class="ctop"><span>${x.label}</span><span style="font-family:var(--mono);color:var(--text-2)">${x.value.toFixed(1)} × ${x.weight}% = <b style="color:var(--accent)">${x.points.toFixed(2)}</b></span></div>
@@ -687,6 +708,27 @@ function openCountry(code){
   dr.scrollTop=0;
   setBackgroundInert(true);
   const ti=document.getElementById('drawerTitle');if(ti)ti.focus({preventScroll:true});
+}
+function appliesHtml(c){
+  const ls=listsFor(c);
+  if(!ls.length)return `<div class="dsec"><h3>Lists that apply</h3><p class="hint">On none of the official lists in RegRadar's data${DATA.as_of?' (as of '+esc(DATA.as_of)+')':''}. Sanctions regimes are not in the data yet: screen names as usual.</p></div>`;
+  return `<div class="dsec"><h3>Lists that apply</h3>${ls.map(l=>`<div class="applies"><b>${esc(l.name)}</b><span class="chip g-${l.group}">${esc(groupShort(l.group))}</span><br><span>${esc(l.you_must)}</span></div>`).join('')}</div>`;
+}
+function groupShort(g){const x=(LISTS.groups||[]).find(y=>y.id===g);return x?x.short:g;}
+function buildLists(){
+  const src=DATA.sources||{}, stale=new Set(DATA.stale_indicators||[]);
+  const asOf=l=>{const k=l.field==="fatf"?"fatf":l.field==="eu_hrtc"?"eu_hrtc":l.field==="eu_tax"?"eu_tax":l.field==="cpi"?"cpi":l.field==="criminality"?"ocindex":l.field==="sanctions"?"sanctions":null;
+    if(!k||!src[k])return l.status==="not_yet"?"not adopted yet":l.status==="not_in_data"?"not in our data yet":"—";
+    return esc(src[k].as_of||"—")+(stale.has(k)?' <span class="stale">refresh failed</span>':'');};
+  const head=`<p class="hint">${esc(LISTS._meta&&LISTS._meta.applies||'')} ${esc(LISTS._meta&&LISTS._meta.not_legal_advice||'')}</p>`;
+  document.getElementById('listsBody').innerHTML=head+(LISTS.groups||[]).map(g=>{
+    const ls=(LISTS.lists||[]).filter(l=>l.group===g.id); if(!ls.length)return '';
+    return `<h3 class="lg-h g-${g.id}">${esc(g.label)}</h3><div class="tblwrap"><table class="lists"><thead><tr><th scope="col">List</th><th scope="col">What it tells you</th><th scope="col">What you do</th><th scope="col">Minimum rating</th><th scope="col">Our data</th></tr></thead><tbody>${ls.map(l=>`<tr>
+      <th scope="row">${l.source_url?`<a href="${esc(l.source_url)}" target="_blank" rel="noopener">${esc(l.name)}</a>`:esc(l.name)}<small>${esc(l.publisher)} · ${esc(l.rhythm)}</small></th>
+      <td>${esc(l.tells_you)}</td>
+      <td>${esc(l.you_must)}${l.law?`<blockquote>“${esc(l.law.quote)}” <cite><a href="law.html?celex=${l.law.celex}&amp;art=${l.law.art}">AMLR Art. ${l.law.art}(${l.law.para})</a></cite></blockquote>`:''}${l.note?`<small class="note">${esc(l.note)}</small>`:''}</td>
+      <td>${l.floor?(l.floor==='high'?'High':'Medium')+(l.floor_locked?' (fixed)':' (your choice)'):'—'}</td>
+      <td>${asOf(l)}</td></tr>`).join('')}</tbody></table></div>`;}).join('');
 }
 function closeDrawer(){
   if(!drawerIsOpen())return;
@@ -740,7 +782,7 @@ async function exportExcel(){
   XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(expRows()),"Scores");
   const tot=IND.reduce((a,i)=>a+(W[i.k]||0),0);
   const m=[["Country risk model — methodology"],["Generated",new Date().toISOString().slice(0,10)],
-    ["Data vintage",DATA.as_of],["Risk appetite preset",PRESETS[activePreset].name],[],
+    ["Data vintage",DATA.as_of],["Model","Default weights, edited in Model settings where changed"],[],
     ["Indicator","Weight (%)","Normalised (%)","Scoring rule"]];
   IND.forEach(i=>m.push([i.label,W[i.k]||0,tot?+((W[i.k]||0)/tot*100).toFixed(1):0,i.rule]));
   m.push([],["Tier thresholds"],["Low","< "+document.getElementById('thrLow').value],
@@ -782,7 +824,7 @@ function exportMethodology(){
 </style>
 </head><body>
 <h1>Country Risk Assessment — Methodology</h1>
-<p class="meta"><b>Generated:</b> ${today} &nbsp;·&nbsp; <b>Data vintage:</b> ${DATA.as_of} &nbsp;·&nbsp; <b>Risk appetite model:</b> ${PRESETS[activePreset].name} — ${PRESETS[activePreset].desc}</p>
+<p class="meta"><b>Generated:</b> ${today} &nbsp;·&nbsp; <b>Data vintage:</b> ${DATA.as_of} &nbsp;·&nbsp; <b>Model:</b> weights, thresholds, minimum ratings and rules as listed below</p>
 <h2>1. Purpose</h2>
 <p>Inherent ML/TF country risk rating for ${DATA.countries.length} jurisdictions (0–10, 10 = highest risk), supporting a risk-based approach to customer, counterparty and correspondent-banking risk assessment.</p>
 <h2>2. Indicators and weights</h2>
@@ -829,14 +871,13 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','
   $('thrHigh').addEventListener('input',scheduleRender);
   $('chipDiv').addEventListener('click',toggleDiv);
   $('chipProhib').addEventListener('click',toggleProhib);
-  $('resetW').addEventListener('click',()=>applyPreset(activePreset));
+  $('resetW').addEventListener('click',applyDefaults);
   $('btnXlsx').addEventListener('click',exportExcel);
   $('btnDoc').addEventListener('click',exportMethodology);
   $('zIn').addEventListener('click',()=>mapZoomStep(1.5));
   $('zOut').addEventListener('click',()=>mapZoomStep(0.66));
   document.querySelectorAll('.mapr').forEach(b=>b.addEventListener('click',()=>mapZoomTo(b.dataset.region)));
   $('skipMap').addEventListener('click',e=>{e.preventDefault();$('search').focus();});
-  $('presets').addEventListener('click',e=>{const b=e.target.closest('[data-preset]');if(b)applyPreset(b.dataset.preset);});
   $('rules').addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.rule;if(k){RULES[k]=e.target.checked;render();}});
   $('weights').addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.k;if(k)setW(k,e.target.value,e.target);});
   document.querySelector('thead').addEventListener('click',e=>{const b=e.target.closest('button[data-sort]');if(b)sortBy(b.dataset.sort);});

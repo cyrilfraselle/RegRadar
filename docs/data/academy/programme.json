@@ -32,14 +32,14 @@
     { "topic": "aml-basics", "title": "Effort follows risk" }
    ],
    "topics": ["context"],
-   "rooms": ["laundromat"]
+   "rooms": []
   },
   {
    "id": "foundations", "no": 1, "title": "Foundations",
    "audience": "People who deal with clients, files or payments.",
    "summary": "Who the rules apply to, the firm's own policies and risk assessment, and customer due diligence.",
    "topics": ["who-is-covered", "aml-basics", "cdd-kyc"],
-   "rooms": ["shift-1"]
+   "rooms": ["queue"]
   },
   {
    "id": "practitioner", "no": 2, "title": "Practitioner",
@@ -47,7 +47,7 @@
    "summary": "Beneficial ownership in depth, PEPs, monitoring, reporting and tipping off, governance, records and data protection, crypto-assets and cash, and the sanctions context.",
    "topics": ["beneficial-ownership", "peps", "transaction-monitoring", "suspicious-transaction-reports", "governance", "records-data", "crypto-cash", "sanctions-screening"],
    "optional": ["dora-mica-primer"],
-   "rooms": ["ownership", "shift-2", "shift-3"]
+   "rooms": ["ownership", "night-shift", "casefile", "workstation"]
   }
  ],
  "notes": {
@@ -70,12 +70,14 @@
   }
  },
  "rooms": {
-  "laundromat": { "title": "The Laundromat", "href": "laundromat.html", "minutes": 10, "module": "laundromat",
-    "blurb": "Play the launderer for a few rounds and see the red flags from the other side. Fictional scenario." },
+  "queue": { "title": "The Queue", "href": "triage.html", "minutes": 15,
+    "blurb": "A Monday morning queue of alerts: decide which to close, which to escalate and why. Fictional cases." },
   "ownership": { "title": "Ownership structures", "href": "ownership.html", "minutes": 15, "module": "ownership",
     "blurb": "Read ownership charts and designate the beneficial owners. Six fictional cases." },
-  "shift-1": { "shift": 1 },
-  "shift-2": { "shift": 2 },
-  "shift-3": { "shift": 3 }
+  "night-shift": { "title": "Night Shift", "href": "shift.html", "minutes": 15,
+    "blurb": "Six alerts, fifteen minutes, two colleagues you can call. Fictional cases." },
+  "casefile": { "title": "The Casefile", "href": "casefile.html", "minutes": 20,
+    "blurb": "Work one investigation to a decision: close, monitor or report. Fictional case." },
+  "workstation": { "shift": 1 }
  }
 }

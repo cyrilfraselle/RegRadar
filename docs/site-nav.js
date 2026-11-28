@@ -53,7 +53,7 @@
     "regwatch.html": "regwatch", "calendar.html": "calendar", "country-risk.html": "country", "law.html": "law",
     "glossary.html": "academy", "academy.html": "academy", "academy-register.html": "academy",
     "academy-certificate.html": "academy", "film-follow-the-money.html": "academy", "workstation.html": "academy",
-    "laundromat.html": "academy", "ownership.html": "academy", "desk.html": "academy", "shift.html": "academy",
+    "ownership.html": "academy", "triage.html": "academy", "casefile.html": "academy", "shift.html": "academy",
     "triage.html": "academy", "casefile.html": "academy"
   };
   var page = location.pathname.split("/").pop() || "index.html";

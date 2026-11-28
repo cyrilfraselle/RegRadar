@@ -178,10 +178,9 @@ if (rnd && cur) {
     if (!decs[t.id] && !skip[t.id]) err(`lesson ${t.id}: no Decide scenario and no skip reason in rounds.json _meta.skip`);
     if (!(rnd._meta.labels || {})[t.id]) err(`lesson ${t.id}: no short label for the path row (rounds.json _meta.labels)`);
   }
-  /* Shifts: one after every third lesson, linking to a practice room that exists */
+  /* Shifts: workstation sessions (the Desk shifts were retired on 2026-11-28), numbered 1..n, linking to a page that exists */
   const sh = rnd.shifts || [];
-  // One Shift per three lessons is the design target; the 4th Shift (after lesson 12) needs a longer Desk run and is a follow-up, so we require 3 to floor(lessons/3).
-  if (sh.length < 3 || sh.length > Math.floor(cur.tracks.length / 3)) err(`rounds: expected 3 to ${Math.floor(cur.tracks.length / 3)} shifts, found ${sh.length}`);
+  if (!sh.length) err('rounds: no shift defined');
   sh.forEach((s, i) => {
     if (s.no !== i + 1) err(`shift ${i + 1}: numbered ${s.no}`);
     for (const k of ['title', 'room', 'href', 'minutes', 'desk_days', 'blurb']) if (!s[k]) err(`shift ${s.no}: missing ${k}`);
