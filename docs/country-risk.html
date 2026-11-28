@@ -214,7 +214,7 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to map and country table</a>
-<script src="site-nav.js?v=20261114a"></script>
+<script src="site-nav.js?v=20261128a"></script>
 
 <div class="wrap">
   <div class="head rr-band">
@@ -456,7 +456,7 @@ async function boot(){
   document.getElementById('rules').innerHTML=RULEDEFS.map(r=>
     `<label class="rule"><input type="checkbox" id="r-${r.k}" data-rule="${r.k}"> ${r.label}</label>`).join('');
   document.getElementById('floors').innerHTML=(LISTS.lists||[]).filter(l=>l.floor).map(l=>l.floor_locked
-    ?`<div class="rule"><input type="checkbox" checked disabled aria-describedby="fl-${l.id}"> <span>${esc(l.name)} → at least ${l.floor==='high'?'High':'Medium'} <small id="fl-${l.id}">(required, cannot be switched off)</small></span></div>`
+    ?`<label class="rule"><input type="checkbox" checked disabled> <span>${esc(l.name)} → at least ${l.floor==='high'?'High':'Medium'} <small>(required, cannot be switched off)</small></span></label>`
     :`<label class="rule"><input type="checkbox" data-floor="${l.id}" ${FLOORS[l.id]?'checked':''}> ${esc(l.name)} → at least ${l.floor==='high'?'High':'Medium'}</label>`).join('');
   document.getElementById('floors').addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.floor;if(k){FLOORS[k]=e.target.checked;render();}});
   applyDefaults();
