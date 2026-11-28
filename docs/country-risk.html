@@ -42,11 +42,6 @@
   .settings[open]>summary{margin-bottom:13px}
   @media(min-width:981px){.settings>summary{display:none}.settings[open]>summary{margin-bottom:0}}
 
-  .preset{display:block;width:100%;text-align:left;font-size:13px;padding:8px 10px;margin-bottom:5px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--surface-2);color:var(--text-2);cursor:pointer}
-  .preset:hover{border-color:var(--border-strong);color:var(--text)}
-  .preset.on{background:var(--accent-bg);border-color:var(--accent);color:var(--accent)}
-  .preset small{display:block;color:var(--text-2);font-size:12px;margin-top:2px}
-  .preset.on small{color:var(--accent)}
 
   .wrow{margin-bottom:10px}
   .wtop{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2px}
@@ -232,7 +227,6 @@
     <aside aria-label="Model settings">
      <details class="settings" id="settings">
       <summary>Model settings <span class="sum-hint">weights, thresholds, rules, export</span></summary>
-      <div class="panel"><h2 id="h-presets">Risk appetite preset</h2><div id="presets" role="group" aria-labelledby="h-presets"></div></div>
       <div class="panel"><h2>Weights <button type="button" class="lnk" id="resetW">reset</button></h2>
         <div id="weights"></div><div class="wsum" id="wsum"></div></div>
       <div class="panel"><h2>Tier thresholds</h2>
@@ -323,27 +317,17 @@ const IND=[
  {k:"resilience",label:"Weak AML resilience",rule:"10 - OC Index resilience"},
  {k:"human_trafficking",label:"Human trafficking",rule:"OC Index human trafficking 0-10"},
 ];
-const PRESETS={
- balanced:{name:"Balanced",desc:"Even view across listings and activity",
+/* One documented default model; every weight, threshold and rule is visible and editable in Model settings. */
+const DEFAULT={
   w:{fatf:20,eu_hrtc:10,sanctions:0,criminality:25,cpi:20,secrecy:0,resilience:15,human_trafficking:10},
-  rules:{fatfBlack:true,sanc9:false,euList:false,crim8:false}},
- conservative:{name:"Conservative bank",desc:"Listing-led, low tolerance",
-  w:{fatf:35,eu_hrtc:25,sanctions:0,criminality:15,cpi:15,secrecy:0,resilience:10,human_trafficking:0},
-  rules:{fatfBlack:true,sanc9:false,euList:true,crim8:false}},
- fintech:{name:"Fintech / PSP",desc:"Greylist tolerated, crime activity weighted",
-  w:{fatf:20,eu_hrtc:15,sanctions:0,criminality:25,cpi:15,secrecy:0,resilience:15,human_trafficking:10},
-  rules:{fatfBlack:true,sanc9:false,euList:false,crim8:false}},
- correspondent:{name:"Correspondent banking",desc:"Crime activity and weak resilience weighted up",
-  w:{fatf:20,eu_hrtc:15,sanctions:0,criminality:25,cpi:10,secrecy:0,resilience:20,human_trafficking:10},
-  rules:{fatfBlack:true,sanc9:false,euList:false,crim8:true}},
-};
+  rules:{fatfBlack:true,sanc9:false,euList:false,crim8:false}};
 const RULEDEFS=[
  {k:"fatfBlack",label:"FATF blacklist → Prohibited"},
  {k:"sanc9",label:"Sanctions estimate ≥ 9 → Prohibited (unsourced estimate)"},
  {k:"euList",label:"EU high-risk list → Prohibited"},
  {k:"crim8",label:"Criminality ≥ 8 → Prohibited"},
 ];
-let LISTS={lists:[],groups:[]},FLOORS={},DATA=null,W={},RULES={},activePreset="balanced",sortKey="score",sortDir=-1,
+let LISTS={lists:[],groups:[]},FLOORS={},DATA=null,W={},RULES={},sortKey="score",sortDir=-1,
     onlyDiv=false,onlyProhib=false,mapReady=false;
 const RAMP=["#2EBD85","#8FBF52","#E3A008","#E3701A","#F0616D"];
 const PROHIB="#B4243A",NODATA="#4A5560";
@@ -469,22 +453,17 @@ async function boot(){
   BY_ISO3={}; DATA.countries.forEach(c=>{ if(c.iso3) BY_ISO3[c.iso3]=c; });
   buildLists();
   buildVintage();
-  document.getElementById('presets').innerHTML=Object.entries(PRESETS).map(([k,p])=>
-    `<button type="button" class="preset" id="p-${k}" data-preset="${k}" aria-pressed="false"><b>${p.name}</b><small>${p.desc}</small></button>`).join('');
   document.getElementById('rules').innerHTML=RULEDEFS.map(r=>
     `<label class="rule"><input type="checkbox" id="r-${r.k}" data-rule="${r.k}"> ${r.label}</label>`).join('');
   document.getElementById('floors').innerHTML=(LISTS.lists||[]).filter(l=>l.floor).map(l=>l.floor_locked
     ?`<div class="rule"><input type="checkbox" checked disabled aria-describedby="fl-${l.id}"> <span>${esc(l.name)} → at least ${l.floor==='high'?'High':'Medium'} <small id="fl-${l.id}">(required, cannot be switched off)</small></span></div>`
     :`<label class="rule"><input type="checkbox" data-floor="${l.id}" ${FLOORS[l.id]?'checked':''}> ${esc(l.name)} → at least ${l.floor==='high'?'High':'Medium'}</label>`).join('');
   document.getElementById('floors').addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.floor;if(k){FLOORS[k]=e.target.checked;render();}});
-  applyPreset("balanced");
+  applyDefaults();
   loadMap();
 }
-function applyPreset(k){
-  activePreset=k;const p=PRESETS[k];
-  W={...p.w};RULES={...p.rules};
-  document.querySelectorAll('.preset').forEach(b=>{b.classList.remove('on');b.setAttribute('aria-pressed','false');});
-  const el=document.getElementById('p-'+k); if(el){el.classList.add('on');el.setAttribute('aria-pressed','true');}
+function applyDefaults(){
+  W={...DEFAULT.w};RULES={...DEFAULT.rules};
   RULEDEFS.forEach(r=>{const e=document.getElementById('r-'+r.k);if(e)e.checked=!!RULES[r.k];});
   buildWeights();render();
 }
@@ -803,7 +782,7 @@ async function exportExcel(){
   XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(expRows()),"Scores");
   const tot=IND.reduce((a,i)=>a+(W[i.k]||0),0);
   const m=[["Country risk model — methodology"],["Generated",new Date().toISOString().slice(0,10)],
-    ["Data vintage",DATA.as_of],["Risk appetite preset",PRESETS[activePreset].name],[],
+    ["Data vintage",DATA.as_of],["Model","Default weights, edited in Model settings where changed"],[],
     ["Indicator","Weight (%)","Normalised (%)","Scoring rule"]];
   IND.forEach(i=>m.push([i.label,W[i.k]||0,tot?+((W[i.k]||0)/tot*100).toFixed(1):0,i.rule]));
   m.push([],["Tier thresholds"],["Low","< "+document.getElementById('thrLow').value],
@@ -845,7 +824,7 @@ function exportMethodology(){
 </style>
 </head><body>
 <h1>Country Risk Assessment — Methodology</h1>
-<p class="meta"><b>Generated:</b> ${today} &nbsp;·&nbsp; <b>Data vintage:</b> ${DATA.as_of} &nbsp;·&nbsp; <b>Risk appetite model:</b> ${PRESETS[activePreset].name} — ${PRESETS[activePreset].desc}</p>
+<p class="meta"><b>Generated:</b> ${today} &nbsp;·&nbsp; <b>Data vintage:</b> ${DATA.as_of} &nbsp;·&nbsp; <b>Model:</b> weights, thresholds, minimum ratings and rules as listed below</p>
 <h2>1. Purpose</h2>
 <p>Inherent ML/TF country risk rating for ${DATA.countries.length} jurisdictions (0–10, 10 = highest risk), supporting a risk-based approach to customer, counterparty and correspondent-banking risk assessment.</p>
 <h2>2. Indicators and weights</h2>
@@ -892,14 +871,13 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','
   $('thrHigh').addEventListener('input',scheduleRender);
   $('chipDiv').addEventListener('click',toggleDiv);
   $('chipProhib').addEventListener('click',toggleProhib);
-  $('resetW').addEventListener('click',()=>applyPreset(activePreset));
+  $('resetW').addEventListener('click',applyDefaults);
   $('btnXlsx').addEventListener('click',exportExcel);
   $('btnDoc').addEventListener('click',exportMethodology);
   $('zIn').addEventListener('click',()=>mapZoomStep(1.5));
   $('zOut').addEventListener('click',()=>mapZoomStep(0.66));
   document.querySelectorAll('.mapr').forEach(b=>b.addEventListener('click',()=>mapZoomTo(b.dataset.region)));
   $('skipMap').addEventListener('click',e=>{e.preventDefault();$('search').focus();});
-  $('presets').addEventListener('click',e=>{const b=e.target.closest('[data-preset]');if(b)applyPreset(b.dataset.preset);});
   $('rules').addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.rule;if(k){RULES[k]=e.target.checked;render();}});
   $('weights').addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.k;if(k)setW(k,e.target.value,e.target);});
   document.querySelector('thead').addEventListener('click',e=>{const b=e.target.closest('button[data-sort]');if(b)sortBy(b.dataset.sort);});
