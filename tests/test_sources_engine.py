@@ -216,6 +216,7 @@ class RankTest(unittest.TestCase):
         news = {"is_news": True, "topics": ["cdd", "pep", "sanctions", "crypto-assets", "training"], "date": "2026-11-14"}
         weak = {"is_news": False, "in_scope": True, "type": "supervisory_communication", "topics": [], "date": "2026-01-01"}
         self.assertGreater(classify.rank(weak, "2026-11-14"), classify.rank(news, "2026-11-14"))
+        self.assertEqual(classify.tier(news), "info")
 
     def test_relevance_rules_2026_11_28(self):
         from regwatch_sources.tagging import Tagger
@@ -228,7 +229,6 @@ class RankTest(unittest.TestCase):
         t = Tagger()
         self.assertNotIn("sanctions", t.tag("Council Decision (CFSP) 2026/2600 amending Decision (CFSP) 2021/1143 on a European Union Military Assistance Mission in Mozambique"))
         self.assertIn("sanctions", t.tag("Council Decision (CFSP) 2026/2622 amending Decision 2014/512/CFSP concerning restrictive measures"))
-        self.assertEqual(classify.tier(news), "info")
 
     def test_text_deadlines(self):
         secs = [{"paras": [{"text": "The consultation runs until 8 May 2026. Other text.", "loc": "p. 1, para 1"}]}]
