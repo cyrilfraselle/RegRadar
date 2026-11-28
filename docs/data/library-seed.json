@@ -1,0 +1,482 @@
+{
+ "_meta": {
+  "purpose": "Hand-curated reference documents for the Library (docs/library.html), added to what the RegWatch engine collects automatically (docs/data/sources/entries.json). Every URL was checked on 2026-11-28 against the publisher's site or search results from it. Titles are the publishers'; the 'what' lines are RegRadar's own plain-language summaries.",
+  "ip": "The Library stores links and short facts only (title, publisher, date, our own summary). It does not copy documents. Full text is reused only where the publisher allows it: EU legislation (EUR-Lex) and EBA material with attribution. FATF, Wolfsberg and NBB documents: link only.",
+  "updated": "2026-11-28"
+ },
+ "documents": [
+  {
+   "id": "lib-amlr",
+   "title": "Regulation (EU) 2024/1624 (AMLR): the EU single rulebook on anti-money laundering",
+   "publisher": "EU (Official Journal)",
+   "kind": "legislation",
+   "weight": "binding",
+   "status": "adopted, applies from 10 July 2027",
+   "topics": [
+    "cdd",
+    "pep",
+    "bo",
+    "str",
+    "gov",
+    "rec",
+    "crypto",
+    "train",
+    "third"
+   ],
+   "what": "The obligations of every obliged entity: policies, risk assessment, customer due diligence, beneficial ownership, reporting, records.",
+   "reuse": "full text (EUR-Lex reuse policy)",
+   "read": "law.html?celex=32024R1624",
+   "versions": [
+    {
+     "label": "Official Journal",
+     "date": "2024-06-19",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng"
+    }
+   ]
+  },
+  {
+   "id": "lib-amld6",
+   "title": "Directive (EU) 2024/1640 (AMLD6): national supervision, FIUs and registers",
+   "publisher": "EU (Official Journal)",
+   "kind": "legislation",
+   "weight": "binding",
+   "status": "adopted, to be transposed",
+   "topics": [
+    "bo",
+    "str"
+   ],
+   "what": "What Member States must set up: supervisors, FIUs, central registers of beneficial owners and bank accounts.",
+   "reuse": "full text (EUR-Lex reuse policy)",
+   "read": "law.html?celex=32024L1640",
+   "versions": [
+    {
+     "label": "Official Journal",
+     "date": "2024-06-19",
+     "url": "https://eur-lex.europa.eu/eli/dir/2024/1640/oj/eng"
+    }
+   ]
+  },
+  {
+   "id": "lib-tfr",
+   "title": "Regulation (EU) 2023/1113 (Transfer of Funds Regulation, travel rule)",
+   "publisher": "EU (Official Journal)",
+   "kind": "legislation",
+   "weight": "binding",
+   "status": "in force",
+   "topics": [
+    "crypto"
+   ],
+   "subtopics": [
+    "tfr-funds",
+    "tfr-crypto"
+   ],
+   "what": "The information that must travel with transfers of funds and of crypto-assets, and what to do when it is missing.",
+   "reuse": "full text (EUR-Lex reuse policy)",
+   "read": "law.html?celex=32023R1113",
+   "versions": [
+    {
+     "label": "Official Journal",
+     "date": "2023-06-09",
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng"
+    }
+   ]
+  },
+  {
+   "id": "lib-hrtc",
+   "title": "Commission Delegated Regulation (EU) 2016/1675: list of high-risk third countries, as amended",
+   "publisher": "European Commission",
+   "kind": "legislation",
+   "weight": "binding",
+   "status": "in force, amended regularly",
+   "topics": [
+    "third"
+   ],
+   "subtopics": [
+    "third-lists"
+   ],
+   "what": "The EU list of countries with strategic AML/CFT deficiencies; business with them requires enhanced due diligence. See Country risk.",
+   "reuse": "full text (EUR-Lex reuse policy)",
+   "related": "country-risk.html",
+   "versions": [
+    {
+     "label": "Original act",
+     "date": "2016-09-20",
+     "url": "https://eur-lex.europa.eu/eli/reg_del/2016/1675/oj/eng"
+    },
+    {
+     "label": "Amendment 2026/46 (adds Russia)",
+     "date": "2026-01-09",
+     "url": "https://eur-lex.europa.eu/eli/reg_del/2026/46/oj/eng"
+    },
+    {
+     "label": "Amendment 2026/83 (adds Bolivia and BVI, removes six countries)",
+     "date": "2026-01-09",
+     "url": "https://eur-lex.europa.eu/eli/reg_del/2026/83/oj/eng"
+    }
+   ]
+  },
+  {
+   "id": "lib-eba-rf",
+   "title": "EBA Guidelines on ML/TF risk factors and customer due diligence (EBA/GL/2021/02)",
+   "publisher": "EBA",
+   "kind": "guideline",
+   "weight": "supervisory expectation",
+   "status": "in force under the current directive",
+   "topics": [
+    "cdd",
+    "gov",
+    "crypto"
+   ],
+   "subtopics": [
+    "cdd-edd",
+    "cdd-sdd",
+    "crypto-cdd"
+   ],
+   "what": "The factors to weigh when assessing a customer's risk, and sector guidance on simplified and enhanced due diligence.",
+   "reuse": "reuse with attribution (EBA legal notice)",
+   "versions": [
+    {
+     "label": "Final report",
+     "date": "2021-03-01",
+     "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2021/963637/Final%20Report%20on%20Guidelines%20on%20revised%20ML%20TF%20Risk%20Factors.pdf"
+    },
+    {
+     "label": "Amended by EBA/GL/2024/01 (crypto-asset service providers)",
+     "date": "2024-01-16",
+     "url": "https://www.eba.europa.eu/sites/default/files/2024-01/a3e89f4f-fbf3-4bd6-9e07-35f3243555b3/Final%20Amending%20%20Guidelines%20on%20MLTF%20Risk%20Factors.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lib-eba-remote",
+   "title": "EBA Guidelines on the use of remote customer onboarding solutions (EBA/GL/2022/15)",
+   "publisher": "EBA",
+   "kind": "guideline",
+   "weight": "supervisory expectation",
+   "status": "in force",
+   "topics": [
+    "cdd"
+   ],
+   "subtopics": [
+    "cdd-natural",
+    "cdd-legal"
+   ],
+   "what": "What to check before and while using a remote onboarding tool: assessment, authenticity checks, biometric matching, monitoring of the tool.",
+   "reuse": "reuse with attribution (EBA legal notice)",
+   "versions": [
+    {
+     "label": "Guidelines",
+     "date": "2022",
+     "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2022/EBA-GL-2022-15%20GL%20on%20remote%20customer%20onboarding/1043884/Guidelines%20on%20the%20use%20of%20Remote%20Customer%20Onboarding%20Solutions.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lib-eba-travel",
+   "title": "EBA Guidelines on information requirements for transfers of funds and certain crypto-assets (travel rule guidelines)",
+   "publisher": "EBA",
+   "kind": "guideline",
+   "weight": "supervisory expectation",
+   "status": "final",
+   "topics": [
+    "crypto"
+   ],
+   "subtopics": [
+    "tfr-funds",
+    "tfr-crypto",
+    "crypto-self-hosted"
+   ],
+   "what": "How payment and crypto-asset service providers detect missing or incomplete transfer information and what they do next.",
+   "reuse": "reuse with attribution (EBA legal notice)",
+   "versions": [
+    {
+     "label": "Final guidelines",
+     "date": "2024-07-04",
+     "url": "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/anti-money-laundering-and-countering-financing-terrorism/guidelines-information-requirements-relation-transfers-funds-and-certain-crypto-assets-transfers"
+    }
+   ]
+  },
+  {
+   "id": "lib-eba-sanctions",
+   "title": "EBA Guidelines on internal policies, procedures and controls to implement restrictive measures (EBA/GL/2024/14)",
+   "publisher": "EBA",
+   "kind": "guideline",
+   "weight": "supervisory expectation",
+   "status": "final",
+   "topics": [
+    "sanctions"
+   ],
+   "subtopics": [
+    "sanc-policies",
+    "sanc-screening"
+   ],
+   "what": "What a firm's sanctions governance, screening and controls should look like.",
+   "reuse": "reuse with attribution (EBA legal notice)",
+   "versions": [
+    {
+     "label": "Final report",
+     "date": "2024-11-14",
+     "url": "https://www.eba.europa.eu/sites/default/files/2024-11/eaeae49d-81a5-4154-8af9-5014f6ee8881/Final%20Report%20Guidelines%20restrictive%20measures%20.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lib-fatf-recs",
+   "title": "The FATF Recommendations: international standards on combating money laundering and the financing of terrorism and proliferation",
+   "publisher": "FATF",
+   "kind": "international standard",
+   "weight": "international standard",
+   "status": "in force, amended regularly",
+   "topics": [
+    "cdd",
+    "pep",
+    "bo",
+    "str",
+    "gov",
+    "rec",
+    "crypto",
+    "third",
+    "sanctions"
+   ],
+   "what": "The 40 Recommendations and their interpretive notes, the global benchmark behind EU law. Recommendation 16 (payment transparency) was revised in June 2025.",
+   "reuse": "link only (FATF/OECD copyright)",
+   "versions": [
+    {
+     "label": "Recommendations page (current)",
+     "date": "",
+     "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html"
+    },
+    {
+     "label": "Recommendation 16 update",
+     "date": "2025-06",
+     "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html"
+    },
+    {
+     "label": "February 2025 consolidated text (PDF)",
+     "date": "2025-02",
+     "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/Feburary%202025%20FATF%20Recommendations.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lib-fatf-lists",
+   "title": "FATF: high-risk jurisdictions subject to a call for action and jurisdictions under increased monitoring",
+   "publisher": "FATF",
+   "kind": "international standard",
+   "weight": "international standard",
+   "status": "updated after each plenary",
+   "topics": [
+    "third"
+   ],
+   "subtopics": [
+    "third-lists"
+   ],
+   "what": "The black and grey lists, updated in February, June and October. See Country risk for what each list triggers.",
+   "reuse": "link only (FATF/OECD copyright)",
+   "related": "country-risk.html",
+   "versions": [
+    {
+     "label": "Current lists",
+     "date": "",
+     "url": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions.html"
+    }
+   ]
+  },
+  {
+   "id": "lib-wolfsberg-cb",
+   "title": "Wolfsberg Group: Correspondent Banking Due Diligence Questionnaire (CBDDQ) and correspondent banking resources",
+   "publisher": "Wolfsberg Group",
+   "kind": "industry standard",
+   "weight": "industry practice",
+   "status": "current version on the site",
+   "topics": [
+    "third"
+   ],
+   "subtopics": [
+    "third-correspondent"
+   ],
+   "what": "The questionnaire banks use to collect due diligence on respondent banks, with its guidance, glossary and FAQs.",
+   "reuse": "link only",
+   "versions": [
+    {
+     "label": "Resources page",
+     "date": "",
+     "url": "https://wolfsberg-group.org/resources/correspondent-banking"
+    }
+   ]
+  },
+  {
+   "id": "lib-wolfsberg-principles",
+   "title": "Wolfsberg Group: Financial Crime Principles for Correspondent Banking (2022)",
+   "publisher": "Wolfsberg Group",
+   "kind": "industry standard",
+   "weight": "industry practice",
+   "status": "2022 edition",
+   "topics": [
+    "third"
+   ],
+   "subtopics": [
+    "third-correspondent"
+   ],
+   "what": "How to apply a risk-based approach to correspondent relationships: due diligence, enhanced measures for higher-risk respondents, periodic review.",
+   "reuse": "link only",
+   "versions": [
+    {
+     "label": "2022 edition (PDF)",
+     "date": "2022",
+     "url": "https://db.wolfsberg-group.org/assets/d39a5072-7fb6-4e31-9a87-9e54021ce71f/Wolfsberg%20Correspondent%20Banking%20Principles%202022.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lib-sanctions-map",
+   "title": "EU Sanctions Map: all EU restrictive measures by country and regime",
+   "publisher": "EU",
+   "kind": "official tool",
+   "weight": "binding",
+   "status": "updated continuously",
+   "topics": [
+    "sanctions"
+   ],
+   "subtopics": [
+    "sanc-screening"
+   ],
+   "what": "Which EU sanctions regimes exist, against whom, and the legal acts behind each. RegWatch lists every new act.",
+   "reuse": "link only",
+   "versions": [
+    {
+     "label": "Sanctions Map",
+     "date": "",
+     "url": "https://www.sanctionsmap.eu/"
+    }
+   ]
+  },
+  {
+   "id": "lib-ec-aml",
+   "title": "European Commission: anti-money laundering and countering the financing of terrorism at EU level",
+   "publisher": "European Commission",
+   "kind": "official page",
+   "weight": "information",
+   "status": "updated by the Commission",
+   "topics": [],
+   "what": "The Commission's overview of the EU AML framework, the package, and the supranational risk assessment.",
+   "reuse": "link only",
+   "versions": [
+    {
+     "label": "Commission page",
+     "date": "",
+     "url": "https://finance.ec.europa.eu/financial-crime/anti-money-laundering-and-countering-financing-terrorism-eu-level_en"
+    }
+   ]
+  },
+  {
+   "id": "lib-ctif",
+   "title": "CTIF-CFI: the Belgian Financial Intelligence Processing Unit",
+   "publisher": "CTIF-CFI",
+   "kind": "official page",
+   "weight": "information",
+   "status": "",
+   "topics": [
+    "str"
+   ],
+   "subtopics": [
+    "str-report"
+   ],
+   "what": "Where Belgian obliged entities report suspicions, with the FIU's reporting guidance and annual reports.",
+   "reuse": "link only",
+   "versions": [
+    {
+     "label": "Home page",
+     "date": "",
+     "url": "https://www.ctif-cfi.be/"
+    }
+   ]
+  },
+  {
+   "id": "lib-fsma-rba",
+   "title": "FSMA circular on the implementation of a risk-based approach to combating money laundering",
+   "publisher": "FSMA",
+   "kind": "guidance",
+   "weight": "supervisory expectation",
+   "status": "in force (French and Dutch only)",
+   "topics": [
+    "gov",
+    "cdd"
+   ],
+   "subtopics": [
+    "gov-bwra"
+   ],
+   "what": "How FSMA-supervised obliged entities apply the risk-based provisions of the Belgian law of 18 September 2017, and what the FSMA expects.",
+   "reuse": "link only",
+   "versions": [
+    {
+     "label": "FSMA announcement",
+     "date": "",
+     "url": "https://www.fsma.be/en/news/circular-implementation-risk-based-approach-combating-money-laundering"
+    }
+   ]
+  },
+  {
+   "id": "lib-fsma-org",
+   "title": "FSMA circular FSMA_2019_12: adequate organisational framework for combating money laundering and terrorist financing",
+   "publisher": "FSMA",
+   "kind": "guidance",
+   "weight": "supervisory expectation",
+   "status": "in force (French and Dutch only)",
+   "topics": [
+    "gov"
+   ],
+   "subtopics": [
+    "gov-policies",
+    "gov-functions"
+   ],
+   "what": "Organisation and internal control under the Belgian AML law, and the FSMA's expectations of supervised firms.",
+   "reuse": "link only",
+   "versions": [
+    {
+     "label": "FSMA announcement",
+     "date": "2019",
+     "url": "https://www.fsma.be/en/news/adequate-organizational-framework-combat-against-money-laundering-and-terrorist-financing"
+    }
+   ]
+  },
+  {
+   "id": "lib-fsma-questionnaire",
+   "title": "FSMA periodic questionnaire on the prevention of money laundering and terrorist financing",
+   "publisher": "FSMA",
+   "kind": "guidance",
+   "weight": "binding",
+   "status": "FSMA_2026_03 is the latest (12 February 2026)",
+   "topics": [
+    "gov"
+   ],
+   "subtopics": [
+    "gov-functions"
+   ],
+   "what": "The yearly AML questionnaire FSMA-supervised firms submit through FiMiS, with the contacts they must name. One circular per year.",
+   "reuse": "link only",
+   "versions": [
+    {
+     "label": "Circular FSMA_2026_03 (Dutch, PDF)",
+     "date": "2026-02-12",
+     "url": "https://www.fsma.be/sites/default/files/media/files/2026-02/fsma_2026_03_nl.pdf"
+    },
+    {
+     "label": "Earlier edition (announcement)",
+     "date": "",
+     "url": "https://www.fsma.be/en/news/periodic-questionnaire-prevention-money-laundering-and-terrorist-financing-7"
+    },
+    {
+     "label": "Earlier edition (announcement)",
+     "date": "",
+     "url": "https://www.fsma.be/en/news/periodic-questionnaire-prevention-money-laundering-and-terrorist-financing-6"
+    },
+    {
+     "label": "Earlier edition (announcement)",
+     "date": "",
+     "url": "https://www.fsma.be/en/news/periodic-questionnaire-prevention-money-laundering-and-terrorist-financing-5"
+    }
+   ]
+  }
+ ]
+}
