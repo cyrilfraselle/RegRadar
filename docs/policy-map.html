@@ -36,6 +36,7 @@
   .pm-state{font-size:12px;font-weight:700}
   .pm-ai{font-size:13px;margin-top:8px;padding:8px 10px;border-radius:8px;border:1px dashed var(--rr-line)}
   .pm-empty{color:var(--rr-text-2);font-size:14px}
+  .pm-rel{font-size:12.5px;color:var(--rr-text-2);margin:8px 0 0;line-height:1.6}.pm-rel a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 </style>
 </head>
 <body>
@@ -78,11 +79,12 @@
 </main>
 <script src="ai.js"></script>
 <script src="policy-map.js"></script>
+<script src="library-data.js"></script>
 <script>
 (function(){
   'use strict';
   var $=function(id){return document.getElementById(id);};
-  var OBL=[], BYID={}, RES=null, FILTER='', KEY='regradar-policy-map';
+  var OBL=[], BYID={}, RES=null, FILTER='', KEY='regradar-policy-map', LIB=null, TOPICS=null;
   var store=window.RegAI?RegAI.createStore(localStorage, sessionStorage):null;
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return{}}}
@@ -125,8 +127,10 @@
       +(aiReady()?'<button class="btn sm quiet" type="button" data-act="ai" data-id="'+r.id+'">Check with AI</button>':'<a class="btn sm quiet" href="ask.html">Set up AI to check</a>')
       +(d?'<span class="pm-state">'+(d==='accepted'?'Accepted':'Rejected')+'</span>':'')+'</div><div id="ai-'+r.id+'" aria-live="polite"></div>'
       :'<div class="pm-act"><a class="btn sm" href="workspace.html?open='+esc(r.id)+'">Open in the register</a></div>';
+    var rel=LIB?LibraryData.related(LIB,TOPICS,o,3):[];
+    var relH=rel.length?'<p class="pm-rel"><b>Suggested reading:</b> '+rel.map(function(d){return '<a href="'+esc(/^https?:\/\//.test(d.url)?d.url:'#')+'" target="_blank" rel="noopener">'+esc(d.publisher)+': '+esc(d.title.length>70?d.title.slice(0,68)+'…':d.title)+'</a>';}).join(' · ')+' <a href="library.html?q='+encodeURIComponent(o.topic)+'">More in the Library</a></p>':'';
     return '<article class="pm-item lv-'+r.level+'"><div class="pm-top"><h3>'+esc(o.legal_basis)+' · '+esc(o.topic)+'</h3><span class="pm-lv"><span class="dot"></span>'+LBL[r.level]+'</span></div>'
-      +'<p class="pm-what">'+esc(o.what)+'</p><div class="pm-pair">'+pol+law+'</div>'+miss+act+'</article>';
+      +'<p class="pm-what">'+esc(o.what)+'</p><div class="pm-pair">'+pol+law+'</div>'+miss+relH+act+'</article>';
   }
   function csv(){
     var rows=[['Obligation','Legal basis','Topic','Result','Your decision','Policy passage']];
@@ -157,6 +161,9 @@
   fetch('data/obligations.json').then(function(r){return r.json();}).then(function(j){
     OBL=j.obligations||[]; OBL.forEach(function(o){BYID[o.id]=o;}); $('pmN').textContent=OBL.length;
     if(ST.text){$('pmText').value=ST.text;run();}
+    Promise.all(['data/sources/entries.json','data/library-seed.json','data/topics.json'].map(function(u){return fetch(u).then(function(r){return r.json();});})).then(function(x){
+      TOPICS=x[2]; LIB=LibraryData.build({entries:x[0],seed:x[1],topics:x[2]}); if(RES)render();
+    }).catch(function(){});
   }).catch(function(){$('pmList').innerHTML='<p class="pm-empty">The obligation register could not be loaded. Reload the page.</p>';});
 })();
 </script>

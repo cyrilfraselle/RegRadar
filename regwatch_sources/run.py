@@ -665,6 +665,11 @@ class Engine:
         n_deadlines = self.deadlines()
         cov = self.coverage() if self.do_coverage else []
         feed = self.feed()
+        try:   # guidance index for Ask the law and Map a policy; never fails the run
+            from . import guidance
+            self.run["guidance"] = guidance.build(self.dir, self.dir.parent / "library-seed.json", self.dir.parent / "guidance-index.json")
+        except Exception as e:  # noqa: BLE001
+            self.run.setdefault("errors", []).append(f"guidance index: {e}")
         self.run["duration_s"] = round(time.monotonic() - t0, 1)
         self.write(n_deadlines, cov, feed)
         return self.run
