@@ -1,19 +1,23 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-11-28T14:59:47+00:00"
+  "generated": "2026-11-29T14:58:56+00:00"
  },
  "run": {
-  "duration_s": 194.0,
-  "requests": 82,
-  "bytes": 8249241,
-  "not_modified_304": 0,
+  "duration_s": 92.0,
+  "requests": 26,
+  "bytes": 941210,
+  "not_modified_304": 2,
   "retries": 0,
-  "http_errors": 0,
+  "http_errors": 3,
   "robots_blocked": 0,
-  "politeness_wait_s": 141.0,
+  "politeness_wait_s": 62.3,
   "budget": 220,
-  "errors": []
+  "errors": [
+   "nbb-supervision-news: HTTP 403 (bot challenge page)",
+   "nbb-aml-decisions: HTTP 403 (bot challenge page)",
+   "nbb-news: HTTP 403 (bot challenge page)"
+  ]
  },
  "sources": {
   "registered": 31,
@@ -21,17 +25,18 @@
   "planned": 6,
   "blocked": 4,
   "excluded": 2,
-  "polled_this_run": 19,
-  "skipped_not_due": 0,
+  "polled_this_run": 12,
+  "skipped_not_due": 4,
   "health": {
-   "healthy": 19
+   "healthy": 16,
+   "degraded": 3
   }
  },
  "entries": {
   "total": 644,
-  "in_scope": 277,
+  "in_scope": 253,
   "new": 0,
-  "changed": 0,
+  "changed": 2,
   "withdrawn": 0,
   "pending_docs": 0
  },
@@ -39,10 +44,10 @@
   "total": 259,
   "new": 0,
   "changed": 0,
-  "unchanged": 0,
+  "unchanged": 2,
   "errors": 0,
   "paragraphs": 15357,
-  "corpus_bytes": 4911864,
+  "corpus_bytes": 4903629,
   "corpus_warning": false
  },
  "freshness_hours": {
@@ -59,7 +64,7 @@
   "definition": "first_seen (engine) minus the publication date the source states (date only, so up to 24 h of the figure is the date's own precision). Entries found on the engine's first run are excluded from last_30_days because they are backfill."
  },
  "proposals_new": 0,
- "deadlines": 137,
+ "deadlines": 114,
  "coverage": [
   {
    "source": "eba-news",
@@ -86,13 +91,13 @@
  "feed": {
   "cards": 400,
   "tiers": {
-   "important": 185,
-   "critical": 66,
-   "info": 149
+   "critical": 24,
+   "important": 161,
+   "info": 215
   },
-  "news_cards": 145,
-  "news_dropped": 69,
-  "clustered_items": 526,
+  "news_cards": 129,
+  "news_dropped": 85,
+  "clustered_items": 527,
   "f028": {
    "archive_items": 834,
    "before": {
