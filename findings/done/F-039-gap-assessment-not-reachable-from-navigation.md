@@ -4,12 +4,12 @@ title: Gap assessment page (gaps.html) is not linked from the site navigation or
 area: shared
 severity: P2
 risk: low
-status: open
+status: fixed
 effort: S
 files:
   - docs/site-nav.js
 found: 2026-11-23
-fixed_by:
+fixed_by: Max navigation rework (9a6c60b), verified by audit 2026-11-30
 ---
 
 ## Evidence
@@ -29,3 +29,6 @@ Add `{ href: "gaps.html", t: "Gaps", d: "Obligations x controls: what is not cov
 
 ## How to verify
 Every page's nav shows "Gaps"; on gaps.html the Max group is highlighted; smoke stays at 0 new violations.
+
+## Resolution (audit 2026-11-30)
+`docs/site-nav.js` line 44 now lists `{ href: "gaps.html", t: "Gaps" }` in the Max area bar and line 56 maps `gaps.html` to the "max" area. Verified on origin/main 985555d.
