@@ -2,10 +2,502 @@
  "_meta": {
   "purpose": "Proposal stubs: inputs for human and fact-checker review of possible new or changed obligations. NOT obligations, never auto-published.",
   "method": "One stub per new or changed in-scope document version. Quotes are verbatim paragraphs (with locators) that carry normative wording and a topic tag; for a changed document only added paragraphs are quoted. 'may_touch' lists register obligations whose article the document cites or whose topic it shares.",
-  "generated": "2026-11-29T14:58:56+00:00",
-  "count": 106
+  "generated": "2026-11-30T18:16:56+00:00",
+  "count": 111
  },
  "proposals": [
+  {
+   "id": "prop-amla-library-65ef96fabeee-21eb098a",
+   "created": "2026-11-30T18:16:56+00:00",
+   "doc_id": "amla-library-65ef96fabeee",
+   "source": "amla-library",
+   "authority": "AMLA",
+   "title": "Annexes - draft ITS Art 69(3) AMLR",
+   "url": "https://www.amla.europa.eu/document/download/745d97b0-f616-4ff2-90d5-f91713b610bc_en?filename=Annexes%20to%20Draft%20ITS%20Art%2069%283%29%20AMLR.pdf",
+   "type": "rts_its_draft",
+   "status": "draft",
+   "change": "new",
+   "what_changed": {
+    "summary": "new document"
+   },
+   "topics": [
+    "cdd",
+    "cdd-natural-person",
+    "cdd-legal-entity",
+    "pep",
+    "reporting-str",
+    "governance-risk-assessment",
+    "sanctions",
+    "crypto-assets",
+    "transfers-of-funds"
+   ],
+   "may_touch": {
+    "obligations": [
+     {
+      "obligation_id": "AMLR-art19",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art20",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art21",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art22",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art23",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art25",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art42",
+      "why": [
+       "topic PEP"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art46",
+      "why": [
+       "topic PEP"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art69",
+      "why": [
+       "topic STR/SAR"
+      ]
+     }
+    ],
+    "topics": [
+     "cdd",
+     "cdd-natural-person",
+     "cdd-legal-entity",
+     "pep",
+     "reporting-str",
+     "governance-risk-assessment",
+     "sanctions",
+     "crypto-assets",
+     "transfers-of-funds"
+    ]
+   },
+   "quotes": [
+    {
+     "text": "The information related to the reporting obliged entity and its registration and submission process such as its identity, the related contact details, or the authentication or signature of the report, shall be set and collected by FIUs as technical reporting requirements that are not covered by this Regulation.",
+     "loc": "p. 2, para 5",
+     "topics": [
+      "reporting-str"
+     ],
+     "why": "normative wording (shall) on reporting-str"
+    },
+    {
+     "text": "Mandatory ASR.02.01-C0440 - Other ASR.02.01C0460 Natural person Person details Nationality(ies) Nationalities of the natural person, or statelessness and refugee/subsidiary protection status, where applicable. In cas of several known nationalities, all should be indicated (multiple occurrence possible). Mandatory / Mandatory if available ASR.02.01-C0270 - Customer within a business relationship for whom CDD is performed under art. 19 AMLR; Person conducting a transaction within a business relationship for whom CDD is performed under art. 19 AMLR; Prospective customer for whom CDD has been performed ASR.02.01C0470 Natural person Person details Gender Gender indicated on the identification document used to identify the person. FIUrequired",
+     "loc": "p. 20, para 4",
+     "topics": [
+      "cdd"
+     ],
+     "why": "normative wording (should) on cdd"
+    },
+    {
+     "text": "Mandatory ASR.02.01-C0440 - Other ASR.02.01C0460 Natural person Person details Nationality(ies) Nationalities of the natural person, or statelessness and refugee/subsidiary protection status, where applicable. In case of several known nationalities, all should be indicated (multiple occurrence possible). Mandatory / Mandatory if available ASR.02.01-C0270 - Customer within a business relationship for whom CDD is performed under art. 19 AMLR; Person conducting a transaction within a business relationship for whom CDD is performed under art. 19 AMLR;",
+     "loc": "p. 35, para 9",
+     "topics": [
+      "cdd"
+     ],
+     "why": "normative wording (should) on cdd"
+    }
+   ],
+   "review_status": "needs-review"
+  },
+  {
+   "id": "prop-amla-instruments-84122fe5a17a-336f8ccd",
+   "created": "2026-11-30T18:16:56+00:00",
+   "doc_id": "amla-instruments-84122fe5a17a",
+   "source": "amla-instruments",
+   "authority": "AMLA",
+   "title": "Draft Implementing Technical Standards on the format for reporting suspicions and providing transaction records",
+   "url": "https://www.amla.europa.eu/document/download/2fdcdea1-1a17-4668-849c-d5bc762fb391_en?filename=Final%20Report%20-%20draft%20ITS%2069%283%29%20AMLR.pdf",
+   "type": "rts_its_draft",
+   "status": "final (submitted to the Commission)",
+   "change": "new",
+   "what_changed": {
+    "summary": "new document"
+   },
+   "topics": [
+    "cdd",
+    "reporting-str",
+    "crypto-assets",
+    "transfers-of-funds",
+    "training",
+    "payments-emoney"
+   ],
+   "may_touch": {
+    "obligations": [
+     {
+      "obligation_id": "AMLR-art69",
+      "why": [
+       "cites AMLR Art. 69",
+       "topic STR/SAR"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art19",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art20",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art21",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art22",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art23",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art25",
+      "why": [
+       "topic CDD"
+      ]
+     }
+    ],
+    "topics": [
+     "cdd",
+     "reporting-str",
+     "crypto-assets",
+     "transfers-of-funds",
+     "training",
+     "payments-emoney"
+    ]
+   },
+   "quotes": [
+    {
+     "text": "Data points referred to as “mandatory if available” shall be required by FIUs and provided by obliged entities where the information is available to the obliged entity at the time of reporting and shall not prevent the submission of a report, notwithstanding further investigation conducted on the basis of other legal obligations related to customer due diligence or transaction monitoring or upon general request from FIUs, and in compliance with Article 73(1) of Regulation (EU) 2024/1624.",
+     "loc": "p. 13, para 6",
+     "topics": [
+      "cdd",
+      "ongoing-monitoring",
+      "reporting-str"
+     ],
+     "why": "normative wording (shall) on cdd, ongoing-monitoring, reporting-str"
+    },
+    {
+     "text": "(8) Due to the customer due diligence obligations laid down by Chapter III of Regulation (EU) 2024/1624 and the technical standards deriving from them, obliged entities should collect various information from their customers, business relationships, occasional or linked transactions. This Regulation takes into account the collected information stemming from this obligation to determine some of the characteristics of the data points to be used for reporting suspicions.",
+     "loc": "p. 9, para 5",
+     "topics": [
+      "cdd",
+      "reporting-str"
+     ],
+     "why": "normative wording (should) on cdd, reporting-str"
+    },
+    {
+     "text": "For example, an obliged entity operating in multiple Member States must maintain separate reporting structures to reflect different templates and their respective interpretation, leading to increased compliance costs; FIUs receiving reports on suspicions with varying levels of information and details face higher processing times, leading to delayed risk assessments for obliged entities. For obliged entities in the non-financial sector, unclear terminology, often shaped by data requirements; in the financial sector, may lead to underreporting of suspicions as a result of ambiguous requirements. In the absence of binding technical specifications, obliged entities would continue using national templates, perpetuating asymmetry in data exchange and hindering effective ML/TF detection.",
+     "loc": "p. 20, para 4",
+     "topics": [
+      "reporting-str",
+      "governance-risk-assessment"
+     ],
+     "why": "normative wording (must) on reporting-str, governance-risk-assessment"
+    },
+    {
+     "text": "Current reporting practices across the EU display a high degree of heterogeneity regarding their structures and content. It leads to difficulties for FIUs when exchanging information between them or with EU stakeholders, and for obliged entities when operating cross border. To address these difficulties, the proposed draft ITS specifies the format to be used, defined as the data points that shall or can be required by FIUs and their description, treatment and dependency rules between them. Their technical specifications, namely the form under which those data points are to be provided, are set out in an interpretative note. It sets out the full list of data points that may be potentially submitted to the FIU in all possible cases.",
+     "loc": "p. 3, para 2",
+     "topics": [
+      "reporting-str"
+     ],
+     "why": "normative wording (shall) on reporting-str"
+    },
+    {
+     "text": "It should be noted that not all these data points will be required for the submission of a report of suspicion: the draft ITS introduces several datasets tailored to the various categories of obliged entities (through the presence or not of some data points, and specific guidance and values provided in the interpretative note), and to the type of suspicion they report (through treatment and dependency rules).",
+     "loc": "p. 3, para 3",
+     "topics": [
+      "reporting-str"
+     ],
+     "why": "normative wording (should) on reporting-str"
+    },
+    {
+     "text": "The Annexes intend to set out the full list of data points that may be potentially submitted to the FIU in all possible cases. It should be noted that not all of these data points will be required for the submission of a report of suspicion. Rather, reporting entities will be presented with a structured subset of data points, tailored in particular to the type of activity and the nature of the suspicion reported.",
+     "loc": "p. 4, para 6",
+     "topics": [
+      "reporting-str"
+     ],
+     "why": "normative wording (should) on reporting-str"
+    }
+   ],
+   "review_status": "needs-review"
+  },
+  {
+   "id": "prop-amla-instruments-7a222d3e9b70-fabf55ee",
+   "created": "2026-11-30T18:16:56+00:00",
+   "doc_id": "amla-instruments-7a222d3e9b70",
+   "source": "amla-instruments",
+   "authority": "AMLA",
+   "title": "Draft Regulatory Technical Standards on cross-border information exchange between Financial Intelligence Units",
+   "url": "https://www.amla.europa.eu/document/download/30577561-f478-42ad-9509-25639291d0a0_en?filename=Final%20Report%20-%20draft%20RTS%20under%2031%283%29%20AMLD.pdf",
+   "type": "rts_its_draft",
+   "status": "final (submitted to the Commission)",
+   "change": "new",
+   "what_changed": {
+    "summary": "new document"
+   },
+   "topics": [
+    "cdd",
+    "cdd-natural-person",
+    "pep",
+    "beneficial-ownership",
+    "reporting-str",
+    "governance-risk-assessment",
+    "crypto-assets"
+   ],
+   "may_touch": {
+    "obligations": [
+     {
+      "obligation_id": "AMLR-art69",
+      "why": [
+       "cites AMLR Art. 69",
+       "topic STR/SAR"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art19",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art20",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art21",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art22",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art23",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art24",
+      "why": [
+       "topic UBO"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art25",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art42",
+      "why": [
+       "topic PEP"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art46",
+      "why": [
+       "topic PEP"
+      ]
+     }
+    ],
+    "topics": [
+     "cdd",
+     "cdd-natural-person",
+     "pep",
+     "beneficial-ownership",
+     "reporting-str",
+     "governance-risk-assessment",
+     "crypto-assets"
+    ]
+   },
+   "quotes": [
+    {
+     "text": "Selection criteria for cross-border dissemination are based on the existence of links between another Member State and either the primary subjects of the report, financial assets associated with them, or subjects for whom a full positive match is obtained through the FIU.net cross-matching functionality. For natural persons, such links are identified primarily on the basis of the usual place of residence or the country where the natural person is subject to criminal investigation. Where these primary criteria cannot be established, a second tier of indicators, including nationality(ies), country of birth and the issuing country of identification documents are set out and should be applied in order of priority. For legal persons, the relevant links include the place where the business takes place, the country where the address or the official office of the legal entity is registered, as well as the jurisdictions where the entity is subject to criminal or administrative proceedings, complemented by a second tier based on the country of creation. In both cases, second-tier criteria are applied only where information relating to the first tier is unavailable or where the first-tier cri",
+     "loc": "p. 7, para 5",
+     "topics": [
+      "cdd-natural-person",
+      "reporting-str"
+     ],
+     "why": "normative wording (should) on cdd-natural-person, reporting-str"
+    },
+    {
+     "text": "1. In order to identify the cross-border disseminations of interest, the receiving FIU shall apply relevance criteria deemed necessary, including those related to the domestic risk-based approach based on National Risk Assessment and, as appropriate, the elements set out in the non-exhaustive list referred to in Article 7(3) of this Regulation, which shall contribute to the establishment of the risk scorecard.",
+     "loc": "p. 18, para 7",
+     "topics": [
+      "reporting-str",
+      "governance-risk-assessment"
+     ],
+     "why": "normative wording (shall) on reporting-str, governance-risk-assessment"
+    },
+    {
+     "text": "Several respondents questioned the use of financial ranking as a qualifying criterion for the identification of primary subjects. They argued that a subject’s relevance to a report of suspicion cannot be adequately assessed solely on the basis of the value or volume of transactions associated with that subject. In particular, respondents noted that, in certain typologies such as crypto-asset cases, money mule schemes and terrorist financing, subjects involved in lowvalue transactions may nonetheless play a central role in the suspected activity, while subjects associated with higher transaction volumes may be of lesser relevance. Concerns were also raised that the methodology could disadvantage reports involving a large number of subjects, as the relative ranking of each subject would decrease as additional subjects are included. Furthermore, respondents questioned the operational feasibility of calculating such a ranking, stressing that any assessment of this nature should be automated and not rely on manual calculations by obliged entities. Against this background, some respondents proposed either removing the financial ranking altogether as a qualifying criterion or lowering the",
+     "loc": "p. 27, para 2",
+     "topics": [
+      "reporting-str",
+      "crypto-assets"
+     ],
+     "why": "normative wording (should) on reporting-str, crypto-assets"
+    },
+    {
+     "text": "AMLA’s assessment AMLA did not accept these suggestions and consequently did not amend the draft RTS. The proposed additional criteria would require the transmitting FIU to carry out a degree of analysis before determining whether a report of suspicion should be transmitted as a cross-border report or a cross-border dissemination. However, the objective of the RTS is to establish a framework that allows potentially relevant information to be transmitted promptly upon receipt of a report of suspicion, on the basis of objective and readily identifiable criteria. Requiring the transmitting FIU to assess elements such as beneficial ownership structures, indirect involvement in the suspicious activity, the relevance of professional intermediaries, sanctions status, political exposure, or other contextual indicators would shift the process from a transmission exercise to an analytical assessment, thereby undermining the timely exchange of information envisaged by the Level 1 framework.",
+     "loc": "p. 29, para 3",
+     "topics": [
+      "beneficial-ownership",
+      "reporting-str"
+     ],
+     "why": "normative wording (should) on beneficial-ownership, reporting-str"
+    },
+    {
+     "text": "In this context, the third subparagraph of Article 31(1) of Directive (EU) 2024/1640 provides that, where a report of suspicion concerns another Member State, the FIU shall “promptly forward the report, or all the relevant information obtained from it, to the FIU of that other Member State”. For the purposes of this draft RTS, these two alternatives are operationalized as distinct forms of cross-border transmission. The forwarding of the whole report corresponds to so-called CrossBorder Reports, while the forwarding of all relevant information obtained from the report corresponds to Cross-Border Disseminations.",
+     "loc": "p. 3, para 3",
+     "topics": [
+      "reporting-str"
+     ],
+     "why": "normative wording (shall) on reporting-str"
+    },
+    {
+     "text": "This draft RTS specifies harmonized relevance and selection criteria for determining when a report of suspicion concerns another Member State and should be transmitted as a Cross-Border Report or Cross-Border Dissemination to one or more other FIUs. It forms a key component of the EU framework to enhance effective, timely and proportionate cooperation among FIUs.",
+     "loc": "p. 3, para 4",
+     "topics": [
+      "reporting-str"
+     ],
+     "why": "normative wording (should) on reporting-str"
+    }
+   ],
+   "review_status": "needs-review"
+  },
+  {
+   "id": "prop-amla-news-c19461d56dd9-421593ee",
+   "created": "2026-11-30T18:16:56+00:00",
+   "doc_id": "amla-news-c19461d56dd9",
+   "source": "amla-news",
+   "authority": "AMLA",
+   "title": "Press Release: AMLA finalises common criteria for cross-border sharing of financial intelligence",
+   "url": "https://www.amla.europa.eu/press-release-amla-finalises-common-criteria-cross-border-sharing-financial-intelligence_en",
+   "type": "supervisory_communication",
+   "status": "published",
+   "change": "new",
+   "what_changed": {
+    "summary": "new document"
+   },
+   "topics": [
+    "reporting-str"
+   ],
+   "may_touch": {
+    "obligations": [
+     {
+      "obligation_id": "AMLR-art69",
+      "why": [
+       "topic STR/SAR"
+      ]
+     }
+    ],
+    "topics": [
+     "reporting-str"
+    ]
+   },
+   "quotes": [
+    {
+     "text": "Today, there are no harmonised and binding criteria for determining when a report concerns another Member State and should be shared with its FIU. This can result in both under-sharing and over-sharing of information across the EU. The RTS address this with objective and largely automatable selection criteria, and clarify how information is exchanged through FIU.net, the secure channel for FIU cooperation.",
+     "loc": "Closing a gap in cross-border cooperation, para 1",
+     "topics": [
+      "reporting-str"
+     ],
+     "why": "normative wording (should) on reporting-str"
+    }
+   ],
+   "review_status": "needs-review"
+  },
+  {
+   "id": "prop-amla-library-b0d45c8d6791-89920254",
+   "created": "2026-11-30T18:16:56+00:00",
+   "doc_id": "amla-library-b0d45c8d6791",
+   "source": "amla-library",
+   "authority": "AMLA",
+   "title": "Press Release - AMLA finalises common criteria for cross-border sharing of financial intelligence",
+   "url": "https://www.amla.europa.eu/document/download/557302be-7fad-4319-8e8d-406a19dc439e_en?filename=Press%20Release%20-%20AMLA%20finalises%20common%20criteria%20for%20cross-border%20sharing%20of%20financial%20intelligence.pdf",
+   "type": "supervisory_communication",
+   "status": "published",
+   "change": "new",
+   "what_changed": {
+    "summary": "new document"
+   },
+   "topics": [
+    "reporting-str"
+   ],
+   "may_touch": {
+    "obligations": [
+     {
+      "obligation_id": "AMLR-art69",
+      "why": [
+       "topic STR/SAR"
+      ]
+     }
+    ],
+    "topics": [
+     "reporting-str"
+    ]
+   },
+   "quotes": [
+    {
+     "text": "The Authority for Anti-Money Laundering and Countering the Financing of Terrorism (AMLA) Messeturm Frankfurt, Friedrich-Ebert-Anlage 49, 60308 Frankfurt am Main, GERMANY email: media@amla.europa.eu | amla.europa.eu PRESS RELEASE Frankfurt am Main, 30 November 2026 AMLA finalises common criteria for cross-border sharing of financial intelligence AMLA has submitted final draft Regulatory Technical Standards (RTS) to the European Commission that establish common criteria for determining whether a report of suspicions concerns another Member State. The standards will help Financial Intelligence Units (FIUs) share relevant information across the EU more consistently and effectively. Closing a gap in cross-border cooperation Today, there are no harmonised and binding criteria for determining when a report concerns another Member State and should be shared with its FIU. This can result in both under-sharing and over-sharing of information across the EU. The RTS address this with objective and largely automatable selection criteria, and clarify how information is exchanged through FIU.net, the secure channel for FIU cooperation.",
+     "loc": "p. 1, para 1",
+     "topics": [
+      "reporting-str"
+     ],
+     "why": "normative wording (should) on reporting-str"
+    }
+   ],
+   "review_status": "needs-review"
+  },
   {
    "id": "prop-celex-32026D2622-9d56e01c",
    "created": "2026-11-26T16:20:40+00:00",
