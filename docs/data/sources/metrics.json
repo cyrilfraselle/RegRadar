@@ -1,23 +1,19 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-02T01:06:29+00:00"
+  "generated": "2026-12-03T06:10:17+00:00"
  },
  "run": {
-  "duration_s": 81.8,
-  "requests": 28,
-  "bytes": 1079613,
-  "not_modified_304": 2,
+  "duration_s": 94.1,
+  "requests": 32,
+  "bytes": 3145074,
+  "not_modified_304": 0,
   "retries": 0,
-  "http_errors": 3,
+  "http_errors": 1,
   "robots_blocked": 0,
-  "politeness_wait_s": 67.7,
+  "politeness_wait_s": 66.1,
   "budget": 220,
-  "errors": [
-   "nbb-supervision-news: HTTP 403 (bot challenge page)",
-   "nbb-aml-decisions: HTTP 403 (bot challenge page)",
-   "nbb-news: HTTP 403 (bot challenge page)"
-  ]
+  "errors": []
  },
  "sources": {
   "registered": 31,
@@ -25,46 +21,45 @@
   "planned": 6,
   "blocked": 4,
   "excluded": 2,
-  "polled_this_run": 12,
+  "polled_this_run": 15,
   "skipped_not_due": 4,
   "health": {
-   "healthy": 16,
-   "degraded": 3
+   "healthy": 19
   }
  },
  "entries": {
-  "total": 679,
-  "in_scope": 263,
-  "new": 12,
-  "changed": 2,
-  "withdrawn": 0,
+  "total": 697,
+  "in_scope": 271,
+  "new": 18,
+  "changed": 0,
+  "withdrawn": 2,
   "pending_docs": 0
  },
  "documents": {
-  "total": 269,
-  "new": 2,
+  "total": 276,
+  "new": 7,
   "changed": 0,
-  "unchanged": 2,
+  "unchanged": 0,
   "errors": 0,
-  "paragraphs": 16634,
-  "corpus_bytes": 5336599,
+  "paragraphs": 17728,
+  "corpus_bytes": 5782883,
   "corpus_warning": false
  },
  "freshness_hours": {
   "this_run": {
-   "n": 11,
-   "p50": 25.1,
-   "p90": 25.1
+   "n": 16,
+   "p50": 30.2,
+   "p90": 42.2
   },
   "last_30_days": {
-   "n": 243,
+   "n": 259,
    "p50": 16.3,
    "p90": 38.2
   },
   "definition": "first_seen (engine) minus the publication date the source states (date only, so up to 24 h of the figure is the date's own precision). Entries found on the engine's first run are excluded from last_30_days because they are backfill."
  },
- "proposals_new": 0,
- "deadlines": 120,
+ "proposals_new": 5,
+ "deadlines": 128,
  "coverage": [
   {
    "source": "eba-news",
@@ -91,24 +86,24 @@
  "feed": {
   "cards": 400,
   "tiers": {
-   "critical": 26,
-   "important": 166,
-   "info": 208
+   "critical": 29,
+   "important": 170,
+   "info": 201
   },
-  "news_cards": 134,
-  "news_dropped": 80,
-  "clustered_items": 532,
+  "news_cards": 138,
+  "news_dropped": 76,
+  "clustered_items": 530,
   "f028": {
-   "archive_items": 854,
+   "archive_items": 867,
    "before": {
-    "critical": 301,
-    "share": 0.352,
-    "informational": 154,
-    "distinct_stories": 284
+    "critical": 308,
+    "share": 0.355,
+    "informational": 159,
+    "distinct_stories": 290
    },
    "after": {
     "critical": 3,
-    "share": 0.004,
+    "share": 0.003,
     "informational": 0,
     "distinct_stories": 3,
     "note": "v2 tier: in-scope (topic-tagged) primary legislation, standards, guidelines, enforcement or open consultations; news never critical; duplicates collapse into one story card"
