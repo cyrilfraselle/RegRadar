@@ -2,10 +2,75 @@
  "_meta": {
   "purpose": "Proposal stubs: inputs for human and fact-checker review of possible new or changed obligations. NOT obligations, never auto-published.",
   "method": "One stub per new or changed in-scope document version. Quotes are verbatim paragraphs (with locators) that carry normative wording and a topic tag; for a changed document only added paragraphs are quoted. 'may_touch' lists register obligations whose article the document cites or whose topic it shares.",
-  "generated": "2026-12-03T06:10:17+00:00",
-  "count": 116
+  "generated": "2026-12-04T14:18:12+00:00",
+  "count": 117
  },
  "proposals": [
+  {
+   "id": "prop-amla-reports-36e2b2ff3942-27cd4fdb",
+   "created": "2026-12-04T14:18:12+00:00",
+   "doc_id": "amla-reports-36e2b2ff3942",
+   "source": "amla-reports",
+   "authority": "AMLA",
+   "title": "Report on Central Contact Points",
+   "url": "https://www.amla.europa.eu/document/download/5d95fcc7-0508-49e2-9a2e-67bc165d2ff0_en?filename=Report%20on%20Central%20Contact%20Points.pdf",
+   "type": "supervisory_communication",
+   "status": "published",
+   "change": "new",
+   "what_changed": {
+    "summary": "new document"
+   },
+   "topics": [
+    "ongoing-monitoring",
+    "reporting-str",
+    "crypto-assets",
+    "outsourcing-reliance",
+    "payments-emoney"
+   ],
+   "may_touch": {
+    "obligations": [
+     {
+      "obligation_id": "AMLR-art26",
+      "why": [
+       "topic Transaction Monitoring"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art69",
+      "why": [
+       "topic STR/SAR"
+      ]
+     }
+    ],
+    "topics": [
+     "ongoing-monitoring",
+     "reporting-str",
+     "crypto-assets",
+     "outsourcing-reliance",
+     "payments-emoney"
+    ]
+   },
+   "quotes": [
+    {
+     "text": "Differences in the appointment and organisational structure of CCPs, including whether a CCP must be located within an agent, may be outsourced or must be directly employed by the appointing institution as well as clearer outsourcing requirements and a consistent approach to whether CCPs must file suspicious transaction reports directly.",
+     "loc": "p. 17, para 5",
+     "topics": [
+      "reporting-str",
+      "outsourcing-reliance"
+     ],
+     "why": "normative wording (must) on reporting-str, outsourcing-reliance"
+    },
+    {
+     "text": "2.2 Legal Mandate According to Article 41 AMLD6, Member States may require EMIs, PSPs and CASPs operating establishments in their territory other than a subsidiary or a branch, or operating in their territory through agents or distributors, or through other types of infrastructure, under the freedom to provide services, to appoint a central contact point in their territory. That central contact point shall ensure, on behalf of the obliged entity, compliance with AML/CFT rules and shall facilitate",
+     "loc": "p. 5, para 4",
+     "topics": [
+      "crypto-assets"
+     ],
+     "why": "normative wording (shall) on crypto-assets"
+    }
+   ],
+   "review_status": "needs-review"
+  },
   {
    "id": "prop-celex-32026R2665-98604e65",
    "created": "2026-12-03T06:10:17+00:00",
