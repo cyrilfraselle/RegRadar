@@ -1,0 +1,109 @@
+{
+  "_meta": {
+    "purpose": "Which country lists an EU obliged entity must take into account, what each one tells you and what it triggers. Read by docs/country-risk.html. Quotes are verbatim from docs/data/laws/32024R1624_EN.json (AMLR), checked by tests/country-lists.test.mjs.",
+    "applies": "The AMLR applies from 10 July 2027. Until then the same EU list of high-risk third countries applies under the current AML directive as transposed nationally (Belgium: law of 18 September 2017). The legal effects below are described under the AMLR.",
+    "not_legal_advice": "Information, not legal advice. Check the official list before relying on it.",
+    "updated": "2026-11-28"
+  },
+  "groups": [
+    { "id": "binding", "label": "Binding: you must act on it", "short": "Binding" },
+    { "id": "expected", "label": "Expected by supervisors: take it into account", "short": "Expected" },
+    { "id": "context", "label": "Context: useful risk indicators, your choice", "short": "Context" },
+    { "id": "excluded", "label": "Not used by default", "short": "Off" }
+  ],
+  "lists": [
+    {
+      "id": "eu_hrtc", "group": "binding", "field": "eu_hrtc",
+      "name": "EU list of high-risk third countries",
+      "publisher": "European Commission (delegated regulation)",
+      "tells_you": "The country has significant strategic deficiencies in its AML/CFT regime.",
+      "you_must": "Apply enhanced due diligence to business relationships and occasional transactions involving persons from that country, plus any specific countermeasures the delegated act names.",
+      "floor": "high", "floor_locked": true,
+      "law": { "celex": "32024R1624", "art": "29", "para": "4", "quote": "obliged entities shall apply enhanced due diligence measures listed in Article 34(4) with respect to the business relationships or occasional transactions involving natural or legal persons from that third country" },
+      "source_url": "https://eur-lex.europa.eu/eli/reg_del/2016/1675/oj/eng",
+      "rhythm": "Amended by delegated regulation, usually a few weeks after each FATF plenary."
+    },
+    {
+      "id": "eu_weak", "group": "binding", "field": null,
+      "name": "EU list of third countries with compliance weaknesses (new under the AMLR)",
+      "publisher": "European Commission (delegated regulation, not yet adopted)",
+      "tells_you": "The country has compliance weaknesses; the FATF list of jurisdictions under increased monitoring is the baseline.",
+      "you_must": "Apply the specific enhanced due diligence measures that the delegated act will name.",
+      "floor": null, "floor_locked": true,
+      "law": { "celex": "32024R1624", "art": "30", "para": "4", "quote": "shall identify the specific enhanced due diligence measures among those listed in Article 34(4), that obliged entities shall apply to mitigate risks related to business relationships or occasional transactions involving natural or legal persons from that third country" },
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng",
+      "rhythm": "Not adopted yet. Until it exists, the FATF grey list below is the reference.",
+      "status": "not_yet"
+    },
+    {
+      "id": "sanctions_regimes", "group": "binding", "field": null,
+      "name": "EU and UN sanctions regimes",
+      "publisher": "Council of the EU (CFSP decisions and regulations); UN Security Council",
+      "tells_you": "Restrictive measures exist against persons, entities or sectors linked to the country. A regime does not ban the whole country.",
+      "you_must": "Screen customers and payments against the sanctions lists, freeze and report matches. This is a screening duty, not a country score.",
+      "floor": null, "floor_locked": true,
+      "law": { "celex": "32024R1624", "art": "9", "para": "1", "quote": "Obliged entities shall have in place internal policies, procedures and controls in order to ensure compliance with this Regulation" },
+      "source_url": "https://www.sanctionsmap.eu/",
+      "rhythm": "Several acts a week. RegWatch lists each new act.",
+      "status": "not_in_data",
+      "note": "Not yet in RegRadar's country data: the per-country list of regimes from the EU Sanctions Map is still to be imported. The sanctions score below is an unsourced estimate and is off by default."
+    },
+    {
+      "id": "fatf_black", "group": "expected", "field": "fatf", "value": "black",
+      "name": "FATF: high-risk jurisdictions subject to a call for action (black list)",
+      "publisher": "Financial Action Task Force, after each plenary (February, June, October)",
+      "tells_you": "The FATF calls on its members to apply enhanced due diligence and, for the most serious cases, countermeasures.",
+      "you_must": "Not law in itself, but the Commission must take these calls into account and these countries are on the EU list. Treat them as at least High.",
+      "floor": "high", "floor_locked": true,
+      "law": { "celex": "32024R1624", "art": "29", "para": "3", "quote": "the Commission shall take into account calls for the application of enhanced due diligence measures and additional mitigating measures" },
+      "source_url": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions.html",
+      "rhythm": "Three times a year."
+    },
+    {
+      "id": "fatf_grey", "group": "expected", "field": "fatf", "value": "grey",
+      "name": "FATF: jurisdictions under increased monitoring (grey list)",
+      "publisher": "Financial Action Task Force, after each plenary",
+      "tells_you": "The country has committed to fix strategic deficiencies within agreed timeframes.",
+      "you_must": "Take it into account in your risk assessment. Under the AMLR it is the baseline for the EU list of countries with compliance weaknesses.",
+      "floor": "med", "floor_locked": false,
+      "law": { "celex": "32024R1624", "art": "30", "para": "3", "quote": "shall take into account, as a baseline for its assessment, information on jurisdictions under increased monitoring by international organisations and standard setters" },
+      "source_url": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions.html",
+      "rhythm": "Three times a year."
+    },
+    {
+      "id": "eu_tax", "group": "context", "field": "eu_tax", "value": "annex1",
+      "name": "EU list of non-cooperative jurisdictions for tax purposes (Annex I)",
+      "publisher": "Council of the EU",
+      "tells_you": "The country does not cooperate with the EU on tax good governance.",
+      "you_must": "A risk factor to weigh, not an AML listing. Many firms raise these countries to at least Medium.",
+      "floor": "med", "floor_locked": false, "floor_default": false,
+      "law": null,
+      "source_url": "https://www.consilium.europa.eu/en/policies/eu-list-of-non-cooperative-jurisdictions/",
+      "rhythm": "Revised twice a year (usually February and October)."
+    },
+    {
+      "id": "cpi", "group": "context", "field": "cpi",
+      "name": "Corruption Perceptions Index",
+      "publisher": "Transparency International (CC BY-ND 4.0, attribution required)",
+      "tells_you": "Perceived public-sector corruption, 0 (very corrupt) to 100 (very clean).",
+      "you_must": "Optional indicator in your weighting.", "floor": null, "law": null,
+      "source_url": "https://www.transparency.org/en/cpi", "rhythm": "Yearly."
+    },
+    {
+      "id": "ocindex", "group": "context", "field": "criminality",
+      "name": "Global Organized Crime Index (criminality, resilience, human trafficking)",
+      "publisher": "Global Initiative against Transnational Organized Crime (attribution required)",
+      "tells_you": "Scale of criminal markets and actors, and the state's resilience against them, 0 to 10.",
+      "you_must": "Optional indicators in your weighting.", "floor": null, "law": null,
+      "source_url": "https://ocindex.net/", "rhythm": "Every two years."
+    },
+    {
+      "id": "estimates", "group": "excluded", "field": "sanctions",
+      "name": "Sanctions exposure and financial secrecy estimates",
+      "publisher": "RegRadar seed data (analyst-assigned, no published method)",
+      "tells_you": "A rough 0 to 10 estimate. It cannot be traced to a published source.",
+      "you_must": "Off by default. Switch it on only if you can document why. To be replaced by the EU Sanctions Map regimes and the Tax Justice Network Financial Secrecy Index.",
+      "floor": null, "law": null, "source_url": "", "rhythm": "Not maintained."
+    }
+  ]
+}

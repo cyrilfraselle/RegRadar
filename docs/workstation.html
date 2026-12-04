@@ -1792,6 +1792,7 @@ const INV = (function(){
     if(typeof AcademyShell==='undefined') return true;
     const mods = AcademyShell.modules, P = AcademyShell.progress;
     const m = mods.find(x=>x.id==='ownership');
+    if(!m) return true;
     const doneCount = mods.filter(x=>(P.modules[x.id]||{}).done>0).length;
     return doneCount >= m.needs;
   }
@@ -2802,6 +2803,7 @@ const DK = (function(){
     if(typeof AcademyShell==='undefined') return true;
     const mods=AcademyShell.modules, P=AcademyShell.progress;
     const m=mods.find(x=>x.id==='desk');
+    if(!m) return true;   // the standalone Desk was retired (2026-11-28): the workstation's own Desk is always open
     const doneCount=mods.filter(x=>(P.modules[x.id]||{}).done>0).length;
     return doneCount>=m.needs;
   }

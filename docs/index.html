@@ -155,6 +155,20 @@ h2{font-size:clamp(40px,6vw,76px);line-height:1.02}
 .msg.me{margin-left:auto;background:rgba(91,140,255,.28)}
 
 .close{padding:clamp(96px,14vw,180px) 20px;text-align:center}
+.ai{padding:clamp(88px,12vw,160px) 0}
+.ai .wrap{max-width:1080px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+.ai h2{font-size:clamp(34px,4.4vw,58px);line-height:1.04;letter-spacing:-.03em}
+.ai .lead{margin-top:14px;font-size:clamp(17px,1.6vw,21px);max-width:60ch;color:var(--tl2,#3a4250)}
+.ai-rules{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.ai-rules li{font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid rgba(0,0,0,.12);color:#1b2130}
+.ai-list{list-style:none;margin:34px 0 0;padding:0;border-top:1px solid rgba(0,0,0,.12)}
+.ai-list li{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) 118px;gap:6px 22px;align-items:baseline;padding:18px 0;border-bottom:1px solid rgba(0,0,0,.12)}
+.ai-list b{font-size:clamp(18px,1.8vw,22px);letter-spacing:-.01em;color:#10131a}
+.ai-list span.d{font-size:15px;line-height:1.45;color:#2f3644}
+.ai-st{justify-self:end;font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.ai-st.live{background:#E3F4EC;color:#0d5434}.ai-st.wip{background:#FBEFD9;color:#6b4100}.ai-st.plan{background:#ECEEF2;color:#2f3644}
+.ai-list a{color:inherit}
+@media(max-width:760px){.ai-list li{grid-template-columns:minmax(0,1fr) auto}.ai-list span.d{grid-column:1/-1}}
 .close h2{font-size:clamp(56px,9vw,120px);max-width:14ch;margin:0 auto}
 .close p{margin:16px auto 0;font-size:clamp(20px,2vw,26px);color:var(--tl2);max-width:30ch;font-weight:500}
 .btn.dk{background:var(--tl);color:#fff}
@@ -347,7 +361,7 @@ footer p{max-width:70ch;margin:0 auto}
 
 <main id="main">
 
-<section class="hero dark" id="hero" data-cta-name="RegRadar" data-cta-label="Try Max" data-cta-href="workspace.html" data-cta-theme="dark">
+<section class="hero dark" id="hero" data-cta-name="RegRadar" data-cta-label="Try Max" data-cta-href="home.html" data-cta-theme="dark">
   <div class="hero-copy" id="heroCopy">
     <h1 class="split hero-h">Compliance made easy.</h1>
     <p class="sub">EU financial regulation, in one place.</p>
@@ -365,7 +379,7 @@ footer p{max-width:70ch;margin:0 auto}
   </div>
 </section>
 
-<section class="overview dark" id="tools" data-cta-name="RegRadar" data-cta-label="Try Max" data-cta-href="workspace.html" data-cta-theme="dark">
+<section class="overview dark" id="tools" data-cta-name="RegRadar" data-cta-label="Try Max" data-cta-href="home.html" data-cta-theme="dark">
   <div class="overview-in">
     <h2 class="split">Four tools.</h2>
     <ol class="tool-list" data-rise>
@@ -377,7 +391,7 @@ footer p{max-width:70ch;margin:0 auto}
   </div>
 </section>
 
-<section class="pin dark" id="stack" data-cta-name="Compliance" data-cta-label="Try Max" data-cta-href="workspace.html" data-cta-theme="dark">
+<section class="pin dark" id="stack" data-cta-name="Compliance" data-cta-label="Try Max" data-cta-href="home.html" data-cta-theme="dark">
   <div class="pin-inner">
     <div class="pin-copy">
       <h2 class="split tool-title">Compliance. From the law to the control.</h2>
@@ -399,7 +413,7 @@ footer p{max-width:70ch;margin:0 auto}
   </div>
 </section>
 
-<section class="tool dark" id="dashboard" data-cta-name="Compliance" data-cta-label="Try Max" data-cta-href="workspace.html" data-cta-theme="dark" data-nav-id="stack">
+<section class="tool dark" id="dashboard" data-cta-name="Compliance" data-cta-label="Try Max" data-cta-href="home.html" data-cta-theme="dark" data-nav-id="stack">
   <div class="wrap">
     <div class="copy" data-rise>
       <h2 class="split">Compliance. See what is open.</h2>
@@ -425,7 +439,7 @@ footer p{max-width:70ch;margin:0 auto}
   </div>
 </section>
 
-<section class="tool dark" id="suite" data-cta-name="Compliance" data-cta-label="Try Max" data-cta-href="workspace.html" data-cta-theme="dark" data-nav-id="stack">
+<section class="tool dark" id="suite" data-cta-name="Compliance" data-cta-label="Try Max" data-cta-href="home.html" data-cta-theme="dark" data-nav-id="stack">
   <div class="wrap">
     <div class="copy" data-rise>
       <h2 class="split">Compliance. All linked.</h2>
@@ -513,8 +527,8 @@ footer p{max-width:70ch;margin:0 auto}
 <section class="tool light" id="country" data-cta-name="Country Risk" data-cta-label="Try Country risk" data-cta-href="country-risk.html" data-cta-theme="light">
   <div class="wrap">
     <div class="copy" data-rise>
-      <h2 class="split">Country risk. Your model.</h2>
-      <p>Your weights. Your thresholds.</p>
+      <h2 class="split">Country risk. Every list explained.</h2>
+      <p>Legal minimums applied. Your weights on top.</p>
     </div>
     <div class="plane" data-tilt>
       <div class="slider"><label><span>FATF and EU listing</span></label><div class="track"><div class="fill" style="--w:82%;--d:.15"></div><div class="knob" style="--w:82%;--d:.15"></div></div></div>
@@ -525,10 +539,27 @@ footer p{max-width:70ch;margin:0 auto}
   </div>
 </section>
 
-<section class="close light" id="close" data-cta-name="RegRadar" data-cta-label="Open Max" data-cta-href="workspace.html" data-cta-theme="light" data-cta-hide>
+<section class="ai light" id="ai" data-cta-name="AI" data-cta-label="Map a policy" data-cta-href="policy-map.html" data-cta-theme="light">
+  <div class="wrap">
+    <h2 class="split">AI that shows its work.</h2>
+    <p class="lead">Every AI feature in RegRadar points to the text it relies on, checks its own quotes against that text, and leaves the decision to you.</p>
+    <ul class="ai-rules" aria-label="Rules every AI feature follows">
+      <li>Cites the source</li><li>Quotes checked word for word</li><li>Says when it does not know</li><li>You decide</li><li>Your text stays in your browser</li>
+    </ul>
+    <ul class="ai-list" aria-label="What the AI does in each tool">
+      <li><b><a href="policy-map.html">Map a policy</a></b><span class="d">Reads your AML policy and shows which obligation each passage answers, and which obligations nothing answers. You accept or reject each link.</span><span class="ai-st live">Live</span></li>
+      <li><b><a href="ask.html">Ask the law</a></b><span class="d">Answers questions from the text of 15 EU laws, with every quote checked against the article. Search works with no key; written answers use your own AI key.</span><span class="ai-st live">Live</span></li>
+      <li><b>RegWatch</b><span class="d">Says what a new text from AMLA, the EBA or the NBB changes for your firm, and which of your obligations and controls it touches.</span><span class="ai-st wip">In progress</span></li>
+      <li><b>Controls and evidence</b><span class="d">Drafts a control from an obligation, and checks that a test's evidence actually shows the control worked.</span><span class="ai-st plan">Planned</span></li>
+      <li><b>Academy</b><span class="d">Builds training from your own policies, so staff learn your procedures, not a generic course.</span><span class="ai-st plan">Planned</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="close light" id="close" data-cta-name="RegRadar" data-cta-label="Open Max" data-cta-href="home.html" data-cta-theme="light" data-cta-hide>
   <h2 class="split">Try it.</h2>
   <p>Runs in your browser.</p>
-  <div class="btns"><a class="btn dk" href="workspace.html">Open Max</a></div>
+  <div class="btns"><a class="btn dk" href="home.html">Open Max</a></div>
 </section>
 </main>
 

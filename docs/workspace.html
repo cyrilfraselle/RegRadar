@@ -74,12 +74,12 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to the workspace</a>
-<script src="site-nav.js?v=20261114a"></script>
+<script src="site-nav.js?v=20261128b"></script>
 
 <main id="main" class="wrap">
   <header class="head rr-band">
     <div>
-      <h1>Register</h1>
+      <h1>Obligations</h1>
       <p>Every obligation, the law behind it, the controls that answer it, and what is still open.</p>
     </div>
     <div class="head-tools">
@@ -344,6 +344,10 @@ function renderDetail(){
 }
 function renderAll(){
   $('tabOb').setAttribute('aria-selected',S.view==='obligations');$('tabCt').setAttribute('aria-selected',S.view==='controls');
+  /* One page, two views: the title and the Max area bar follow the view. */
+  var vh=document.querySelector('main .head h1'); if(vh) vh.textContent=S.view==='controls'?'Controls':'Obligations';
+  document.title='RegRadar: '+(S.view==='controls'?'Controls':'Obligations');
+  document.querySelectorAll('.rrs a.rrs-it').forEach(function(a){var h=a.getAttribute('href');if(h!=='workspace.html'&&h!=='workspace.html?view=controls')return;if((h==='workspace.html?view=controls')===(S.view==='controls'))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   renderKpis();renderFilters();renderItems();renderDetail();
   try{var u=new URL(location.href);u.search='';if(S.view==='controls')u.searchParams.set('view','controls');if(S.sel)u.searchParams.set(S.view==='controls'?'control':'open',S.sel);history.replaceState(null,'',u)}catch(e){}
 }

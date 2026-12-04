@@ -85,7 +85,7 @@ dialog li{margin-bottom:4px}
 </style>
 </head>
 <body>
-<script src="site-nav.js?v=20261114a"></script>
+<script src="site-nav.js?v=20261128b"></script>
 <a class="skip" href="#main">Skip to the question box</a>
 
 <main id="main" class="wrap">
@@ -102,6 +102,7 @@ dialog li{margin-bottom:4px}
       <div class="row">
         <button class="btn pri" type="submit" id="goBtn">Search the law</button>
         <label class="chk"><input type="checkbox" id="useReg"> Include my register for this question</label>
+        <label class="chk"><input type="checkbox" id="useGuid" checked> Include guidance (AMLA, EBA, Commission, NBB, FSMA, FATF, Wolfsberg)</label>
       </div>
       <div class="row">
         <span class="hint" id="modeLine"></span>
@@ -201,7 +202,7 @@ dialog li{margin-bottom:4px}
 'use strict';
 var AI=window.RegAI, $=function(id){return document.getElementById(id)};
 var store=AI.createStore(window.localStorage,window.sessionStorage);
-var ix=AI.createIndex(), CATALOG=[], SCOPE=[], LAST=null, CTL_BASE=[], busy=false, abortCtl=null;
+var GUIDANCE_LOADED=false, ix=AI.createIndex(), CATALOG=[], SCOPE=[], LAST=null, CTL_BASE=[], busy=false, abortCtl=null;
 var EXAMPLES=[
   'When must customer due diligence be applied to an occasional transaction?',
   'What extra measures apply to politically exposed persons?',
@@ -275,9 +276,10 @@ async function run(){
   try{
     setStatus('Preparing the search...');
     await ensureLoaded();
-    var useReg=$('useReg').checked;
+    var useReg=$('useReg').checked, useGuid=$('useGuid').checked;
     ix.setRegister(useReg?AI.registerPassagesFrom(AI.readLocalRegister(window.localStorage,CTL_BASE)):[]);
-    var r=ix.search(q,{k:settings().topK,celexes:SCOPE,includeRegister:useReg});
+    if(useGuid&&!GUIDANCE_LOADED){setStatus('Loading guidance…');try{var gi=await fetch('data/guidance-index.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()});ix.setGuidance(gi.passages||[]);GUIDANCE_LOADED=true}catch(e){setStatus('Guidance could not be loaded; searching the law only.')}}
+    var r=ix.search(q,{k:settings().topK,celexes:SCOPE,includeRegister:useReg,includeGuidance:useGuid});
     LAST={q:q,res:r,useReg:useReg,answer:null};
     renderResults();
     var hitLaws={};r.hits.forEach(function(h){if(h.celex)hitLaws[h.celex]=1});
@@ -290,12 +292,13 @@ async function run(){
   }finally{busy=false;$('goBtn').disabled=false}
 }
 
-function hitLabel(h){return h.kind==='register'?('Firm register: '+h.title):(h.name+', Article '+h.art)}
+function hitLabel(h){return h.kind==='register'?('Firm register: '+h.title):h.kind==='guidance'?(h.name+': '+h.title):(h.name+', Article '+h.art)}
+var MODE_NOTE={text:'Quoted from the publisher',summary:'Summary written by RegRadar, open the document',title:'Title only, open the document'};
 
 function renderResults(){
   var r=LAST.res,hits=r.hits;
   $('answerSec').hidden=true;$('answer').textContent='';$('banner').textContent='';$('checkTable').textContent='';$('ansActs').textContent='';
-  $('srcCount').textContent=hits.length?(hits.length+' articles, best match first'):'';
+  $('srcCount').textContent=hits.length?(hits.length+' passages (law and guidance), best match first'):'';
   var ex=r.query.expansions;
   $('expansion').textContent=ex.length?('Also searched for: '+ex.map(function(e){return e.from+' = '+e.to}).join('; ')+'.'):'';
   $('corpusLine').textContent='Loaded now: '+r.corpus.laws+' instruments, '+r.corpus.passages+' passages.';
@@ -311,10 +314,11 @@ function renderResults(){
     var meta=el('div','meta');
     meta.appendChild(el('span','sid',id));
     meta.appendChild(el('span','pill',h.kind==='register'?'My register':h.name));
+    if(h.kind==='guidance'){meta.appendChild(el('span','pill',h.weight||'guidance'));meta.appendChild(el('span','',MODE_NOTE[h.mode]||''));if(h.date)meta.appendChild(el('span','',h.date));}
     if(h.exact)meta.appendChild(el('span','pill ok','Exact reference'));
     if(h.chapter)meta.appendChild(el('span','',h.chapter));
     c.appendChild(meta);
-    var t=el('h3','',h.kind==='register'?h.title:('Article '+h.art+(h.title?': '+h.title:'')));t.id='h-'+id;c.appendChild(t);
+    var t=el('h3','',h.kind==='register'||h.kind==='guidance'?h.title:('Article '+h.art+(h.title?': '+h.title:'')));t.id='h-'+id;c.appendChild(t);
     var p=el('div','passage');
     AI.highlightSegments(h.text,r.query.terms).forEach(function(s){
       if(s.hit){var m=document.createElement('mark');m.textContent=s.text;p.appendChild(m)}else p.appendChild(document.createTextNode(s.text));
@@ -332,7 +336,8 @@ function renderResults(){
       fb.addEventListener('click',function(){toggleFull(c,h,fb)});acts.appendChild(fb);
       var a=el('a','btn sm','Open in the law reader');a.href=h.href;acts.appendChild(a);
       var cb=el('button','btn sm','Copy citation');cb.type='button';cb.addEventListener('click',function(){copy(citation(h),'Citation copied')});acts.appendChild(cb);
-    }else if(h.href){var a2=el('a','btn sm','Open in workspace');a2.href=h.href;acts.appendChild(a2)}
+    }else if(h.kind==='guidance'&&/^https?:\/\//.test(h.href)){var ag=el('a','btn sm','Open at the source');ag.href=h.href;ag.target='_blank';ag.rel='noopener';acts.appendChild(ag);if(h.reuse)acts.appendChild(el('span','small',h.reuse))}
+    else if(h.href){var a2=el('a','btn sm','Open in workspace');a2.href=h.href;acts.appendChild(a2)}
     acts.appendChild(el('span','sent',i<nSend&&modelReady()?'Would be sent to the model if you ask':''));
     c.appendChild(acts);box.appendChild(c);
   });
@@ -492,7 +497,7 @@ function checkedText(res,P){
     'Checked '+new Date().toISOString().slice(0,10)+': '+res.verification.counts.quotes+' quotation(s) found verbatim in the cited passages. Reasoning not checked.'+(res.verification.counts.uncitedStatements?' '+res.verification.counts.uncitedStatements+' statement(s) carry no citation.':''),'',res.answer,'','Sources:'];
   P.sources.forEach(function(s){
     var cited=res.verification.citations.some(function(c){return c.id===s.id});
-    if(cited)lines.push('['+s.id+'] '+(s.kind==='register'?'Firm register: '+s.title:s.name+', Article '+s.art+(s.title?' ('+s.title+')':'')+' https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:'+s.celex));
+    if(cited)lines.push('['+s.id+'] '+(s.kind==='register'?'Firm register: '+s.title:s.kind==='guidance'?s.name+': '+s.title+(s.loc?', '+s.loc:'')+' '+(s.href||''):s.name+', Article '+s.art+(s.title?' ('+s.title+')':'')+' https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:'+s.celex));
   });
   return lines.join('\n');
 }

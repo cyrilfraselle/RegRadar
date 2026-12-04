@@ -54,6 +54,25 @@ ATTACH_AVOID = re.compile(r"privacy|record of processing|ropa|respondents|factsh
 
 # ── io helpers ────────────────────────────────────────────────────
 
+# Publishers whose text RegRadar does not republish (owner decision 2026-11-28, option A):
+# the NBB reserves its copyright; the FSMA's reuse terms are not confirmed. For them the
+# engine keeps only a fingerprint per paragraph (enough to detect changes), the section
+# headings, the title and the link. Change detection and versions keep working.
+NO_TEXT = {"NBB", "FSMA"}
+
+
+def withhold(sections: list) -> list:
+    return [{"id": s.get("id"), "heading": s.get("heading", ""),
+             "paras": [{"n": p.get("n"), "loc": p.get("loc", ""), "sha": h(p.get("text", ""), 16),
+                        "chars": len(p.get("text", "")), "topics": p.get("topics", [])} for p in s.get("paras", [])]}
+            for s in sections]
+
+
+def ptext(p: dict) -> str:
+    """Paragraph identity for change detection: the text, or its fingerprint when withheld."""
+    return p.get("text") or ("sha:" + p.get("sha", ""))
+
+
 def load(path: Path, default):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -197,7 +216,7 @@ class Engine:
                 e["extra"]["text_sha"] = h(text, 16)
                 e["extra"]["_extracted"] = ex
                 e["extra"]["_binary"] = {"sha256": r.sha, "bytes": len(r.body)}
-                e["summary"] = (ex["sections"][0]["paras"][0]["text"] if ex["sections"] and ex["sections"][0]["paras"] else "")[:300]
+                e["summary"] = "" if src["authority"] in NO_TEXT else (ex["sections"][0]["paras"][0]["text"] if ex["sections"] and ex["sections"][0]["paras"] else "")[:300]
                 out.append(e)
             return out
         r = self.fetcher.get(src["url"])
@@ -321,6 +340,10 @@ class Engine:
             "sections": ex["sections"],
             "note": "Extracted text for citation. Locators: 'p. N, para M' (PDF) or '<heading>, para M' (HTML). Check the original at `url`.",
         }
+        if src["authority"] in NO_TEXT:
+            doc["sections"] = withhold(ex["sections"])
+            doc["text_withheld"] = True
+            doc["note"] = "Text not republished (publisher's copyright): paragraph fingerprints only, to detect changes. Read the original at `url`."
         if rec["extra"].get("celex"):
             doc["celex"] = rec["extra"]["celex"]
             doc["eli"] = rec["extra"].get("eli", "")
@@ -384,23 +407,23 @@ class Engine:
             what = {"summary": "new document"}
             candidates = paras
             if change == "changed" and old:
-                old_set = {p["text"] for s in old.get("sections", []) for p in s.get("paras", [])}
-                new_set = {p["text"] for _s, p in paras}
-                added = [(s, p) for s, p in paras if p["text"] not in old_set]
+                old_set = {ptext(p) for s in old.get("sections", []) for p in s.get("paras", [])}
+                new_set = {ptext(p) for _s, p in paras}
+                added = [(s, p) for s, p in paras if ptext(p) not in old_set]
                 removed = [t for t in old_set if t not in new_set]
                 what = {"summary": f"{len(added)} paragraphs added, {len(removed)} removed",
-                        "removed_samples": [t[:300] for t in removed[:3]]}
+                        "removed_samples": [] if doc.get("text_withheld") else [t[:300] for t in removed[:3]]}
                 candidates = added
             quotes = []
             for s, p in candidates:
                 tp = p.get("topics") or []
-                if tp and NORMATIVE.search(p["text"]):
+                if tp and p.get("text") and NORMATIVE.search(p["text"]):
                     quotes.append({"text": p["text"][:1200], "loc": p["loc"], "topics": tp,
                                    "why": "normative wording (" + NORMATIVE.search(p["text"]).group(0) + ") on " + ", ".join(tp)})
             quotes.sort(key=lambda q: -len(q["topics"]))
             if not quotes:
                 continue          # nothing quotable to review
-            text = extract.plain_text(doc)
+            text = "" if doc.get("text_withheld") else extract.plain_text(doc)
             cited = set()
             basis = " ".join(str(v) for v in [doc["title"]] + [x.get("text", "") for x in (self.entries.get(doc["id"], {}).get("fields") or {}).values()])
             for m in re.finditer(r"AMLR\s+(?:Art(?:icle)?\.?\s*)?(\d+)", basis + " " + text[:60000]):
@@ -532,10 +555,28 @@ class Engine:
     # feed -------------------------------------------------------
     def feed(self):
         items = []
+        topic_scoped = {s["id"] for s in self.sources() if s.get("scope", "all") != "all"}
         for e in self.entries.values():
             if e.get("change") == "withdrawn" or not e.get("in_scope"):
                 continue
-            items.append({"id": e["id"], "title": e["title"], "url": e["url"], "date": (e.get("date") or e["first_seen"])[:10],
+            if e["source"] in topic_scoped:
+                # Topic-filtered sources are re-tagged with today's rules, so a tagging fix
+                # (e.g. CFSP military or diplomatic acts are not sanctions) applies to old entries too.
+                e = dict(e, topics=self.tagger.tag(e["title"] + " " + (e.get("summary") or "")[:400]))
+                if not e["topics"]:
+                    continue
+            d, missing = e.get("date"), not e.get("date")
+            if missing:
+                # A page snapshot (a standing reference page, e.g. the NBB AML guidance chapters) has no
+                # publication date. The day we first read it is not news: show it only once it changes.
+                if (e.get("extra") or {}).get("snapshot"):
+                    changed = [h for h in e.get("history", []) if h.get("change") == "changed"]
+                    if not changed:
+                        continue
+                    d = changed[-1]["at"]
+                else:
+                    d = e["first_seen"]
+            items.append({"id": e["id"], "title": e["title"], "url": e["url"], "date": d[:10], "date_missing": missing,
                           "authority": e["authority"], "source": e["source"], "type": e["type"], "status": e["status"],
                           "topics": e["topics"], "in_scope": True, "is_news": False, "doc_id": e.get("doc_id", ""),
                           "origin": "engine"})
@@ -647,6 +688,11 @@ class Engine:
         n_deadlines = self.deadlines()
         cov = self.coverage() if self.do_coverage else []
         feed = self.feed()
+        try:   # guidance index for Ask the law and Map a policy; never fails the run
+            from . import guidance
+            self.run["guidance"] = guidance.build(self.dir, self.dir.parent / "library-seed.json", self.dir.parent / "guidance-index.json")
+        except Exception as e:  # noqa: BLE001
+            self.run.setdefault("errors", []).append(f"guidance index: {e}")
         self.run["duration_s"] = round(time.monotonic() - t0, 1)
         self.write(n_deadlines, cov, feed)
         return self.run
@@ -659,7 +705,7 @@ class Engine:
             return
         for p in self.docs_dir.glob("*.json"):
             d = load(p, None)
-            if not d:
+            if not d or d.get("text_withheld"):
                 continue
             for s in d.get("sections", []):
                 for para in s.get("paras", []):

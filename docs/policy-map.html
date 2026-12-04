@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RegRadar: Map a policy</title>
+<meta name="description" content="Paste an AML policy: Max shows which AMLR obligations it answers, quotes the passage next to the law, and lists the gaps. Runs in your browser.">
+<link rel="stylesheet" href="rr-ui.css">
+<style>
+  .pm-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:start}
+  @media (max-width:900px){.pm-grid{grid-template-columns:1fr}}
+  .pm-box{border:1px solid var(--rr-line);border-radius:14px;background:var(--rr-surface);padding:16px}
+  .pm-box h2{font-size:16px;margin:0 0 8px}
+  #pmText{width:100%;min-height:360px;font:14px/1.5 var(--rr-font,inherit);padding:12px;border-radius:10px;border:1px solid var(--rr-line);background:var(--rr-bg);color:var(--rr-text);resize:vertical}
+  .pm-note{font-size:13px;color:var(--rr-text-2);margin:8px 0 0}
+  .pm-sum{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+  .pm-sum button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--rr-line);font-size:13px;font-weight:600}
+  .pm-sum button[aria-pressed=true]{border-color:var(--rr-text);box-shadow:inset 0 0 0 1px var(--rr-text)}
+  .pm-sum button:focus-visible{outline:2px solid var(--rr-accent);outline-offset:2px}
+  .dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+  .lv-covered .dot,.dot.covered{background:#2EBD85}.lv-partial .dot,.dot.partial{background:#E3A008}.lv-missing .dot,.dot.missing{background:#F0616D}
+  .pm-list{display:grid;gap:10px}
+  .pm-item{border:1px solid var(--rr-line);border-left-width:4px;border-radius:12px;padding:12px 14px;background:var(--rr-surface)}
+  .pm-item.lv-covered{border-left-color:#2EBD85}.pm-item.lv-partial{border-left-color:#E3A008}.pm-item.lv-missing{border-left-color:#F0616D}
+  .pm-top{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;justify-content:space-between}
+  .pm-top h3{font-size:15px;margin:0}
+  .pm-lv{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;display:inline-flex;gap:6px;align-items:center}
+  .pm-what{font-size:13px;color:var(--rr-text-2);margin:4px 0 8px}
+  .pm-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media (max-width:640px){.pm-pair{grid-template-columns:1fr}}
+  .pm-q{font-size:13px;line-height:1.5;padding:8px 10px;border-radius:8px;background:var(--rr-surface-2,rgba(127,127,127,.08));margin:0}
+  .pm-q b.lbl{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--rr-text-3);margin-bottom:4px}
+  mark.hit{background:rgba(46,189,133,.22);color:inherit;border-radius:3px;padding:0 1px}
+  .pm-miss{font-size:12px;color:var(--rr-text-3);margin:6px 0 0}
+  .pm-act{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;align-items:center}
+  .pm-state{font-size:12px;font-weight:700}
+  .pm-ai{font-size:13px;margin-top:8px;padding:8px 10px;border-radius:8px;border:1px dashed var(--rr-line)}
+  .pm-empty{color:var(--rr-text-2);font-size:14px}
+  .pm-rel{font-size:12.5px;color:var(--rr-text-2);margin:8px 0 0;line-height:1.6}.pm-rel a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+</style>
+</head>
+<body>
+<script src="site-nav.js?v=20261128b"></script>
+<main id="main" class="wrap">
+  <header class="head rr-band">
+    <div>
+      <h1>Map a policy</h1>
+      <p class="lead">Paste your AML policy. Max shows which obligations it answers, puts your sentence next to the law, and lists what is missing. You accept or reject each link.</p>
+    </div>
+    <div class="head-tools">
+      <button class="btn" type="button" id="pmSample">Load the CF Bank example</button>
+      <button class="btn" type="button" id="pmCsv" disabled>Export (CSV)</button>
+    </div>
+  </header>
+
+  <div class="pm-grid">
+    <section class="pm-box" aria-labelledby="pmInH">
+      <h2 id="pmInH">Your policy</h2>
+      <label class="sr" for="pmText">Policy text</label>
+      <textarea id="pmText" placeholder="Paste the text of your AML/CFT policy or procedure here. Separate sections with a blank line."></textarea>
+      <div class="pm-act">
+        <button class="btn pri" type="button" id="pmRun">Map it</button>
+        <label class="btn" for="pmFile">Open a .txt file</label>
+        <input type="file" id="pmFile" accept=".txt,.md,text/plain" hidden>
+        <span class="pm-state" id="pmCount" aria-live="polite"></span>
+      </div>
+      <p class="pm-note"><b>Stays on this device.</b> The text is read in your browser and never sent anywhere, unless you press "Check with AI", which sends that one passage and that one obligation to the AI provider you set up in <a href="ask.html">Ask the law</a>. Prototype: do not paste confidential documents.</p>
+      <details class="pm-note"><summary>How the matching works</summary>
+        <p>For each obligation, Max ranks your paragraphs by how many of the obligation's own words they use (what it requires, its sub-requirements and topic; abbreviations such as CDD and PEP are spelled out). "Covered" means the best paragraph carries most of the obligation's distinctive words, including at least one of the three words that mark it out from every other obligation; "partly" means some; "not found" means none does. It is a suggestion with its evidence, not a legal opinion. The register holds <span id="pmN">21</span> AMLR obligations today; other laws are not checked.</p>
+      </details>
+    </section>
+
+    <section aria-labelledby="pmOutH">
+      <h2 id="pmOutH" class="sr">Result</h2>
+      <div class="pm-sum" id="pmSum" role="group" aria-label="Filter by result"></div>
+      <div class="pm-list" id="pmList"><p class="pm-empty">Paste a policy and press "Map it", or load the CF Bank example (fictional).</p></div>
+    </section>
+  </div>
+</main>
+<script src="ai.js"></script>
+<script src="policy-map.js"></script>
+<script src="library-data.js"></script>
+<script>
+(function(){
+  'use strict';
+  var $=function(id){return document.getElementById(id);};
+  var OBL=[], BYID={}, RES=null, FILTER='', KEY='regradar-policy-map', LIB=null, TOPICS=null;
+  var store=window.RegAI?RegAI.createStore(localStorage, sessionStorage):null;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return{}}}
+  function save(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}
+  var ST=load(); ST.decisions=ST.decisions||{};
+  function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return (h>>>0).toString(36);}
+  function aiReady(){if(!store)return false;var s=store.getSettings();return !s.retrievalOnly&&store.hasConsent()&&!!store.getKey(s.provider==='openai'?'openai':'anthropic');}
+  function provider(){var s=store.getSettings(),pv=s.provider==='openai'?'openai':'anthropic',key=store.getKey(pv);
+    return pv==='openai'?RegAI.createOpenAICompatibleProvider({baseUrl:s.openaiBase,model:s.openaiModel,apiKey:key}):RegAI.createAnthropicProvider({apiKey:key,model:s.model,maxTokens:400});}
+  var LBL={covered:'Covered',partial:'Partly',missing:'Not found'};
+
+  function run(){
+    var text=$('pmText').value;
+    if(text.trim().length<40){$('pmCount').textContent='Paste a longer text first.';return;}
+    RES=PolicyMap.map(text,OBL); RES.textHash=hash(text); FILTER='';
+    ST.text=text; save(ST);
+    $('pmCount').textContent=RES.paras.length+' paragraphs read';
+    $('pmCsv').disabled=false; render();
+    $('pmOutH').focus&&$('pmSum').scrollIntoView({block:'start',behavior:'smooth'});
+  }
+  function paraOf(id){return RES.paras.filter(function(p){return p.id===id;})[0];}
+  function decKey(r){return RES.textHash+':'+r.id;}
+  function render(){
+    var s=RES.summary;
+    $('pmSum').innerHTML=[['','All '+RES.results.length],['covered',LBL.covered+' '+s.covered],['partial',LBL.partial+' '+s.partial],['missing',LBL.missing+' '+s.missing]].map(function(x){
+      return '<button type="button" data-f="'+x[0]+'" aria-pressed="'+(FILTER===x[0])+'">'+(x[0]?'<span class="dot '+x[0]+'"></span>':'')+esc(x[1])+'</button>';}).join('');
+    var order={missing:0,partial:1,covered:2};
+    var list=RES.results.filter(function(r){return !FILTER||r.level===FILTER;}).sort(function(a,b){return order[a.level]-order[b.level];});
+    $('pmList').innerHTML=list.map(item).join('')||'<p class="pm-empty">Nothing in this group.</p>';
+  }
+  function item(r){
+    var o=BYID[r.id], p=r.para?paraOf(r.para):null, d=ST.decisions[decKey(r)]||'';
+    var law='<p class="pm-q"><b class="lbl">The law · '+esc(o.legal_basis)+'</b>'+esc((o.verbatim||'').slice(0,420))+((o.verbatim||'').length>420?'…':'')+' <a href="'+esc(o.source_url)+'">Read</a></p>';
+    var pol=p?'<p class="pm-q"><b class="lbl">Your policy'+(p.head?' · '+esc(p.head):'')+'</b>'+PolicyMap.segments(p.text,r.matched).map(function(g){return g.hit?'<mark class="hit">'+esc(g.t)+'</mark>':esc(g.t);}).join('')+'</p>'
+      :'<p class="pm-q"><b class="lbl">Your policy</b>No paragraph answers this obligation.'+(r.candidate?' Closest: '+esc((paraOf(r.candidate)||{}).head||r.candidate)+'.':'')+'</p>';
+    var miss=r.level!=='covered'&&r.missingTerms.length?'<p class="pm-miss">Words of the obligation not found'+(p?' in this passage':'')+': '+esc(r.missingTerms.slice(0,8).join(', '))+'</p>':'';
+    var act=p?'<div class="pm-act">'
+      +'<button class="btn sm'+(d==='accepted'?' pri':'')+'" type="button" data-act="accept" data-id="'+r.id+'" aria-pressed="'+(d==='accepted')+'">Accept link</button>'
+      +'<button class="btn sm" type="button" data-act="reject" data-id="'+r.id+'" aria-pressed="'+(d==='rejected')+'">Reject</button>'
+      +(aiReady()?'<button class="btn sm quiet" type="button" data-act="ai" data-id="'+r.id+'">Check with AI</button>':'<a class="btn sm quiet" href="ask.html">Set up AI to check</a>')
+      +(d?'<span class="pm-state">'+(d==='accepted'?'Accepted':'Rejected')+'</span>':'')+'</div><div id="ai-'+r.id+'" aria-live="polite"></div>'
+      :'<div class="pm-act"><a class="btn sm" href="workspace.html?open='+esc(r.id)+'">Open in the register</a></div>';
+    var rel=LIB?LibraryData.related(LIB,TOPICS,o,3):[];
+    var relH=rel.length?'<p class="pm-rel"><b>Suggested reading:</b> '+rel.map(function(d){return '<a href="'+esc(/^https?:\/\//.test(d.url)?d.url:'#')+'" target="_blank" rel="noopener">'+esc(d.publisher)+': '+esc(d.title.length>70?d.title.slice(0,68)+'…':d.title)+'</a>';}).join(' · ')+' <a href="library.html?q='+encodeURIComponent(o.topic)+'">More in the Library</a></p>':'';
+    return '<article class="pm-item lv-'+r.level+'"><div class="pm-top"><h3>'+esc(o.legal_basis)+' · '+esc(o.topic)+'</h3><span class="pm-lv"><span class="dot"></span>'+LBL[r.level]+'</span></div>'
+      +'<p class="pm-what">'+esc(o.what)+'</p><div class="pm-pair">'+pol+law+'</div>'+miss+relH+act+'</article>';
+  }
+  function csv(){
+    var rows=[['Obligation','Legal basis','Topic','Result','Your decision','Policy passage']];
+    RES.results.forEach(function(r){var o=BYID[r.id],p=r.para?paraOf(r.para):null;rows.push([r.id,o.legal_basis,o.topic,LBL[r.level],ST.decisions[decKey(r)]||'suggested',p?(p.head?p.head+': ':'')+p.text:'']);});
+    var s=rows.map(function(r){return r.map(function(c){c=String(c);if(/^[=+\-@]/.test(c))c="'"+c;return /[",\n]/.test(c)?'"'+c.replace(/"/g,'""')+'"':c;}).join(',');}).join('\r\n');
+    var a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+s],{type:'text/csv'}));a.download='policy-map.csv';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+  }
+  function aiCheck(id){
+    var r=RES.results.filter(function(x){return x.id===id;})[0], p=paraOf(r.para), box=$('ai-'+id), pr=PolicyMap.aiPrompt(BYID[id],p);
+    box.innerHTML='<div class="pm-ai">Asking the AI…</div>';
+    provider().complete({system:pr.system,user:pr.user}).then(function(res){
+      var a=PolicyMap.parseAi(res.text,p);
+      box.innerHTML='<div class="pm-ai"><b>AI view: '+esc(a.verdict)+'.</b> '+esc(a.why)+(a.quote?'<br>Quote: “'+esc(a.quote)+'” '+(a.quoteVerified?'<span class="pill done">found in your text</span>':'<span class="pill risk">not found in your text, ignore it</span>'):'')+'<br><span class="pm-miss">AI-assisted, can be wrong. You decide.</span></div>';
+    }).catch(function(e){box.innerHTML='<div class="pm-ai">The AI check failed: '+esc(e&&e.message||e)+'</div>';});
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b)return;
+    if(b.id==='pmRun')return run();
+    if(b.id==='pmCsv')return csv();
+    if(b.id==='pmSample'){fetch('data/policy-sample.json').then(function(r){return r.json();}).then(function(j){$('pmText').value=j.text;run();});return;}
+    if(b.dataset.f!==undefined&&b.closest('#pmSum')){FILTER=b.dataset.f;render();return;}
+    var act=b.dataset.act,id=b.dataset.id; if(!act||!RES)return;
+    if(act==='ai')return aiCheck(id);
+    var r=RES.results.filter(function(x){return x.id===id;})[0],k=decKey(r),want=act==='accept'?'accepted':'rejected';
+    ST.decisions[k]=ST.decisions[k]===want?'':want; save(ST); render();
+  });
+  $('pmFile').addEventListener('change',function(){var f=this.files&&this.files[0];if(!f)return;if(f.size>2e6){$('pmCount').textContent='File too large (2 MB max).';return;}f.text().then(function(t){$('pmText').value=t;run();});});
+  fetch('data/obligations.json').then(function(r){return r.json();}).then(function(j){
+    OBL=j.obligations||[]; OBL.forEach(function(o){BYID[o.id]=o;}); $('pmN').textContent=OBL.length;
+    if(ST.text){$('pmText').value=ST.text;run();}
+    Promise.all(['data/sources/entries.json','data/library-seed.json','data/topics.json'].map(function(u){return fetch(u).then(function(r){return r.json();});})).then(function(x){
+      TOPICS=x[2]; LIB=LibraryData.build({entries:x[0],seed:x[1],topics:x[2]}); if(RES)render();
+    }).catch(function(){});
+  }).catch(function(){$('pmList').innerHTML='<p class="pm-empty">The obligation register could not be loaded. Reload the page.</p>';});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RegRadar: Library</title>
+<meta name="description" content="Every AML/CFT document in one searchable place: EU law, AMLA, EBA, NBB, FSMA, FATF and Wolfsberg, sorted by theme, with versions and links to the official source.">
+<link rel="stylesheet" href="rr-ui.css">
+<style>
+  .lb{display:grid;grid-template-columns:260px minmax(0,1fr);gap:22px;align-items:start}
+  @media (max-width:900px){.lb{grid-template-columns:1fr}}
+  .lb-side{position:sticky;top:64px;border:1px solid var(--rr-line);border-radius:14px;background:var(--rr-surface);padding:10px}
+  @media (max-width:900px){.lb-side{position:static}}
+  .lb-side h2{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--rr-text-3);margin:6px 8px 6px}
+  .lb-side button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;gap:8px;width:100%;min-height:36px;padding:7px 10px;border-radius:8px;font-size:14px;color:var(--rr-text-2)}
+  .lb-side button:hover{background:var(--rr-surface-2,rgba(127,127,127,.08));color:var(--rr-text)}
+  .lb-side button[aria-pressed=true]{background:var(--rr-surface-2,rgba(127,127,127,.12));color:var(--rr-text);font-weight:700}
+  .lb-side button.sub{padding-left:24px;font-size:13px;min-height:32px}
+  .lb-side button:focus-visible{outline:2px solid var(--rr-accent);outline-offset:1px}
+  .lb-side .n{font-variant-numeric:tabular-nums;color:var(--rr-text-3);font-weight:500}
+  .lb-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+  .lb-bar input[type=search]{flex:1 1 280px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rr-line);background:var(--rr-surface);color:var(--rr-text);font-size:15px}
+  .lb-bar select{min-height:40px}
+  .lb-chk{display:inline-flex;gap:6px;align-items:center;font-size:13px;min-height:40px}
+  .lb-count{font-size:13px;color:var(--rr-text-2);margin:4px 0 12px}
+  .lb-legend{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+  .w{font-size:11px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:3px 8px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+  .w-binding{background:#FBE4E1;color:#7a1f16}.w-supervisory-expectation{background:#FBEFD9;color:#6b4100}.w-international-standard{background:#E4ECFB;color:#1d3f86}
+  .w-industry-practice{background:#EDE6FA;color:#4b2a8a}.w-draft{background:#ECEEF2;color:#2f3644;border-color:#c9ced8}.w-information{background:#F2F3F5;color:#3a4250}
+  .lb-list{display:grid;gap:8px}
+  .doc{border:1px solid var(--rr-line);border-radius:12px;background:var(--rr-surface);padding:12px 14px}
+  .doc-top{display:flex;gap:8px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+  .doc h3{font-size:15px;line-height:1.35;margin:0;flex:1 1 320px}
+  .doc h3 a{color:inherit}
+  .doc-meta{font-size:12.5px;color:var(--rr-text-2);margin:4px 0 0;display:flex;gap:10px;flex-wrap:wrap}
+  .doc-what{font-size:13.5px;margin:6px 0 0;color:var(--rr-text-2)}
+  .doc-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+  .doc-tags button{all:unset;cursor:pointer;font-size:12px;padding:3px 9px;border-radius:999px;border:1px solid var(--rr-line);color:var(--rr-text-2)}
+  .doc-tags button:focus-visible{outline:2px solid var(--rr-accent)}
+  .doc details{margin-top:8px;font-size:13px}
+  .doc summary{cursor:pointer;min-height:32px;display:inline-flex;align-items:center;font-weight:600}
+  .doc ol{margin:4px 0 0 18px;padding:0}.doc li{margin:3px 0}
+  .doc-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;font-size:13px;font-weight:600}
+  .lb-more{margin:14px 0}
+  .lb-ip{font-size:12.5px;color:var(--rr-text-3);margin-top:18px;border-top:1px solid var(--rr-line);padding-top:12px}
+</style>
+</head>
+<body>
+<script src="site-nav.js?v=20261128b"></script>
+<main id="main" class="wrap">
+  <header class="head rr-band">
+    <div>
+      <h1>Library</h1>
+      <p class="lead">Every AML/CFT document in one place: EU and Belgian law, AMLA, EBA, NBB, FSMA, FATF, the Basel Committee and Wolfsberg. Sorted by theme, with versions, each linked to the official source.</p>
+    </div>
+  </header>
+
+  <div class="lb">
+    <nav class="lb-side" aria-label="Themes" id="lbSide"></nav>
+    <section aria-labelledby="lbH">
+      <h2 id="lbH" class="sr">Documents</h2>
+      <div class="lb-bar">
+        <label class="sr" for="lbQ">Search the library</label>
+        <input type="search" id="lbQ" placeholder="Search: PEP, travel rule, outsourcing, EBA/GL/2021/02…" autocomplete="off">
+        <label class="sr" for="lbPub">Publisher</label><select class="sel" id="lbPub"><option value="">All publishers</option></select>
+        <label class="sr" for="lbW">Weight</label><select class="sel" id="lbW"><option value="">Any weight</option></select>
+        <label class="lb-chk"><input type="checkbox" id="lbNews" checked> Hide news</label>
+      </div>
+      <div class="lb-legend" id="lbLegend" aria-label="What the labels mean"></div>
+      <p class="lb-count" id="lbCount" aria-live="polite">Loading the library…</p>
+      <div class="lb-list" id="lbList"></div>
+      <div class="lb-more"><button class="btn" type="button" id="lbMore" hidden>Show more</button></div>
+      <p class="lb-ip">RegRadar lists links and short facts (title, publisher, date, our own one-line summary). It does not copy the documents: open them on the publisher's site. Versions come from what RegWatch saw change on the publisher's site, plus curated editions. Not legal advice.</p>
+    </section>
+  </div>
+</main>
+<script src="library-data.js"></script>
+<script>
+(function(){
+  'use strict';
+  var $=function(id){return document.getElementById(id);};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function safe(u){return /^(https?:\/\/|[a-z0-9-]+\.html)/i.test(u||'')?u:'#';}
+  function fmt(d){if(!d)return'';if(/^\d{4}$/.test(d)||/^\d{4}-\d{2}$/.test(d))return d;var x=new Date(d+'T00:00:00Z');return isNaN(x)?d:x.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});}
+  var LIB=null,F={q:'',theme:'',sub:'',publisher:'',weight:'',hideNews:true},SHOW=40,LABEL={};
+  try{var u=new URLSearchParams(location.search);['q','theme','sub','publisher','weight'].forEach(function(k){if(u.get(k))F[k]=u.get(k);});}catch(e){}
+  function wcls(w){return 'w w-'+String(w).replace(/\s+/g,'-');}
+  function wlabel(w){var x=LIB.weights.filter(function(y){return y.id===w;})[0];return x?x.label:w;}
+  function side(){
+    var base=LibraryData.filter(LIB,Object.assign({},F,{theme:'',sub:''})), cnt={};
+    base.forEach(function(d){d.themes.forEach(function(t){cnt[t]=(cnt[t]||0)+1;});d.subtopics.forEach(function(t){cnt[t]=(cnt[t]||0)+1;});});
+    var h='<h2>Themes</h2><button type="button" data-theme="" aria-pressed="'+(!F.theme)+'"><span>All themes</span><span class="n">'+base.length+'</span></button>';
+    LIB.themes.forEach(function(t){
+      if(!cnt[t.id])return;
+      h+='<button type="button" data-theme="'+t.id+'" aria-pressed="'+(F.theme===t.id&&!F.sub)+'"><span>'+esc(t.title)+'</span><span class="n">'+cnt[t.id]+'</span></button>';
+      if(F.theme===t.id) t.children.forEach(function(c){ if(cnt[c.id]) h+='<button type="button" class="sub" data-theme="'+t.id+'" data-sub="'+c.id+'" aria-pressed="'+(F.sub===c.id)+'"><span>'+esc(c.title)+'</span><span class="n">'+cnt[c.id]+'</span></button>'; });
+    });
+    $('lbSide').innerHTML=h;
+  }
+  function item(d){
+    var v=d.versions||[];
+    var tags=d.themes.map(function(t){return '<button type="button" data-theme="'+t+'">'+esc(LABEL[t]||t)+'</button>';}).concat(d.subtopics.map(function(s){return '<button type="button" data-sub="'+s+'" data-theme="'+(d.themes.filter(function(t){return (LIB.themes.filter(function(x){return x.id===t;})[0]||{children:[]}).children.some(function(c){return c.id===s;});})[0]||'')+'">'+esc(LABEL[s]||s)+'</button>';})).join('');
+    return '<article class="doc"><div class="doc-top"><h3><a href="'+esc(safe(d.url))+'" target="_blank" rel="noopener">'+esc(d.title)+'</a></h3><span class="'+wcls(d.weight)+'">'+esc(wlabel(d.weight))+'</span></div>'
+      +'<p class="doc-meta"><span><b>'+esc(d.publisher)+'</b></span><span>'+esc(d.kind)+'</span>'+(d.date?'<span>'+(d.dateMissing?'Seen ':'')+esc(fmt(d.date))+'</span>':'')+(d.status?'<span>'+esc(d.status)+'</span>':'')+(d.reuse?'<span>'+esc(d.reuse)+'</span>':'')+'</p>'
+      +(d.what?'<p class="doc-what">'+esc(d.what)+'</p>':'')
+      +'<div class="doc-tags">'+tags+'</div>'
+      +(v.length>1?'<details><summary>'+v.length+' versions</summary><ol>'+v.map(function(x){return '<li><a href="'+esc(safe(x.url))+'" target="_blank" rel="noopener">'+esc(x.label)+'</a>'+(x.date?' · '+esc(fmt(x.date)):'')+'</li>';}).join('')+'</ol></details>':'')
+      +((d.read||d.related)?'<div class="doc-links">'+(d.read?'<a href="'+esc(safe(d.read))+'">Read it in RegRadar</a>':'')+(d.related?'<a href="'+esc(safe(d.related))+'">Open the related tool</a>':'')+'</div>':'')
+      +'</article>';
+  }
+  function render(){
+    var list=LibraryData.filter(LIB,F);
+    $('lbCount').textContent=list.length+' document'+(list.length===1?'':'s')+(F.q?' matching "'+F.q+'"':'')+(F.theme?' in '+(LABEL[F.sub]||LABEL[F.theme]):'')+(F.hideNews?' (news hidden)':'');
+    $('lbList').innerHTML=list.slice(0,SHOW).map(item).join('')||'<p class="lb-count">Nothing found. Try fewer words, or untick "Hide news".</p>';
+    $('lbMore').hidden=list.length<=SHOW;
+    side();
+    try{var u=new URL(location.href);u.search='';['q','theme','sub','publisher','weight'].forEach(function(k){if(F[k])u.searchParams.set(k,F[k]);});history.replaceState(null,'',u);}catch(e){}
+  }
+  var t=null;
+  $('lbQ').addEventListener('input',function(){clearTimeout(t);var v=this.value;t=setTimeout(function(){F.q=v.trim();if(F.q){F.theme='';F.sub='';}SHOW=40;render();},150);});
+  $('lbPub').addEventListener('change',function(){F.publisher=this.value;SHOW=40;render();});
+  $('lbW').addEventListener('change',function(){F.weight=this.value;SHOW=40;render();});
+  $('lbNews').addEventListener('change',function(){F.hideNews=this.checked;SHOW=40;render();});
+  $('lbMore').addEventListener('click',function(){SHOW+=40;render();});
+  document.addEventListener('click',function(e){var b=e.target.closest('button[data-theme],button[data-sub]');if(!b)return;F.theme=b.dataset.theme||'';F.sub=b.dataset.sub||'';SHOW=40;render();if(b.closest('.doc'))$('lbCount').scrollIntoView({block:'center'});});
+  Promise.all(['data/sources/entries.json','data/library-seed.json','data/topics.json'].map(function(p){return fetch(p).then(function(r){if(!r.ok)throw new Error(p);return r.json();});})).then(function(r){
+    LIB=LibraryData.build({entries:r[0],seed:r[1],topics:r[2]});
+    LIB.themes.forEach(function(x){LABEL[x.id]=x.title;x.children.forEach(function(c){LABEL[c.id]=c.title;});});
+    var pubs={};LIB.docs.forEach(function(d){pubs[d.publisher]=(pubs[d.publisher]||0)+1;});
+    $('lbPub').innerHTML+=Object.keys(pubs).sort().map(function(p){return '<option value="'+esc(p)+'"'+(F.publisher===p?' selected':'')+'>'+esc(p)+' ('+pubs[p]+')</option>';}).join('');
+    $('lbW').innerHTML+=LIB.weights.map(function(w){return '<option value="'+esc(w.id)+'"'+(F.weight===w.id?' selected':'')+'>'+esc(w.label)+'</option>';}).join('');
+    $('lbLegend').innerHTML=LIB.weights.map(function(w){return '<span class="'+wcls(w.id)+'" title="'+esc(w.note)+'">'+esc(w.label)+'</span>';}).join('');
+    $('lbQ').value=F.q; render();
+  }).catch(function(){$('lbCount').textContent='The library could not be loaded. Reload the page.';});
+})();
+</script>
+</body>
+</html>
