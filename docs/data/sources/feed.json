@@ -3,13 +3,13 @@
   "purpose": "Ranked story cards: one card per story, the primary source first, other outlets beneath. Built from engine entries and the legacy RegWatch archive (docs/data/items.json, read only).",
   "ranking": "regwatch_sources/classify.py rank(): band (2 in-scope primary, 1 other primary, 0 news) x 100 + score; score = type weight (legislation 85 ... supervisory communication 30; news 15), +5 open/final/in force, +2 per topic (max 10), -1 per week of age (max 20). Primary always outranks news.",
   "tiers": {
-   "critical": 26,
-   "important": 165,
-   "info": 209
+   "critical": 29,
+   "important": 172,
+   "info": 199
   },
-  "news_cap": "news-only cards are at most 20% of the feed; 82 lower-ranked news cards dropped this run",
+  "news_cap": "news-only cards are at most 20% of the feed; 70 lower-ranked news cards dropped this run",
   "window_days": 120,
-  "generated": "2026-11-30T18:16:56+00:00",
+  "generated": "2026-12-04T14:18:12+00:00",
   "cards": 400
  },
  "cards": [
@@ -31,13 +31,38 @@
     "is_news": false,
     "doc_id": "celex-32026R2354",
     "origin": "engine",
-    "rank": 286.43,
+    "rank": 285.86,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 286.43,
+   "rank": 285.86,
    "tier": "critical",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "celex-32024L1640R04",
+    "title": "Corrigendum to AMLD6 (Directive (EU) 2024/1640) (32024L1640R(04))",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1640R(04)",
+    "date": "2026-12-02",
+    "date_missing": false,
+    "authority": "EU Publications Office (EUR-Lex data)",
+    "source": "eurlex-cellar-aml-family",
+    "type": "legislation",
+    "status": "published in OJ (corrigendum)",
+    "topics": [],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "",
+    "origin": "engine",
+    "rank": 284.71,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 284.71,
+   "tier": "important",
    "news_only": false
   },
   {
@@ -56,12 +81,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 283.43,
+    "rank": 282.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 283.43,
+   "rank": 282.86,
    "tier": "important",
    "news_only": false
   },
@@ -82,12 +107,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 283.29,
+    "rank": 282.71,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 283.29,
+   "rank": 282.71,
    "tier": "critical",
    "news_only": false
   },
@@ -108,12 +133,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 281.29,
+    "rank": 280.71,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 281.29,
+   "rank": 280.71,
    "tier": "critical",
    "news_only": false
   },
@@ -133,7 +158,7 @@
     "is_news": false,
     "doc_id": "amla-library-65ef96fabeee",
     "origin": "engine",
-    "rank": 275.0,
+    "rank": 274.43,
     "tier": "important"
    },
    "also": [
@@ -146,7 +171,7 @@
     }
    ],
    "size": 2,
-   "rank": 275.0,
+   "rank": 274.43,
    "tier": "important",
    "news_only": false
   },
@@ -169,7 +194,7 @@
     "is_news": false,
     "doc_id": "amla-consultations-acf37ab90cd7",
     "origin": "engine",
-    "rank": 273.43,
+    "rank": 272.86,
     "tier": "important"
    },
    "also": [
@@ -216,7 +241,7 @@
      "is_news": false
     },
     {
-     "title": "Guidelines on outsourcing; reliance on others",
+     "title": "Guidelines on outsourcing, reliance on customer due diligence performed by another obliged entity and other third-party arrangements",
      "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en",
      "authority": "AMLA",
      "date": "2026-11-26",
@@ -224,7 +249,7 @@
     }
    ],
    "size": 8,
-   "rank": 273.43,
+   "rank": 272.86,
    "tier": "important",
    "news_only": false
   },
@@ -244,7 +269,7 @@
     "is_news": false,
     "doc_id": "amla-library-35ef3aab82cb",
     "origin": "engine",
-    "rank": 273.14,
+    "rank": 272.57,
     "tier": "critical"
    },
    "also": [
@@ -278,7 +303,7 @@
     }
    ],
    "size": 5,
-   "rank": 273.14,
+   "rank": 272.57,
    "tier": "critical",
    "news_only": false
   },
@@ -298,7 +323,7 @@
     "is_news": false,
     "doc_id": "amla-library-b322780192c5",
     "origin": "engine",
-    "rank": 273.14,
+    "rank": 272.57,
     "tier": "critical"
    },
    "also": [
@@ -311,7 +336,7 @@
     }
    ],
    "size": 2,
-   "rank": 273.14,
+   "rank": 272.57,
    "tier": "critical",
    "news_only": false
   },
@@ -333,12 +358,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-84122fe5a17a",
     "origin": "engine",
-    "rank": 272.0,
+    "rank": 271.43,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 272.0,
+   "rank": 271.43,
    "tier": "critical",
    "news_only": false
   },
@@ -360,12 +385,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-7a222d3e9b70",
     "origin": "engine",
-    "rank": 272.0,
+    "rank": 271.43,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 272.0,
+   "rank": 271.43,
    "tier": "critical",
    "news_only": false
   },
@@ -387,7 +412,7 @@
     "is_news": false,
     "doc_id": "amla-consultations-0f4246d85d76",
     "origin": "engine",
-    "rank": 271.43,
+    "rank": 270.86,
     "tier": "important"
    },
    "also": [
@@ -400,7 +425,7 @@
     }
    ],
    "size": 2,
-   "rank": 271.43,
+   "rank": 270.86,
    "tier": "important",
    "news_only": false
   },
@@ -422,7 +447,7 @@
     "is_news": false,
     "doc_id": "amla-consultations-8cef65086620",
     "origin": "engine",
-    "rank": 271.43,
+    "rank": 270.86,
     "tier": "important"
    },
    "also": [
@@ -435,8 +460,48 @@
     }
    ],
    "size": 2,
-   "rank": 271.43,
+   "rank": 270.86,
    "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "amla-news-2992a0d7915e",
+    "title": "Press Release: AMLA publishes guidelines for assessing and monitoring money laundering risks",
+    "url": "https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en",
+    "date": "2026-12-02",
+    "date_missing": false,
+    "authority": "AMLA",
+    "source": "amla-news",
+    "type": "guideline",
+    "status": "final",
+    "topics": [],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "amla-news-2992a0d7915e",
+    "origin": "engine",
+    "rank": 269.71,
+    "tier": "critical"
+   },
+   "also": [
+    {
+     "title": "Press Release - AMLA publishes guidelines for assessing and monitoring money laundering risks",
+     "url": "https://www.amla.europa.eu/document/download/e3dd65b3-ccdc-4dd8-83ee-f77cdeb4d9f5_en?filename=Press%20Release%20-%20AMLA%20publishes%20guidelines%20for%20assessing%20and%20monitoring%20money%20laundering%20risks.pdf",
+     "authority": "AMLA",
+     "date": "2026-12-02",
+     "is_news": false
+    },
+    {
+     "title": "Press Release: AMLA publishes guidelines for assessing and monitoring money laundering risks",
+     "url": "https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en",
+     "authority": "AMLA",
+     "date": "2026-12-02",
+     "is_news": false
+    }
+   ],
+   "size": 3,
+   "rank": 269.71,
+   "tier": "critical",
    "news_only": false
   },
   {
@@ -457,7 +522,7 @@
     "is_news": false,
     "doc_id": "amla-instruments-dbe5e7761f34",
     "origin": "engine",
-    "rank": 269.71,
+    "rank": 269.14,
     "tier": "critical"
    },
    "also": [
@@ -477,7 +542,7 @@
     }
    ],
    "size": 3,
-   "rank": 269.71,
+   "rank": 269.14,
    "tier": "critical",
    "news_only": false
   },
@@ -499,7 +564,7 @@
     "is_news": false,
     "doc_id": "amla-instruments-2c9307a49c44",
     "origin": "engine",
-    "rank": 269.71,
+    "rank": 269.14,
     "tier": "critical"
    },
    "also": [
@@ -526,7 +591,7 @@
     }
    ],
    "size": 4,
-   "rank": 269.71,
+   "rank": 269.14,
    "tier": "critical",
    "news_only": false
   },
@@ -548,7 +613,7 @@
     "is_news": false,
     "doc_id": "amla-instruments-cfde034916be",
     "origin": "engine",
-    "rank": 269.71,
+    "rank": 269.14,
     "tier": "critical"
    },
    "also": [
@@ -589,7 +654,7 @@
     }
    ],
    "size": 6,
-   "rank": 269.71,
+   "rank": 269.14,
    "tier": "critical",
    "news_only": false
   },
@@ -611,7 +676,7 @@
     "is_news": false,
     "doc_id": "amla-instruments-d2114c2e15ee",
     "origin": "engine",
-    "rank": 269.71,
+    "rank": 269.14,
     "tier": "critical"
    },
    "also": [
@@ -638,7 +703,7 @@
     }
    ],
    "size": 4,
-   "rank": 269.71,
+   "rank": 269.14,
    "tier": "critical",
    "news_only": false
   },
@@ -660,12 +725,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-51a0aec27558",
     "origin": "engine",
-    "rank": 269.71,
+    "rank": 269.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 269.71,
+   "rank": 269.14,
    "tier": "critical",
    "news_only": false
   },
@@ -687,12 +752,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-48e5213f80e7",
     "origin": "engine",
-    "rank": 269.71,
+    "rank": 269.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 269.71,
+   "rank": 269.14,
    "tier": "critical",
    "news_only": false
   },
@@ -712,7 +777,7 @@
     "is_news": false,
     "doc_id": "amla-consultations-244151150bf0",
     "origin": "engine",
-    "rank": 269.43,
+    "rank": 268.86,
     "tier": "important"
    },
    "also": [
@@ -725,7 +790,7 @@
     }
    ],
    "size": 2,
-   "rank": 269.43,
+   "rank": 268.86,
    "tier": "important",
    "news_only": false
   },
@@ -745,7 +810,7 @@
     "is_news": false,
     "doc_id": "amla-consultations-38c31826e288",
     "origin": "engine",
-    "rank": 269.29,
+    "rank": 268.71,
     "tier": "important"
    },
    "also": [
@@ -779,7 +844,7 @@
     }
    ],
    "size": 5,
-   "rank": 269.29,
+   "rank": 268.71,
    "tier": "important",
    "news_only": false
   },
@@ -799,7 +864,7 @@
     "is_news": false,
     "doc_id": "amla-news-37eae2cd9ccc",
     "origin": "engine",
-    "rank": 269.29,
+    "rank": 268.71,
     "tier": "important"
    },
    "also": [
@@ -819,7 +884,7 @@
     }
    ],
    "size": 3,
-   "rank": 269.29,
+   "rank": 268.71,
    "tier": "important",
    "news_only": false
   },
@@ -839,7 +904,7 @@
     "is_news": false,
     "doc_id": "amla-instruments-638d7cd1a2f0",
     "origin": "engine",
-    "rank": 269.14,
+    "rank": 268.57,
     "tier": "important"
    },
    "also": [
@@ -901,7 +966,7 @@
     }
    ],
    "size": 9,
-   "rank": 269.14,
+   "rank": 268.57,
    "tier": "important",
    "news_only": false
   },
@@ -921,7 +986,7 @@
     "is_news": false,
     "doc_id": "amla-news-47e6555737ba",
     "origin": "engine",
-    "rank": 269.0,
+    "rank": 268.43,
     "tier": "important"
    },
    "also": [
@@ -941,7 +1006,7 @@
     }
    ],
    "size": 3,
-   "rank": 269.0,
+   "rank": 268.43,
    "tier": "important",
    "news_only": false
   },
@@ -961,12 +1026,12 @@
     "is_news": false,
     "doc_id": "amla-hearings-dca764782172",
     "origin": "engine",
-    "rank": 269.0,
+    "rank": 268.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 269.0,
+   "rank": 268.43,
    "tier": "important",
    "news_only": false
   },
@@ -986,12 +1051,12 @@
     "is_news": false,
     "doc_id": "amla-library-2a00943677fd",
     "origin": "engine",
-    "rank": 268.14,
+    "rank": 267.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 268.14,
+   "rank": 267.57,
    "tier": "important",
    "news_only": false
   },
@@ -1011,12 +1076,12 @@
     "is_news": false,
     "doc_id": "amla-library-58150b878892",
     "origin": "engine",
-    "rank": 268.14,
+    "rank": 267.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 268.14,
+   "rank": 267.57,
    "tier": "important",
    "news_only": false
   },
@@ -1036,12 +1101,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-1b17f68f9277",
     "origin": "engine",
-    "rank": 267.71,
+    "rank": 267.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 267.71,
+   "rank": 267.14,
    "tier": "critical",
    "news_only": false
   },
@@ -1061,12 +1126,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-04b1e9cef1d4",
     "origin": "engine",
-    "rank": 267.71,
+    "rank": 267.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 267.71,
+   "rank": 267.14,
    "tier": "critical",
    "news_only": false
   },
@@ -1086,12 +1151,12 @@
     "is_news": false,
     "doc_id": "amla-library-43d001486f81",
     "origin": "engine",
-    "rank": 265.14,
+    "rank": 264.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 265.14,
+   "rank": 264.57,
    "tier": "important",
    "news_only": false
   },
@@ -1111,12 +1176,12 @@
     "is_news": false,
     "doc_id": "amla-library-ed5e2388851d",
     "origin": "engine",
-    "rank": 265.14,
+    "rank": 264.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 265.14,
+   "rank": 264.57,
    "tier": "important",
    "news_only": false
   },
@@ -1136,12 +1201,12 @@
     "is_news": false,
     "doc_id": "amla-library-148273efc0e5",
     "origin": "engine",
-    "rank": 265.14,
+    "rank": 264.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 265.14,
+   "rank": 264.57,
    "tier": "important",
    "news_only": false
   },
@@ -1161,12 +1226,12 @@
     "is_news": false,
     "doc_id": "amla-library-f562217654c5",
     "origin": "engine",
-    "rank": 265.14,
+    "rank": 264.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 265.14,
+   "rank": 264.57,
    "tier": "important",
    "news_only": false
   },
@@ -1186,12 +1251,12 @@
     "is_news": false,
     "doc_id": "amla-library-64711cbaea86",
     "origin": "engine",
-    "rank": 265.14,
+    "rank": 264.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 265.14,
+   "rank": 264.57,
    "tier": "important",
    "news_only": false
   },
@@ -1211,12 +1276,12 @@
     "is_news": false,
     "doc_id": "amla-library-0e49e767e94f",
     "origin": "engine",
-    "rank": 265.14,
+    "rank": 264.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 265.14,
+   "rank": 264.57,
    "tier": "important",
    "news_only": false
   },
@@ -1237,12 +1302,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 264.57,
+    "rank": 264.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 264.57,
+   "rank": 264.0,
    "tier": "important",
    "news_only": false
   },
@@ -1264,12 +1329,12 @@
     "is_news": false,
     "doc_id": "amla-library-964d9792a3fe",
     "origin": "engine",
-    "rank": 264.29,
+    "rank": 263.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 264.29,
+   "rank": 263.71,
    "tier": "important",
    "news_only": false
   },
@@ -1289,7 +1354,7 @@
     "is_news": false,
     "doc_id": "amla-instruments-b7b6ebdd96a2",
     "origin": "engine",
-    "rank": 262.71,
+    "rank": 262.14,
     "tier": "important"
    },
    "also": [
@@ -1351,8 +1416,62 @@
     }
    ],
    "size": 9,
-   "rank": 262.71,
+   "rank": 262.14,
    "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "amla-instruments-c0699ac4a5e2",
+    "title": "Draft Guidelines on ongoing monitoring of business relationships",
+    "url": "https://www.amla.europa.eu/document/download/566dc3b5-6b3c-433b-80c2-e55d1380fa80_en?filename=Final%20Report%20-%20Guidelines%20under%2026%285%29%20AMLR.pdf",
+    "date": "2026-12-03",
+    "date_missing": true,
+    "authority": "AMLA",
+    "source": "amla-instruments",
+    "type": "guideline",
+    "status": "final",
+    "topics": [
+     "ongoing-monitoring"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "amla-instruments-c0699ac4a5e2",
+    "origin": "engine",
+    "rank": 261.86,
+    "tier": "critical"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 261.86,
+   "tier": "critical",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "amla-instruments-6ff99b83b295",
+    "title": "Draft Guidelines on business-wide risk assessment",
+    "url": "https://www.amla.europa.eu/document/download/7d7a7071-aa17-4a5d-a726-108047df1a81_en?filename=Final%20Report%20-%20Guidelines%20under%2010%284%29%20AMLR.pdf",
+    "date": "2026-12-03",
+    "date_missing": true,
+    "authority": "AMLA",
+    "source": "amla-instruments",
+    "type": "guideline",
+    "status": "final",
+    "topics": [
+     "governance-risk-assessment"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "amla-instruments-6ff99b83b295",
+    "origin": "engine",
+    "rank": 261.86,
+    "tier": "critical"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 261.86,
+   "tier": "critical",
    "news_only": false
   },
   {
@@ -1373,12 +1492,12 @@
     "is_news": false,
     "doc_id": "amla-hearings-168a050ac865",
     "origin": "engine",
-    "rank": 262.43,
+    "rank": 261.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 262.43,
+   "rank": 261.86,
    "tier": "important",
    "news_only": false
   },
@@ -1401,83 +1520,13 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-3ab1b9e903ac",
     "origin": "engine",
-    "rank": 261.71,
+    "rank": 261.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 261.71,
+   "rank": 261.14,
    "tier": "critical",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "amla-consultations-list-24380b371f7c",
-    "title": "Consultation on the draft Guidelines on ongoing monitoring of a business relationship",
-    "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-ongoing-monitoring-business-relationship_en",
-    "date": "2026-11-14",
-    "date_missing": true,
-    "authority": "AMLA",
-    "source": "amla-consultations-list",
-    "type": "consultation",
-    "status": "draft (consultation closed)",
-    "topics": [
-     "ongoing-monitoring"
-    ],
-    "in_scope": true,
-    "is_news": false,
-    "doc_id": "",
-    "origin": "engine",
-    "rank": 259.71,
-    "tier": "important"
-   },
-   "also": [
-    {
-     "title": "Draft Guidelines on ongoing monitoring of business relationships",
-     "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-ongoing-monitoring-business-relationship_en",
-     "authority": "AMLA",
-     "date": "2026-11-14",
-     "is_news": false
-    }
-   ],
-   "size": 2,
-   "rank": 259.71,
-   "tier": "important",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "amla-consultations-list-c2d6e16d4987",
-    "title": "Consultation on the draft Guidelines on business-wide risk assessment",
-    "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-business-wide-risk-assessment_en",
-    "date": "2026-11-14",
-    "date_missing": true,
-    "authority": "AMLA",
-    "source": "amla-consultations-list",
-    "type": "consultation",
-    "status": "draft (consultation closed)",
-    "topics": [
-     "governance-risk-assessment"
-    ],
-    "in_scope": true,
-    "is_news": false,
-    "doc_id": "",
-    "origin": "engine",
-    "rank": 259.71,
-    "tier": "important"
-   },
-   "also": [
-    {
-     "title": "Draft Guidelines on business-wide risk assessment",
-     "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-business-wide-risk-assessment_en",
-     "authority": "AMLA",
-     "date": "2026-11-14",
-     "is_news": false
-    }
-   ],
-   "size": 2,
-   "rank": 259.71,
-   "tier": "important",
    "news_only": false
   },
   {
@@ -1498,12 +1547,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 259.71,
+    "rank": 259.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 259.71,
+   "rank": 259.14,
    "tier": "important",
    "news_only": false
   },
@@ -1525,12 +1574,66 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 259.71,
+    "rank": 259.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 259.71,
+   "rank": 259.14,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "amla-consultations-list-24380b371f7c",
+    "title": "Consultation on the draft Guidelines on ongoing monitoring of a business relationship",
+    "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-ongoing-monitoring-business-relationship_en",
+    "date": "2026-11-14",
+    "date_missing": true,
+    "authority": "AMLA",
+    "source": "amla-consultations-list",
+    "type": "consultation",
+    "status": "draft (consultation closed)",
+    "topics": [
+     "ongoing-monitoring"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "",
+    "origin": "engine",
+    "rank": 259.14,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 259.14,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "amla-consultations-list-c2d6e16d4987",
+    "title": "Consultation on the draft Guidelines on business-wide risk assessment",
+    "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-business-wide-risk-assessment_en",
+    "date": "2026-11-14",
+    "date_missing": true,
+    "authority": "AMLA",
+    "source": "amla-consultations-list",
+    "type": "consultation",
+    "status": "draft (consultation closed)",
+    "topics": [
+     "governance-risk-assessment"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "",
+    "origin": "engine",
+    "rank": 259.14,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 259.14,
    "tier": "important",
    "news_only": false
   },
@@ -1552,12 +1655,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-76d8e02d513c",
     "origin": "engine",
-    "rank": 259.71,
+    "rank": 259.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 259.71,
+   "rank": 259.14,
    "tier": "critical",
    "news_only": false
   },
@@ -1579,12 +1682,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-070c81a72420",
     "origin": "engine",
-    "rank": 259.71,
+    "rank": 259.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 259.71,
+   "rank": 259.14,
    "tier": "critical",
    "news_only": false
   },
@@ -1606,12 +1709,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-acff2900485a",
     "origin": "engine",
-    "rank": 259.71,
+    "rank": 259.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 259.71,
+   "rank": 259.14,
    "tier": "critical",
    "news_only": false
   },
@@ -1633,12 +1736,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-966dd0c52e75",
     "origin": "engine",
-    "rank": 259.71,
+    "rank": 259.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 259.71,
+   "rank": 259.14,
    "tier": "critical",
    "news_only": false
   },
@@ -1660,12 +1763,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-36b204445abb",
     "origin": "engine",
-    "rank": 259.71,
+    "rank": 259.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 259.71,
+   "rank": 259.14,
    "tier": "critical",
    "news_only": false
   },
@@ -1685,12 +1788,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-f3bb00e67091",
     "origin": "engine",
-    "rank": 257.71,
+    "rank": 257.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 257.71,
+   "rank": 257.14,
    "tier": "critical",
    "news_only": false
   },
@@ -1710,12 +1813,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-38ab6ef6b587",
     "origin": "engine",
-    "rank": 257.71,
+    "rank": 257.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 257.71,
+   "rank": 257.14,
    "tier": "critical",
    "news_only": false
   },
@@ -1735,12 +1838,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-590747fa0f34",
     "origin": "engine",
-    "rank": 257.71,
+    "rank": 257.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 257.71,
+   "rank": 257.14,
    "tier": "critical",
    "news_only": false
   },
@@ -1761,7 +1864,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 256.57,
+    "rank": 256.0,
     "tier": "critical"
    },
    "also": [
@@ -1865,7 +1968,7 @@
     }
    ],
    "size": 15,
-   "rank": 256.57,
+   "rank": 256.0,
    "tier": "critical",
    "news_only": false
   },
@@ -1886,7 +1989,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 245.57,
+    "rank": 245.0,
     "tier": "important"
    },
    "also": [
@@ -1899,7 +2002,7 @@
     }
    ],
    "size": 2,
-   "rank": 245.57,
+   "rank": 245.0,
    "tier": "important",
    "news_only": false
   },
@@ -1921,12 +2024,66 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 243.14,
+    "rank": 242.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 243.14,
+   "rank": 242.57,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "celex-32026D2664",
+    "title": "Council Decision (CFSP) 2026/2664 of 1 December 2026 amending Decision (CFSP) 2020/1999 concerning restrictive measures against serious human rights violations and abuses",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2664",
+    "date": "2026-12-02",
+    "date_missing": false,
+    "authority": "EU Publications Office (EUR-Lex data)",
+    "source": "eurlex-cellar-ojl-recent",
+    "type": "legislation",
+    "status": "in force",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "celex-32026D2664",
+    "origin": "engine",
+    "rank": 236.71,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 236.71,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "celex-32026R2665",
+    "title": "Council Implementing Regulation (EU) 2026/2665 of 1 December 2026 implementing Regulation (EU) 2020/1998 concerning restrictive measures against serious human rights violations and abuses",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2665",
+    "date": "2026-12-02",
+    "date_missing": false,
+    "authority": "EU Publications Office (EUR-Lex data)",
+    "source": "eurlex-cellar-ojl-recent",
+    "type": "legislation",
+    "status": "in force",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "celex-32026R2665",
+    "origin": "engine",
+    "rank": 236.71,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 236.71,
    "tier": "important",
    "news_only": false
   },
@@ -1948,12 +2105,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2622",
     "origin": "engine",
-    "rank": 236.43,
+    "rank": 235.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 236.43,
+   "rank": 235.86,
    "tier": "important",
    "news_only": false
   },
@@ -1975,12 +2132,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2632",
     "origin": "engine",
-    "rank": 236.43,
+    "rank": 235.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 236.43,
+   "rank": 235.86,
    "tier": "important",
    "news_only": false
   },
@@ -2002,12 +2159,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2621",
     "origin": "engine",
-    "rank": 236.14,
+    "rank": 235.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 236.14,
+   "rank": 235.57,
    "tier": "important",
    "news_only": false
   },
@@ -2029,12 +2186,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2605",
     "origin": "engine",
-    "rank": 236.0,
+    "rank": 235.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 236.0,
+   "rank": 235.43,
    "tier": "important",
    "news_only": false
   },
@@ -2056,12 +2213,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2616",
     "origin": "engine",
-    "rank": 236.0,
+    "rank": 235.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 236.0,
+   "rank": 235.43,
    "tier": "important",
    "news_only": false
   },
@@ -2083,12 +2240,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2546",
     "origin": "engine",
-    "rank": 235.0,
+    "rank": 234.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 235.0,
+   "rank": 234.43,
    "tier": "important",
    "news_only": false
   },
@@ -2110,12 +2267,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2550",
     "origin": "engine",
-    "rank": 235.0,
+    "rank": 234.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 235.0,
+   "rank": 234.43,
    "tier": "important",
    "news_only": false
   },
@@ -2137,12 +2294,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2568",
     "origin": "engine",
-    "rank": 235.0,
+    "rank": 234.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 235.0,
+   "rank": 234.43,
    "tier": "important",
    "news_only": false
   },
@@ -2164,12 +2321,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2570",
     "origin": "engine",
-    "rank": 235.0,
+    "rank": 234.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 235.0,
+   "rank": 234.43,
    "tier": "important",
    "news_only": false
   },
@@ -2191,12 +2348,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2558",
     "origin": "engine",
-    "rank": 235.0,
+    "rank": 234.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 235.0,
+   "rank": 234.43,
    "tier": "important",
    "news_only": false
   },
@@ -2218,12 +2375,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2556",
     "origin": "engine",
-    "rank": 235.0,
+    "rank": 234.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 235.0,
+   "rank": 234.43,
    "tier": "important",
    "news_only": false
   },
@@ -2245,12 +2402,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2569",
     "origin": "engine",
-    "rank": 235.0,
+    "rank": 234.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 235.0,
+   "rank": 234.43,
    "tier": "important",
    "news_only": false
   },
@@ -2272,12 +2429,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2574",
     "origin": "engine",
-    "rank": 235.0,
+    "rank": 234.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 235.0,
+   "rank": 234.43,
    "tier": "important",
    "news_only": false
   },
@@ -2299,12 +2456,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2575",
     "origin": "engine",
-    "rank": 235.0,
+    "rank": 234.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 235.0,
+   "rank": 234.43,
    "tier": "important",
    "news_only": false
   },
@@ -2326,12 +2483,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2571",
     "origin": "engine",
-    "rank": 235.0,
+    "rank": 234.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 235.0,
+   "rank": 234.43,
    "tier": "important",
    "news_only": false
   },
@@ -2353,12 +2510,143 @@
     "is_news": false,
     "doc_id": "celex-32026R2490",
     "origin": "engine",
-    "rank": 233.29,
+    "rank": 232.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 233.29,
+   "rank": 232.71,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "amla-news-c6979eb8aca0",
+    "title": "AMLA publishes findings on the Central Contact Point framework",
+    "url": "https://www.amla.europa.eu/amla-publishes-findings-central-contact-point-framework_en",
+    "date": "2026-12-03",
+    "date_missing": false,
+    "authority": "AMLA",
+    "source": "amla-news",
+    "type": "supervisory_communication",
+    "status": "published",
+    "topics": [
+     "payments-emoney"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "amla-news-c6979eb8aca0",
+    "origin": "engine",
+    "rank": 231.86,
+    "tier": "important"
+   },
+   "also": [
+    {
+     "title": "AMLA publishes findings on the Central Contact Point framework",
+     "url": "https://www.amla.europa.eu/amla-publishes-findings-central-contact-point-framework_en",
+     "authority": "AMLA",
+     "date": "2026-12-03",
+     "is_news": false
+    }
+   ],
+   "size": 2,
+   "rank": 231.86,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "nbb-news-3a613eb2a3d3",
+    "title": "Payment fraud: value of fraudulent transactions rises by 35% in 2025",
+    "url": "https://www.nbb.be/en/news/payment-fraud-value-fraudulent-transactions-rises-35-2025",
+    "date": "2026-12-02",
+    "date_missing": false,
+    "authority": "NBB",
+    "source": "nbb-news",
+    "type": "supervisory_communication",
+    "status": "published",
+    "topics": [
+     "payments-emoney"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "nbb-news-3a613eb2a3d3",
+    "origin": "engine",
+    "rank": 231.71,
+    "tier": "important"
+   },
+   "also": [
+    {
+     "title": "Payment fraud: value of fraudulent transactions rises by 35% in 2025",
+     "url": "https://www.nbb.be/en/news/payment-fraud-value-fraudulent-transactions-rises-35-2025",
+     "authority": "BNB / NBB",
+     "date": "2026-12-02",
+     "is_news": false
+    }
+   ],
+   "size": 2,
+   "rank": 231.71,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-a3d018cbaa81042fe1fe3bf601571c19",
+    "title": "Payment fraud in Belgium increased in 2025",
+    "url": "https://www.nbb.be/en/publications-research/all-publications/payment-fraud-belgium-increased-2025",
+    "date": "2026-12-02",
+    "authority": "BNB / NBB — Publications",
+    "source": "bnb_publications",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [
+     "payments-emoney"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 231.71,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 231.71,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "eba-news-dbc425f464c0",
+    "title": "The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
+    "date": "2026-12-01",
+    "date_missing": false,
+    "authority": "EBA",
+    "source": "eba-news",
+    "type": "supervisory_communication",
+    "status": "published",
+    "topics": [
+     "crypto-assets"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "eba-news-dbc425f464c0",
+    "origin": "engine",
+    "rank": 231.57,
+    "tier": "important"
+   },
+   "also": [
+    {
+     "title": "The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
+     "authority": "EBA",
+     "date": "2026-12-01",
+     "is_news": false
+    }
+   ],
+   "size": 2,
+   "rank": 231.57,
    "tier": "important",
    "news_only": false
   },
@@ -2380,12 +2668,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2374",
     "origin": "engine",
-    "rank": 232.14,
+    "rank": 231.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 232.14,
+   "rank": 231.57,
    "tier": "important",
    "news_only": false
   },
@@ -2407,12 +2695,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2397",
     "origin": "engine",
-    "rank": 232.14,
+    "rank": 231.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 232.14,
+   "rank": 231.57,
    "tier": "important",
    "news_only": false
   },
@@ -2434,12 +2722,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2378",
     "origin": "engine",
-    "rank": 232.14,
+    "rank": 231.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 232.14,
+   "rank": 231.57,
    "tier": "important",
    "news_only": false
   },
@@ -2461,12 +2749,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2372",
     "origin": "engine",
-    "rank": 232.14,
+    "rank": 231.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 232.14,
+   "rank": 231.57,
    "tier": "important",
    "news_only": false
   },
@@ -2488,7 +2776,7 @@
     "is_news": false,
     "doc_id": "amla-news-c19461d56dd9",
     "origin": "engine",
-    "rank": 232.0,
+    "rank": 231.43,
     "tier": "important"
    },
    "also": [
@@ -2508,7 +2796,7 @@
     }
    ],
    "size": 3,
-   "rank": 232.0,
+   "rank": 231.43,
    "tier": "important",
    "news_only": false
   },
@@ -2530,7 +2818,7 @@
     "is_news": false,
     "doc_id": "amla-news-97ebd8e06bf4",
     "origin": "engine",
-    "rank": 232.0,
+    "rank": 231.43,
     "tier": "important"
    },
    "also": [
@@ -2550,7 +2838,7 @@
     }
    ],
    "size": 3,
-   "rank": 232.0,
+   "rank": 231.43,
    "tier": "important",
    "news_only": false
   },
@@ -2572,7 +2860,7 @@
     "is_news": false,
     "doc_id": "amla-news-f329fa5cdf36",
     "origin": "engine",
-    "rank": 231.43,
+    "rank": 230.86,
     "tier": "important"
    },
    "also": [
@@ -2585,7 +2873,7 @@
     }
    ],
    "size": 2,
-   "rank": 231.43,
+   "rank": 230.86,
    "tier": "important",
    "news_only": false
   },
@@ -2607,7 +2895,7 @@
     "is_news": false,
     "doc_id": "eba-news-8386049943eb",
     "origin": "engine",
-    "rank": 231.29,
+    "rank": 230.71,
     "tier": "important"
    },
    "also": [
@@ -2620,7 +2908,7 @@
     }
    ],
    "size": 2,
-   "rank": 231.29,
+   "rank": 230.71,
    "tier": "important",
    "news_only": false
   },
@@ -2642,7 +2930,7 @@
     "is_news": false,
     "doc_id": "amla-news-501b504c31aa",
     "origin": "engine",
-    "rank": 230.57,
+    "rank": 230.0,
     "tier": "important"
    },
    "also": [
@@ -2655,7 +2943,7 @@
     }
    ],
    "size": 2,
-   "rank": 230.57,
+   "rank": 230.0,
    "tier": "important",
    "news_only": false
   },
@@ -2676,12 +2964,45 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 230.57,
+    "rank": 230.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 230.57,
+   "rank": 230.0,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "amla-reports-36e2b2ff3942",
+    "title": "Report on Central Contact Points",
+    "url": "https://www.amla.europa.eu/document/download/5d95fcc7-0508-49e2-9a2e-67bc165d2ff0_en?filename=Report%20on%20Central%20Contact%20Points.pdf",
+    "date": "2026-12-03",
+    "date_missing": false,
+    "authority": "AMLA",
+    "source": "amla-reports",
+    "type": "supervisory_communication",
+    "status": "published",
+    "topics": [],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "amla-reports-36e2b2ff3942",
+    "origin": "engine",
+    "rank": 229.86,
+    "tier": "important"
+   },
+   "also": [
+    {
+     "title": "Report on Central Contact Points",
+     "url": "https://www.amla.europa.eu/document/download/5d95fcc7-0508-49e2-9a2e-67bc165d2ff0_en?filename=Report%20on%20Central%20Contact%20Points.pdf",
+     "authority": "AMLA — Reports & notes",
+     "date": "2026-12-03",
+     "is_news": false
+    }
+   ],
+   "size": 2,
+   "rank": 229.86,
    "tier": "important",
    "news_only": false
   },
@@ -2702,12 +3023,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 230.43,
+    "rank": 229.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 230.43,
+   "rank": 229.86,
    "tier": "important",
    "news_only": false
   },
@@ -2727,7 +3048,7 @@
     "is_news": false,
     "doc_id": "amla-news-f317b0684222",
     "origin": "engine",
-    "rank": 230.0,
+    "rank": 229.43,
     "tier": "important"
    },
    "also": [
@@ -2740,7 +3061,7 @@
     }
    ],
    "size": 2,
-   "rank": 230.0,
+   "rank": 229.43,
    "tier": "important",
    "news_only": false
   },
@@ -2758,9 +3079,9 @@
     "topics": [],
     "in_scope": true,
     "is_news": false,
-    "doc_id": "",
+    "doc_id": "amla-news-07dea8a5f943",
     "origin": "engine",
-    "rank": 230.0,
+    "rank": 229.43,
     "tier": "important"
    },
    "also": [
@@ -2773,7 +3094,7 @@
     }
    ],
    "size": 2,
-   "rank": 230.0,
+   "rank": 229.43,
    "tier": "important",
    "news_only": false
   },
@@ -2793,7 +3114,7 @@
     "is_news": false,
     "doc_id": "amla-news-567bf8308331",
     "origin": "engine",
-    "rank": 229.57,
+    "rank": 229.0,
     "tier": "important"
    },
    "also": [
@@ -2813,7 +3134,7 @@
     }
    ],
    "size": 3,
-   "rank": 229.57,
+   "rank": 229.0,
    "tier": "important",
    "news_only": false
   },
@@ -2833,7 +3154,7 @@
     "is_news": false,
     "doc_id": "amla-news-b9931ca39b9f",
     "origin": "engine",
-    "rank": 229.43,
+    "rank": 228.86,
     "tier": "important"
    },
    "also": [
@@ -2846,7 +3167,7 @@
     }
    ],
    "size": 2,
-   "rank": 229.43,
+   "rank": 228.86,
    "tier": "important",
    "news_only": false
   },
@@ -2867,12 +3188,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 229.29,
+    "rank": 228.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 229.29,
+   "rank": 228.71,
    "tier": "important",
    "news_only": false
   },
@@ -2893,12 +3214,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 229.29,
+    "rank": 228.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 229.29,
+   "rank": 228.71,
    "tier": "important",
    "news_only": false
   },
@@ -2918,12 +3239,12 @@
     "is_news": false,
     "doc_id": "celex-52026IP0159",
     "origin": "engine",
-    "rank": 229.14,
+    "rank": 228.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 229.14,
+   "rank": 228.57,
    "tier": "important",
    "news_only": false
   },
@@ -2943,7 +3264,7 @@
     "is_news": false,
     "doc_id": "amla-news-8c2eb709ca08",
     "origin": "engine",
-    "rank": 229.0,
+    "rank": 228.43,
     "tier": "important"
    },
    "also": [
@@ -2956,7 +3277,7 @@
     }
    ],
    "size": 2,
-   "rank": 229.0,
+   "rank": 228.43,
    "tier": "important",
    "news_only": false
   },
@@ -2976,7 +3297,7 @@
     "is_news": false,
     "doc_id": "amla-reports-49fe354c0962",
     "origin": "engine",
-    "rank": 229.0,
+    "rank": 228.43,
     "tier": "important"
    },
    "also": [
@@ -2989,7 +3310,7 @@
     }
    ],
    "size": 2,
-   "rank": 229.0,
+   "rank": 228.43,
    "tier": "important",
    "news_only": false
   },
@@ -3009,7 +3330,7 @@
     "is_news": false,
     "doc_id": "amla-news-69b783c5ee7e",
     "origin": "engine",
-    "rank": 228.29,
+    "rank": 227.71,
     "tier": "important"
    },
    "also": [
@@ -3022,7 +3343,7 @@
     }
    ],
    "size": 2,
-   "rank": 228.29,
+   "rank": 227.71,
    "tier": "important",
    "news_only": false
   },
@@ -3044,12 +3365,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 228.29,
+    "rank": 227.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 228.29,
+   "rank": 227.71,
    "tier": "important",
    "news_only": false
   },
@@ -3070,12 +3391,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 228.29,
+    "rank": 227.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 228.29,
+   "rank": 227.71,
    "tier": "important",
    "news_only": false
   },
@@ -3095,7 +3416,7 @@
     "is_news": false,
     "doc_id": "amla-news-cfff4167fd42",
     "origin": "engine",
-    "rank": 228.14,
+    "rank": 227.57,
     "tier": "important"
    },
    "also": [
@@ -3108,7 +3429,7 @@
     }
    ],
    "size": 2,
-   "rank": 228.14,
+   "rank": 227.57,
    "tier": "important",
    "news_only": false
   },
@@ -3128,7 +3449,7 @@
     "is_news": false,
     "doc_id": "amla-library-59cf94b53227",
     "origin": "engine",
-    "rank": 228.14,
+    "rank": 227.57,
     "tier": "important"
    },
    "also": [
@@ -3141,7 +3462,7 @@
     }
    ],
    "size": 2,
-   "rank": 228.14,
+   "rank": 227.57,
    "tier": "important",
    "news_only": false
   },
@@ -3162,12 +3483,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 228.14,
+    "rank": 227.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 228.14,
+   "rank": 227.57,
    "tier": "important",
    "news_only": false
   },
@@ -3188,12 +3509,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 228.14,
+    "rank": 227.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 228.14,
+   "rank": 227.57,
    "tier": "important",
    "news_only": false
   },
@@ -3213,7 +3534,7 @@
     "is_news": false,
     "doc_id": "amla-news-0ab8fede43d1",
     "origin": "engine",
-    "rank": 228.0,
+    "rank": 227.43,
     "tier": "important"
    },
    "also": [
@@ -3226,7 +3547,7 @@
     }
    ],
    "size": 2,
-   "rank": 228.0,
+   "rank": 227.43,
    "tier": "important",
    "news_only": false
   },
@@ -3248,12 +3569,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 227.14,
+    "rank": 226.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 227.14,
+   "rank": 226.57,
    "tier": "important",
    "news_only": false
   },
@@ -3274,12 +3595,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 227.0,
+    "rank": 226.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 227.0,
+   "rank": 226.43,
    "tier": "important",
    "news_only": false
   },
@@ -3300,12 +3621,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 227.0,
+    "rank": 226.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 227.0,
+   "rank": 226.43,
    "tier": "important",
    "news_only": false
   },
@@ -3326,12 +3647,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 227.0,
+    "rank": 226.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 227.0,
+   "rank": 226.43,
    "tier": "important",
    "news_only": false
   },
@@ -3352,12 +3673,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 227.0,
+    "rank": 226.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 227.0,
+   "rank": 226.43,
    "tier": "important",
    "news_only": false
   },
@@ -3378,12 +3699,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 227.0,
+    "rank": 226.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 227.0,
+   "rank": 226.43,
    "tier": "important",
    "news_only": false
   },
@@ -3403,7 +3724,7 @@
     "is_news": false,
     "doc_id": "amla-news-2792009b59d1",
     "origin": "engine",
-    "rank": 226.29,
+    "rank": 225.71,
     "tier": "important"
    },
    "also": [
@@ -3416,7 +3737,7 @@
     }
    ],
    "size": 2,
-   "rank": 226.29,
+   "rank": 225.71,
    "tier": "important",
    "news_only": false
   },
@@ -3437,12 +3758,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 226.29,
+    "rank": 225.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 226.29,
+   "rank": 225.71,
    "tier": "important",
    "news_only": false
   },
@@ -3462,7 +3783,7 @@
     "is_news": false,
     "doc_id": "amla-news-8c712d4c9fa0",
     "origin": "engine",
-    "rank": 225.57,
+    "rank": 225.0,
     "tier": "important"
    },
    "also": [
@@ -3475,7 +3796,7 @@
     }
    ],
    "size": 2,
-   "rank": 225.57,
+   "rank": 225.0,
    "tier": "important",
    "news_only": false
   },
@@ -3495,12 +3816,12 @@
     "is_news": false,
     "doc_id": "amla-library-cd27b232a75d",
     "origin": "engine",
-    "rank": 225.57,
+    "rank": 225.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.57,
+   "rank": 225.0,
    "tier": "important",
    "news_only": false
   },
@@ -3522,7 +3843,7 @@
     "is_news": false,
     "doc_id": "eba-news-9e1e23e0ddaa",
     "origin": "engine",
-    "rank": 225.29,
+    "rank": 224.71,
     "tier": "important"
    },
    "also": [
@@ -3535,7 +3856,7 @@
     }
    ],
    "size": 2,
-   "rank": 225.29,
+   "rank": 224.71,
    "tier": "important",
    "news_only": false
   },
@@ -3556,12 +3877,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.29,
+    "rank": 224.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.29,
+   "rank": 224.71,
    "tier": "important",
    "news_only": false
   },
@@ -3582,12 +3903,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.29,
+    "rank": 224.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.29,
+   "rank": 224.71,
    "tier": "important",
    "news_only": false
   },
@@ -3608,12 +3929,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.14,
+    "rank": 224.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.14,
+   "rank": 224.57,
    "tier": "important",
    "news_only": false
   },
@@ -3634,12 +3955,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.14,
+    "rank": 224.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.14,
+   "rank": 224.57,
    "tier": "important",
    "news_only": false
   },
@@ -3660,12 +3981,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.14,
+    "rank": 224.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.14,
+   "rank": 224.57,
    "tier": "important",
    "news_only": false
   },
@@ -3686,12 +4007,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.14,
+    "rank": 224.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.14,
+   "rank": 224.57,
    "tier": "important",
    "news_only": false
   },
@@ -3712,12 +4033,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.14,
+    "rank": 224.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.14,
+   "rank": 224.57,
    "tier": "important",
    "news_only": false
   },
@@ -3737,7 +4058,7 @@
     "is_news": false,
     "doc_id": "amla-news-f788b3addd04",
     "origin": "engine",
-    "rank": 225.0,
+    "rank": 224.43,
     "tier": "important"
    },
    "also": [
@@ -3750,7 +4071,7 @@
     }
    ],
    "size": 2,
-   "rank": 225.0,
+   "rank": 224.43,
    "tier": "important",
    "news_only": false
   },
@@ -3771,12 +4092,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.0,
+    "rank": 224.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.0,
+   "rank": 224.43,
    "tier": "important",
    "news_only": false
   },
@@ -3797,12 +4118,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 225.0,
+    "rank": 224.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.0,
+   "rank": 224.43,
    "tier": "important",
    "news_only": false
   },
@@ -3823,12 +4144,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 225.0,
+    "rank": 224.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.0,
+   "rank": 224.43,
    "tier": "important",
    "news_only": false
   },
@@ -3849,12 +4170,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.86,
+    "rank": 224.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.86,
+   "rank": 224.29,
    "tier": "important",
    "news_only": false
   },
@@ -3875,12 +4196,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.86,
+    "rank": 224.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.86,
+   "rank": 224.29,
    "tier": "important",
    "news_only": false
   },
@@ -3901,12 +4222,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.86,
+    "rank": 224.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.86,
+   "rank": 224.29,
    "tier": "important",
    "news_only": false
   },
@@ -3927,12 +4248,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.86,
+    "rank": 224.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.86,
+   "rank": 224.29,
    "tier": "important",
    "news_only": false
   },
@@ -3953,12 +4274,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.86,
+    "rank": 224.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.86,
+   "rank": 224.29,
    "tier": "important",
    "news_only": false
   },
@@ -3979,12 +4300,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.86,
+    "rank": 224.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.86,
+   "rank": 224.29,
    "tier": "important",
    "news_only": false
   },
@@ -4005,12 +4326,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.86,
+    "rank": 224.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.86,
+   "rank": 224.29,
    "tier": "important",
    "news_only": false
   },
@@ -4031,12 +4352,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.86,
+    "rank": 224.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.86,
+   "rank": 224.29,
    "tier": "important",
    "news_only": false
   },
@@ -4057,12 +4378,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.86,
+    "rank": 224.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.86,
+   "rank": 224.29,
    "tier": "important",
    "news_only": false
   },
@@ -4083,12 +4404,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.86,
+    "rank": 224.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.86,
+   "rank": 224.29,
    "tier": "important",
    "news_only": false
   },
@@ -4109,12 +4430,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.86,
+    "rank": 224.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.86,
+   "rank": 224.29,
    "tier": "important",
    "news_only": false
   },
@@ -4136,12 +4457,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-2824c1a97323",
     "origin": "engine",
-    "rank": 224.71,
+    "rank": 224.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 224.71,
+   "rank": 224.14,
    "tier": "critical",
    "news_only": false
   },
@@ -4161,7 +4482,7 @@
     "is_news": false,
     "doc_id": "amla-news-25ba5b2df2f3",
     "origin": "engine",
-    "rank": 224.57,
+    "rank": 224.0,
     "tier": "important"
    },
    "also": [
@@ -4174,7 +4495,7 @@
     }
    ],
    "size": 2,
-   "rank": 224.57,
+   "rank": 224.0,
    "tier": "important",
    "news_only": false
   },
@@ -4195,12 +4516,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.43,
+    "rank": 223.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.43,
+   "rank": 223.86,
    "tier": "important",
    "news_only": false
   },
@@ -4221,12 +4542,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.43,
+    "rank": 223.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.43,
+   "rank": 223.86,
    "tier": "important",
    "news_only": false
   },
@@ -4247,12 +4568,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.43,
+    "rank": 223.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.43,
+   "rank": 223.86,
    "tier": "important",
    "news_only": false
   },
@@ -4272,7 +4593,7 @@
     "is_news": false,
     "doc_id": "amla-news-bb51330afd2e",
     "origin": "engine",
-    "rank": 224.29,
+    "rank": 223.71,
     "tier": "important"
    },
    "also": [
@@ -4285,7 +4606,7 @@
     }
    ],
    "size": 2,
-   "rank": 224.29,
+   "rank": 223.71,
    "tier": "important",
    "news_only": false
   },
@@ -4307,7 +4628,7 @@
     "is_news": false,
     "doc_id": "amla-news-c97a25fb94e1",
     "origin": "engine",
-    "rank": 224.29,
+    "rank": 223.71,
     "tier": "important"
    },
    "also": [
@@ -4320,7 +4641,7 @@
     }
    ],
    "size": 2,
-   "rank": 224.29,
+   "rank": 223.71,
    "tier": "important",
    "news_only": false
   },
@@ -4341,7 +4662,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.29,
+    "rank": 223.71,
     "tier": "important"
    },
    "also": [
@@ -4354,7 +4675,7 @@
     }
    ],
    "size": 2,
-   "rank": 224.29,
+   "rank": 223.71,
    "tier": "important",
    "news_only": false
   },
@@ -4375,7 +4696,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.29,
+    "rank": 223.71,
     "tier": "important"
    },
    "also": [
@@ -4388,7 +4709,7 @@
     }
    ],
    "size": 2,
-   "rank": 224.29,
+   "rank": 223.71,
    "tier": "important",
    "news_only": false
   },
@@ -4409,12 +4730,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.29,
+    "rank": 223.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.29,
+   "rank": 223.71,
    "tier": "important",
    "news_only": false
   },
@@ -4435,12 +4756,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.29,
+    "rank": 223.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.29,
+   "rank": 223.71,
    "tier": "important",
    "news_only": false
   },
@@ -4461,12 +4782,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.43,
+    "rank": 222.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.43,
+   "rank": 222.86,
    "tier": "important",
    "news_only": false
   },
@@ -4487,12 +4808,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.43,
    "tier": "important",
    "news_only": false
   },
@@ -4513,12 +4834,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.43,
    "tier": "important",
    "news_only": false
   },
@@ -4539,12 +4860,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.43,
    "tier": "important",
    "news_only": false
   },
@@ -4565,12 +4886,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.86,
+    "rank": 222.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.86,
+   "rank": 222.29,
    "tier": "important",
    "news_only": false
   },
@@ -4591,12 +4912,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.86,
+    "rank": 222.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.86,
+   "rank": 222.29,
    "tier": "important",
    "news_only": false
   },
@@ -4617,12 +4938,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.86,
+    "rank": 222.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.86,
+   "rank": 222.29,
    "tier": "important",
    "news_only": false
   },
@@ -4643,12 +4964,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.86,
+    "rank": 222.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.86,
+   "rank": 222.29,
    "tier": "important",
    "news_only": false
   },
@@ -4668,7 +4989,7 @@
     "is_news": false,
     "doc_id": "amla-news-c2518b65d16a",
     "origin": "engine",
-    "rank": 222.57,
+    "rank": 222.0,
     "tier": "important"
    },
    "also": [
@@ -4681,7 +5002,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.57,
+   "rank": 222.0,
    "tier": "important",
    "news_only": false
   },
@@ -4701,7 +5022,7 @@
     "is_news": false,
     "doc_id": "amla-news-cdc99a25a64b",
     "origin": "engine",
-    "rank": 222.43,
+    "rank": 221.86,
     "tier": "important"
    },
    "also": [
@@ -4714,7 +5035,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.43,
+   "rank": 221.86,
    "tier": "important",
    "news_only": false
   },
@@ -4735,7 +5056,7 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 222.43,
+    "rank": 221.86,
     "tier": "important"
    },
    "also": [
@@ -4748,7 +5069,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.43,
+   "rank": 221.86,
    "tier": "important",
    "news_only": false
   },
@@ -4768,7 +5089,7 @@
     "is_news": false,
     "doc_id": "amla-news-2e337f7ab926",
     "origin": "engine",
-    "rank": 222.29,
+    "rank": 221.71,
     "tier": "important"
    },
    "also": [
@@ -4781,7 +5102,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.29,
+   "rank": 221.71,
    "tier": "important",
    "news_only": false
   },
@@ -4801,12 +5122,12 @@
     "is_news": false,
     "doc_id": "amla-library-38ddd130dcf9",
     "origin": "engine",
-    "rank": 222.29,
+    "rank": 221.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.29,
+   "rank": 221.71,
    "tier": "important",
    "news_only": false
   },
@@ -4827,7 +5148,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.29,
+    "rank": 221.71,
     "tier": "important"
    },
    "also": [
@@ -4840,7 +5161,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.29,
+   "rank": 221.71,
    "tier": "important",
    "news_only": false
   },
@@ -4861,7 +5182,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.29,
+    "rank": 221.71,
     "tier": "important"
    },
    "also": [
@@ -4874,7 +5195,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.29,
+   "rank": 221.71,
    "tier": "important",
    "news_only": false
   },
@@ -4894,7 +5215,7 @@
     "is_news": false,
     "doc_id": "amla-news-6777126e95c2",
     "origin": "engine",
-    "rank": 222.14,
+    "rank": 221.57,
     "tier": "important"
    },
    "also": [
@@ -4907,7 +5228,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.14,
+   "rank": 221.57,
    "tier": "important",
    "news_only": false
   },
@@ -4927,7 +5248,7 @@
     "is_news": false,
     "doc_id": "amla-news-55bc303d93b0",
     "origin": "engine",
-    "rank": 222.14,
+    "rank": 221.57,
     "tier": "important"
    },
    "also": [
@@ -4940,7 +5261,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.14,
+   "rank": 221.57,
    "tier": "important",
    "news_only": false
   },
@@ -4962,7 +5283,7 @@
     "is_news": false,
     "doc_id": "amla-news-fcba9a8ef8a6",
     "origin": "engine",
-    "rank": 222.14,
+    "rank": 221.57,
     "tier": "important"
    },
    "also": [
@@ -4975,7 +5296,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.14,
+   "rank": 221.57,
    "tier": "important",
    "news_only": false
   },
@@ -4996,12 +5317,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.14,
+    "rank": 221.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.14,
+   "rank": 221.57,
    "tier": "important",
    "news_only": false
   },
@@ -5022,12 +5343,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.14,
+    "rank": 221.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.14,
+   "rank": 221.57,
    "tier": "important",
    "news_only": false
   },
@@ -5048,12 +5369,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.0,
+    "rank": 221.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.0,
+   "rank": 221.43,
    "tier": "important",
    "news_only": false
   },
@@ -5074,12 +5395,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.0,
+    "rank": 221.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.0,
+   "rank": 221.43,
    "tier": "important",
    "news_only": false
   },
@@ -5100,12 +5421,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 221.86,
+    "rank": 221.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.86,
+   "rank": 221.29,
    "tier": "important",
    "news_only": false
   },
@@ -5125,12 +5446,12 @@
     "is_news": false,
     "doc_id": "amla-library-ff54c0d692f3",
     "origin": "engine",
-    "rank": 221.57,
+    "rank": 221.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.57,
+   "rank": 221.0,
    "tier": "important",
    "news_only": false
   },
@@ -5150,12 +5471,12 @@
     "is_news": false,
     "doc_id": "amla-library-c8c0f6f109b2",
     "origin": "engine",
-    "rank": 221.57,
+    "rank": 221.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.57,
+   "rank": 221.0,
    "tier": "important",
    "news_only": false
   },
@@ -5177,7 +5498,7 @@
     "is_news": false,
     "doc_id": "amla-news-b87f876ecb19",
     "origin": "engine",
-    "rank": 221.57,
+    "rank": 221.0,
     "tier": "important"
    },
    "also": [
@@ -5190,7 +5511,7 @@
     }
    ],
    "size": 2,
-   "rank": 221.57,
+   "rank": 221.0,
    "tier": "important",
    "news_only": false
   },
@@ -5210,7 +5531,7 @@
     "is_news": false,
     "doc_id": "amla-news-0fee8ddae26e",
     "origin": "engine",
-    "rank": 221.43,
+    "rank": 220.86,
     "tier": "important"
    },
    "also": [
@@ -5237,7 +5558,7 @@
     }
    ],
    "size": 4,
-   "rank": 221.43,
+   "rank": 220.86,
    "tier": "important",
    "news_only": false
   },
@@ -5257,7 +5578,7 @@
     "is_news": false,
     "doc_id": "amla-news-5d411692ff70",
     "origin": "engine",
-    "rank": 221.43,
+    "rank": 220.86,
     "tier": "important"
    },
    "also": [
@@ -5277,7 +5598,7 @@
     }
    ],
    "size": 3,
-   "rank": 221.43,
+   "rank": 220.86,
    "tier": "important",
    "news_only": false
   },
@@ -5297,12 +5618,12 @@
     "is_news": false,
     "doc_id": "amla-library-eb900769d03c",
     "origin": "engine",
-    "rank": 221.43,
+    "rank": 220.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.43,
+   "rank": 220.86,
    "tier": "important",
    "news_only": false
   },
@@ -5323,12 +5644,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 221.43,
+    "rank": 220.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.43,
+   "rank": 220.86,
    "tier": "important",
    "news_only": false
   },
@@ -5350,12 +5671,12 @@
     "is_news": false,
     "doc_id": "amla-news-672f202ee9be",
     "origin": "engine",
-    "rank": 221.29,
+    "rank": 220.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.29,
+   "rank": 220.71,
    "tier": "important",
    "news_only": false
   },
@@ -5376,12 +5697,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 221.0,
+    "rank": 220.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.0,
+   "rank": 220.43,
    "tier": "important",
    "news_only": false
   },
@@ -5401,7 +5722,7 @@
     "is_news": false,
     "doc_id": "amla-news-16f9ae59ea35",
     "origin": "engine",
-    "rank": 220.29,
+    "rank": 219.71,
     "tier": "important"
    },
    "also": [
@@ -5414,7 +5735,7 @@
     }
    ],
    "size": 2,
-   "rank": 220.29,
+   "rank": 219.71,
    "tier": "important",
    "news_only": false
   },
@@ -5434,12 +5755,12 @@
     "is_news": false,
     "doc_id": "amla-library-7e6bbdde4a21",
     "origin": "engine",
-    "rank": 220.29,
+    "rank": 219.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 220.29,
+   "rank": 219.71,
    "tier": "important",
    "news_only": false
   },
@@ -5459,12 +5780,12 @@
     "is_news": false,
     "doc_id": "amla-news-6f6fe2c360a2",
     "origin": "engine",
-    "rank": 219.29,
+    "rank": 218.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 219.29,
+   "rank": 218.71,
    "tier": "important",
    "news_only": false
   },
@@ -5484,12 +5805,12 @@
     "is_news": false,
     "doc_id": "amla-library-656e536eb6b4",
     "origin": "engine",
-    "rank": 219.29,
+    "rank": 218.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 219.29,
+   "rank": 218.71,
    "tier": "important",
    "news_only": false
   },
@@ -5509,12 +5830,12 @@
     "is_news": false,
     "doc_id": "amla-news-6354ca0b6f00",
     "origin": "engine",
-    "rank": 218.43,
+    "rank": 217.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 218.43,
+   "rank": 217.86,
    "tier": "important",
    "news_only": false
   },
@@ -5535,12 +5856,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 218.29,
+    "rank": 217.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 218.29,
+   "rank": 217.71,
    "tier": "important",
    "news_only": false
   },
@@ -5561,7 +5882,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 217.57,
+    "rank": 217.0,
     "tier": "important"
    },
    "also": [
@@ -5574,7 +5895,7 @@
     }
    ],
    "size": 2,
-   "rank": 217.57,
+   "rank": 217.0,
    "tier": "important",
    "news_only": false
   },
@@ -5596,12 +5917,12 @@
     "is_news": false,
     "doc_id": "amla-library-427903da878f",
     "origin": "engine",
-    "rank": 217.14,
+    "rank": 216.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 217.14,
+   "rank": 216.57,
    "tier": "important",
    "news_only": false
   },
@@ -5622,12 +5943,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 216.14,
+    "rank": 215.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 216.14,
+   "rank": 215.57,
    "tier": "important",
    "news_only": false
   },
@@ -5648,12 +5969,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 216.14,
+    "rank": 215.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 216.14,
+   "rank": 215.57,
    "tier": "important",
    "news_only": false
   },
@@ -5674,12 +5995,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 215.57,
+    "rank": 215.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 215.57,
+   "rank": 215.0,
    "tier": "important",
    "news_only": false
   },
@@ -5700,12 +6021,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 215.57,
+    "rank": 215.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 215.57,
+   "rank": 215.0,
    "tier": "important",
    "news_only": false
   },
@@ -5726,12 +6047,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 215.57,
+    "rank": 215.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 215.57,
+   "rank": 215.0,
    "tier": "important",
    "news_only": false
   },
@@ -5752,12 +6073,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 215.57,
+    "rank": 215.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 215.57,
+   "rank": 215.0,
    "tier": "important",
    "news_only": false
   },
@@ -5777,7 +6098,7 @@
     "is_news": false,
     "doc_id": "amla-library-69f6d9e46e55",
     "origin": "engine",
-    "rank": 215.14,
+    "rank": 214.57,
     "tier": "important"
    },
    "also": [
@@ -5790,7 +6111,7 @@
     }
    ],
    "size": 2,
-   "rank": 215.14,
+   "rank": 214.57,
    "tier": "important",
    "news_only": false
   },
@@ -5810,37 +6131,12 @@
     "is_news": false,
     "doc_id": "amla-library-04c336501f91",
     "origin": "engine",
-    "rank": 215.14,
+    "rank": 214.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 215.14,
-   "tier": "important",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "amla-news-f47b90ce2410",
-    "title": "EBA publishes draft reporting framework for the 2027 eligibility data collection",
-    "url": "https://www.amla.europa.eu/news-media/news-articles/eba-publishes-draft-reporting-framework-2027-eligibility-data-collection_en",
-    "date": "2026-08-04",
-    "date_missing": false,
-    "authority": "AMLA",
-    "source": "amla-news",
-    "type": "supervisory_communication",
-    "status": "draft",
-    "topics": [],
-    "in_scope": true,
-    "is_news": false,
-    "doc_id": "amla-news-f47b90ce2410",
-    "origin": "engine",
-    "rank": 213.14,
-    "tier": "important"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 213.14,
+   "rank": 214.57,
    "tier": "important",
    "news_only": false
   },
@@ -5859,12 +6155,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 182.14,
+    "rank": 181.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 182.14,
+   "rank": 181.57,
    "tier": "info",
    "news_only": false
   },
@@ -5883,12 +6179,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 180.43,
+    "rank": 179.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 180.43,
+   "rank": 179.86,
    "tier": "info",
    "news_only": false
   },
@@ -5907,12 +6203,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 179.43,
+    "rank": 178.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 179.43,
+   "rank": 178.86,
    "tier": "info",
    "news_only": false
   },
@@ -5931,12 +6227,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 179.43,
+    "rank": 178.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 179.43,
+   "rank": 178.86,
    "tier": "info",
    "news_only": false
   },
@@ -5955,12 +6251,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 179.43,
+    "rank": 178.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 179.43,
+   "rank": 178.86,
    "tier": "info",
    "news_only": false
   },
@@ -5979,7 +6275,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 179.14,
+    "rank": 178.57,
     "tier": "info"
    },
    "also": [
@@ -5992,7 +6288,7 @@
     }
    ],
    "size": 2,
-   "rank": 179.14,
+   "rank": 178.57,
    "tier": "info",
    "news_only": false
   },
@@ -6011,12 +6307,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 179.14,
+    "rank": 178.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 179.14,
+   "rank": 178.57,
    "tier": "info",
    "news_only": false
   },
@@ -6035,12 +6331,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 178.43,
+    "rank": 177.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 178.43,
+   "rank": 177.86,
    "tier": "info",
    "news_only": false
   },
@@ -6059,12 +6355,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 173.86,
+    "rank": 173.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 173.86,
+   "rank": 173.29,
    "tier": "info",
    "news_only": false
   },
@@ -6083,12 +6379,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 173.43,
+    "rank": 172.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 173.43,
+   "rank": 172.86,
    "tier": "info",
    "news_only": false
   },
@@ -6107,12 +6403,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 173.14,
+    "rank": 172.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 173.14,
+   "rank": 172.57,
    "tier": "info",
    "news_only": false
   },
@@ -6131,12 +6427,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 173.14,
+    "rank": 172.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 173.14,
+   "rank": 172.57,
    "tier": "info",
    "news_only": false
   },
@@ -6155,12 +6451,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 172.29,
+    "rank": 171.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 172.29,
+   "rank": 171.71,
    "tier": "info",
    "news_only": false
   },
@@ -6179,12 +6475,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 170.0,
+    "rank": 169.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 170.0,
+   "rank": 169.43,
    "tier": "info",
    "news_only": false
   },
@@ -6203,12 +6499,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 169.29,
+    "rank": 168.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 169.29,
+   "rank": 168.71,
    "tier": "info",
    "news_only": false
   },
@@ -6227,12 +6523,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 166.43,
+    "rank": 165.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 166.43,
+   "rank": 165.86,
    "tier": "info",
    "news_only": false
   },
@@ -6251,12 +6547,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 166.29,
+    "rank": 165.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 166.29,
+   "rank": 165.71,
    "tier": "info",
    "news_only": false
   },
@@ -6275,12 +6571,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 163.86,
+    "rank": 163.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 163.86,
+   "rank": 163.29,
    "tier": "info",
    "news_only": false
   },
@@ -6299,7 +6595,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 163.29,
+    "rank": 162.71,
     "tier": "info"
    },
    "also": [
@@ -6312,7 +6608,7 @@
     }
    ],
    "size": 2,
-   "rank": 163.29,
+   "rank": 162.71,
    "tier": "info",
    "news_only": false
   },
@@ -6331,12 +6627,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 162.43,
+    "rank": 161.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 162.43,
+   "rank": 161.86,
    "tier": "info",
    "news_only": false
   },
@@ -6355,12 +6651,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 162.29,
+    "rank": 161.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 162.29,
+   "rank": 161.71,
    "tier": "info",
    "news_only": false
   },
@@ -6379,7 +6675,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 162.14,
+    "rank": 161.57,
     "tier": "info"
    },
    "also": [
@@ -6392,7 +6688,7 @@
     }
    ],
    "size": 2,
-   "rank": 162.14,
+   "rank": 161.57,
    "tier": "info",
    "news_only": false
   },
@@ -6411,12 +6707,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 162.14,
+    "rank": 161.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 162.14,
+   "rank": 161.57,
    "tier": "info",
    "news_only": false
   },
@@ -6435,12 +6731,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 162.14,
+    "rank": 161.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 162.14,
+   "rank": 161.57,
    "tier": "info",
    "news_only": false
   },
@@ -6459,12 +6755,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 162.14,
+    "rank": 161.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 162.14,
+   "rank": 161.57,
    "tier": "info",
    "news_only": false
   },
@@ -6483,12 +6779,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 162.14,
+    "rank": 161.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 162.14,
+   "rank": 161.57,
    "tier": "info",
    "news_only": false
   },
@@ -6507,7 +6803,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 162.14,
+    "rank": 161.57,
     "tier": "info"
    },
    "also": [
@@ -6520,7 +6816,7 @@
     }
    ],
    "size": 2,
-   "rank": 162.14,
+   "rank": 161.57,
    "tier": "info",
    "news_only": false
   },
@@ -6539,12 +6835,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 162.14,
+    "rank": 161.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 162.14,
+   "rank": 161.57,
    "tier": "info",
    "news_only": false
   },
@@ -6563,12 +6859,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 162.0,
+    "rank": 161.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 162.0,
+   "rank": 161.43,
    "tier": "info",
    "news_only": false
   },
@@ -6587,12 +6883,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 162.0,
+    "rank": 161.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 162.0,
+   "rank": 161.43,
    "tier": "info",
    "news_only": false
   },
@@ -6611,12 +6907,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 161.43,
+    "rank": 160.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 161.43,
+   "rank": 160.86,
    "tier": "info",
    "news_only": false
   },
@@ -6635,12 +6931,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.57,
+    "rank": 160.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 160.57,
+   "rank": 160.0,
    "tier": "info",
    "news_only": false
   },
@@ -6659,12 +6955,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.57,
+    "rank": 160.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 160.57,
+   "rank": 160.0,
    "tier": "info",
    "news_only": false
   },
@@ -6683,12 +6979,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 159.29,
+    "rank": 158.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 159.29,
+   "rank": 158.71,
    "tier": "info",
    "news_only": false
   },
@@ -6707,12 +7003,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 159.29,
+    "rank": 158.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 159.29,
+   "rank": 158.71,
    "tier": "info",
    "news_only": false
   },
@@ -6731,12 +7027,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 159.14,
+    "rank": 158.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 159.14,
+   "rank": 158.57,
    "tier": "info",
    "news_only": false
   },
@@ -6755,12 +7051,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 158.43,
+    "rank": 157.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 158.43,
+   "rank": 157.86,
    "tier": "info",
    "news_only": false
   },
@@ -6779,12 +7075,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 157.0,
+    "rank": 156.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 157.0,
+   "rank": 156.43,
    "tier": "info",
    "news_only": false
   },
@@ -6803,7 +7099,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 156.29,
+    "rank": 155.71,
     "tier": "info"
    },
    "also": [
@@ -6816,7 +7112,7 @@
     }
    ],
    "size": 2,
-   "rank": 156.29,
+   "rank": 155.71,
    "tier": "info",
    "news_only": false
   },
@@ -6835,12 +7131,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 154.43,
+    "rank": 153.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 154.43,
+   "rank": 153.86,
    "tier": "info",
    "news_only": false
   },
@@ -6859,12 +7155,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 153.43,
+    "rank": 152.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 153.43,
+   "rank": 152.86,
    "tier": "info",
    "news_only": false
   },
@@ -6883,12 +7179,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 143.57,
+    "rank": 143.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 143.57,
+   "rank": 143.0,
    "tier": "info",
    "news_only": false
   },
@@ -6907,12 +7203,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 143.57,
+    "rank": 143.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 143.57,
+   "rank": 143.0,
    "tier": "info",
    "news_only": false
   },
@@ -6931,12 +7227,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 143.57,
+    "rank": 143.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 143.57,
+   "rank": 143.0,
    "tier": "info",
    "news_only": false
   },
@@ -6955,12 +7251,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 143.57,
+    "rank": 143.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 143.57,
+   "rank": 143.0,
    "tier": "info",
    "news_only": false
   },
@@ -6979,12 +7275,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 143.57,
+    "rank": 143.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 143.57,
+   "rank": 143.0,
    "tier": "info",
    "news_only": false
   },
@@ -7003,12 +7299,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 143.57,
+    "rank": 143.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 143.57,
+   "rank": 143.0,
    "tier": "info",
    "news_only": false
   },
@@ -7027,12 +7323,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 143.57,
+    "rank": 143.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 143.57,
+   "rank": 143.0,
    "tier": "info",
    "news_only": false
   },
@@ -7051,7 +7347,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 143.43,
+    "rank": 142.86,
     "tier": "info"
    },
    "also": [
@@ -7064,7 +7360,7 @@
     }
    ],
    "size": 2,
-   "rank": 143.43,
+   "rank": 142.86,
    "tier": "info",
    "news_only": false
   },
@@ -7083,12 +7379,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 142.57,
+    "rank": 142.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 142.57,
+   "rank": 142.0,
    "tier": "info",
    "news_only": false
   },
@@ -7107,12 +7403,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 141.57,
+    "rank": 141.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 141.57,
+   "rank": 141.0,
    "tier": "info",
    "news_only": false
   },
@@ -7131,12 +7427,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 141.57,
+    "rank": 141.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 141.57,
+   "rank": 141.0,
    "tier": "info",
    "news_only": false
   },
@@ -7155,12 +7451,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 140.43,
+    "rank": 139.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 140.43,
+   "rank": 139.86,
    "tier": "info",
    "news_only": false
   },
@@ -7179,12 +7475,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 138.57,
+    "rank": 138.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 138.57,
+   "rank": 138.0,
    "tier": "info",
    "news_only": false
   },
@@ -7203,12 +7499,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 138.57,
+    "rank": 138.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 138.57,
+   "rank": 138.0,
    "tier": "info",
    "news_only": false
   },
@@ -7227,12 +7523,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 137.57,
+    "rank": 137.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 137.57,
+   "rank": 137.0,
    "tier": "info",
    "news_only": false
   },
@@ -7251,12 +7547,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 137.57,
+    "rank": 137.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 137.57,
+   "rank": 137.0,
    "tier": "info",
    "news_only": false
   },
@@ -7275,12 +7571,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 137.57,
+    "rank": 137.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 137.57,
+   "rank": 137.0,
    "tier": "info",
    "news_only": false
   },
@@ -7299,12 +7595,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 137.57,
+    "rank": 137.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 137.57,
+   "rank": 137.0,
    "tier": "info",
    "news_only": false
   },
@@ -7323,12 +7619,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 137.57,
+    "rank": 137.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 137.57,
+   "rank": 137.0,
    "tier": "info",
    "news_only": false
   },
@@ -7347,12 +7643,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 137.57,
+    "rank": 137.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 137.57,
+   "rank": 137.0,
    "tier": "info",
    "news_only": false
   },
@@ -7371,12 +7667,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 137.57,
+    "rank": 137.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 137.57,
+   "rank": 137.0,
    "tier": "info",
    "news_only": false
   },
@@ -7395,12 +7691,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 137.57,
+    "rank": 137.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 137.57,
+   "rank": 137.0,
    "tier": "info",
    "news_only": false
   },
@@ -7419,12 +7715,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 137.57,
+    "rank": 137.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 137.57,
+   "rank": 137.0,
    "tier": "info",
    "news_only": false
   },
@@ -7443,12 +7739,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 137.57,
+    "rank": 137.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 137.57,
+   "rank": 137.0,
    "tier": "info",
    "news_only": false
   },
@@ -7467,12 +7763,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 136.57,
+    "rank": 136.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 136.57,
+   "rank": 136.0,
    "tier": "info",
    "news_only": false
   },
@@ -7491,12 +7787,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 134.57,
+    "rank": 134.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 134.57,
+   "rank": 134.0,
    "tier": "info",
    "news_only": false
   },
@@ -7515,12 +7811,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 134.57,
+    "rank": 134.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 134.57,
+   "rank": 134.0,
    "tier": "info",
    "news_only": false
   },
@@ -7539,12 +7835,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 134.57,
+    "rank": 134.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 134.57,
+   "rank": 134.0,
    "tier": "info",
    "news_only": false
   },
@@ -7563,23 +7859,23 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 134.57,
+    "rank": 134.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 134.57,
+   "rank": 134.0,
    "tier": "info",
    "news_only": false
   },
   {
    "lead": {
-    "id": "legacy-277cd22d5c679673f5ffea922f5f58b1",
-    "title": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents",
-    "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa",
-    "date": "2026-11-30",
-    "authority": "ESMA",
-    "source": "esma_rss",
+    "id": "legacy-849a4cc9b450d276bfb07ec2438268b8",
+    "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+    "date": "2026-12-04",
+    "authority": "ECB",
+    "source": "ecb_rss",
     "type": "supervisory_communication",
     "status": "informational",
     "topics": [],
@@ -7598,10 +7894,58 @@
   },
   {
    "lead": {
-    "id": "legacy-e2aec9e576f628bd2a5b873c0c288a89",
-    "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-    "date": "2026-11-30",
+    "id": "legacy-850bbc57c2ebf45014c16fa2a31cc429",
+    "title": "Daily News 04 / 12 / 2026",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2701",
+    "date": "2026-12-04",
+    "authority": "European Commission",
+    "source": "ec_presscorner",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 130.0,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 130.0,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-b665b93a1fbd59115649e83f9e748838",
+    "title": "Economic activity remains relatively resilient, but firms report weakening momentum",
+    "url": "https://www.nbb.be/en/news/economic-activity-remains-relatively-resilient-firms-report-weakening-momentum",
+    "date": "2026-12-04",
+    "authority": "BNB / NBB",
+    "source": "bnb_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 130.0,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 130.0,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-1c8ee0d499ae565d43a63477930b81cf",
+    "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+    "date": "2026-12-04",
     "authority": "ECB",
     "source": "ecb_rss",
     "type": "supervisory_communication",
@@ -7614,38 +7958,6 @@
     "rank": 130.0,
     "tier": "info"
    },
-   "also": [
-    {
-     "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp260928~a875675544.en.html",
-     "authority": "ECB",
-     "date": "2026-09-28",
-     "is_news": false
-    }
-   ],
-   "size": 2,
-   "rank": 130.0,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-e0f0690b888838bea444008512ee2839",
-    "title": "The FSMA once again took part in Finance Avenue",
-    "url": "http://www.fsma.be/en/news/fsma-once-again-took-part-finance-avenue",
-    "date": "2026-11-30",
-    "authority": "FSMA",
-    "source": "fsma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 130.0,
-    "tier": "info"
-   },
    "also": [],
    "size": 1,
    "rank": 130.0,
@@ -7654,106 +7966,10 @@
   },
   {
    "lead": {
-    "id": "legacy-9fa5c765266c8690da49176c69e1a596",
-    "title": "OTC Derivatives Market Reforms: Implementation progress in 2026",
-    "url": "https://www.fsb.org/2026/11/otc-derivatives-market-reforms-implementation-progress-in-2026/",
-    "date": "2026-11-30",
-    "authority": "FSB",
-    "source": "fsb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 130.0,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 130.0,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-7bc34b309c618b9e34dfbb96befb1c24",
-    "title": "NBB thanks Vice-Governor Tom Dechaene",
-    "url": "https://www.nbb.be/en/news/nbb-thanks-vice-governor-tom-dechaene",
-    "date": "2026-11-30",
-    "authority": "BNB / NBB",
-    "source": "bnb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 130.0,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 130.0,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-879b1bc438b5d14ffd1b44036a84b0d2",
-    "title": "Updating FAQs on supplementary pensions",
-    "url": "http://www.fsma.be/en/news/updating-faqs-supplementary-pensions",
-    "date": "2026-11-30",
-    "authority": "FSMA",
-    "source": "fsma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 130.0,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 130.0,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-d01a8df43a98af7a15fa17e8fa4120c9",
-    "title": "Digital reporting of sustainability information (CSRD) under the ESRS: update",
-    "url": "https://www.nbb.be/en/news/digital-reporting-sustainability-information-csrd-under-esrs-update",
-    "date": "2026-11-30",
-    "authority": "BNB / NBB",
-    "source": "bnb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 130.0,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 130.0,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-501f281b32419312197865898c26d0a3",
-    "title": "EIOPA outlines its approach for a proportionate and sequential implementation of the IRRD",
-    "url": "https://www.eiopa.europa.eu/eiopa-outlines-its-approach-proportionate-and-sequential-implementation-irrd-2026-11-30_en",
-    "date": "2026-11-29",
+    "id": "legacy-c074648099aca744f10611a0e29f535e",
+    "title": "EIOPA invites stakeholders to consider the merits and limitations of common natural catastrophe definitions in insurance contracts",
+    "url": "https://www.eiopa.europa.eu/eiopa-invites-stakeholders-consider-merits-and-limitations-common-natural-catastrophe-definitions-2026-12-04_en",
+    "date": "2026-12-03",
     "authority": "EIOPA",
     "source": "eiopa_rss",
     "type": "supervisory_communication",
@@ -7774,10 +7990,178 @@
   },
   {
    "lead": {
-    "id": "legacy-dbe8bb2824215aaeee970ff879bc943c",
-    "title": "Boris Vujčić: Interview with Kurier",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-    "date": "2026-11-28",
+    "id": "legacy-b2aeeb1be21d32592ea4e51a08d01881",
+    "title": "Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now, the EBA Innovation Trends Factsheet shows",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
+    "date": "2026-12-03",
+    "authority": "EBA",
+    "source": "eba_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.86,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.86,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-fa85576c79a870b36f223d807894cc5b",
+    "title": "Newsletter: Credit fraud – credit intermediaries are urged to be extremely vigilant",
+    "url": "http://www.fsma.be/en/news/newsletter-credit-fraud-credit-intermediaries-are-urged-be-extremely-vigilant",
+    "date": "2026-12-03",
+    "authority": "FSMA",
+    "source": "fsma_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.86,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.86,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-55f6ddc0a0cae28e8408afb865439fbd",
+    "title": "Navigating protectionism: the impact of US tariffs on Belgian firms",
+    "url": "https://www.nbb.be/en/publications-research/all-publications/navigating-protectionism-impact-us-tariffs-belgian-firms",
+    "date": "2026-12-03",
+    "authority": "BNB / NBB — Publications",
+    "source": "bnb_publications",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.86,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.86,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-dc6f5047557c100fbea945ee53910eef",
+    "title": "FSB Regional Consultative Group for the Middle East and North Africa meets in Cairo",
+    "url": "https://www.fsb.org/2026/12/fsb-regional-consultative-group-for-the-middle-east-and-north-africa-meets-in-cairo/",
+    "date": "2026-12-03",
+    "authority": "FSB",
+    "source": "fsb_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.86,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.86,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-b6d4c0dc1eda645f08b2b5a1f82b90c5",
+    "title": "Banque nationale de Belgique / Cession de portefeuille de RiverStone Insurance (Malta) SE à RiverStone International Ireland DAC",
+    "url": "https://www.nbb.be/en/financial-supervision/news/banque-nationale-de-belgique-cession-de-portefeuille-de-riverstone-insurance-malta-se-riverstone",
+    "date": "2026-12-03",
+    "authority": "BNB — Supervision (circulars, decisions)",
+    "source": "bnb_circulaires",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.86,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.86,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-ba3d749dde66cc011c0dde805679d9cc",
+    "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+    "date": "2026-12-02",
+    "authority": "ECB",
+    "source": "ecb_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.71,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.71,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-200dd1ab34d4c22a24c0f11b3f08895a",
+    "title": "Latest EBA MREL dashboard shows stable requirements and continued preference for bail-in as resolution strategy",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/latest-eba-mrel-dashboard-shows-stable-requirements-and-continued-preference-bail-resolution",
+    "date": "2026-12-02",
+    "authority": "EBA",
+    "source": "eba_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.71,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.71,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-135bb8ee62b9b2c4eb02c9b888dee8ea",
+    "title": "Philip R. Lane: Interview with Die Zeit",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+    "date": "2026-12-02",
     "authority": "ECB",
     "source": "ecb_rss",
     "type": "supervisory_communication",
@@ -7798,12 +8182,204 @@
   },
   {
    "lead": {
-    "id": "legacy-e9e490c768f98a914bfb42660084850f",
-    "title": "Call for expression of interest – Donation of IT equipment",
-    "url": "https://www.eba.europa.eu/about-us/procurement/call-expression-interest-donation-it-equipment",
-    "date": "2026-11-27",
-    "authority": "EBA",
-    "source": "eba_rss",
+    "id": "legacy-d191bf100a9f4607f12ecfbe2a938aff",
+    "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+    "date": "2026-12-02",
+    "authority": "ECB",
+    "source": "ecb_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.71,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.71,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-50d96977280a2e279dba9b4ea22c9f2d",
+    "title": "Keynote speech by SRB Chair, Dominique Laboureix at the FSB-FSI 2026 Resolution Conference \"Ready for crisis: Are we the cranes of today?  Turning resolution frameworks into effective action\"",
+    "url": "https://www.srb.europa.eu/en/content/keynote-speech-srb-chair-dominique-laboureix-fsb-fsi-2026-resolution-conference-ready",
+    "date": "2026-12-02",
+    "authority": "SRB",
+    "source": "srb_rss",
+    "type": "supervisory_communication",
+    "status": "non-binding",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.71,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.71,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-dac789a191e75cdb77ded0001abbae37",
+    "title": "ECB publishes new digital euro progress report",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+    "date": "2026-12-02",
+    "authority": "ECB",
+    "source": "ecb_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.71,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.71,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-1044baf71e1fecb7639bd02d67cf1f78",
+    "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+    "date": "2026-12-02",
+    "authority": "ECB",
+    "source": "ecb_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.71,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.71,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-d904443a05504cf0eec57f738a9c2073",
+    "title": "Ready for crisis: Are we the cranes of today? Turning resolution frameworks into effective action",
+    "url": "https://www.fsb.org/2026/12/ready-for-crisis-are-we-the-cranes-of-today-turning-resolution-frameworks-into-effective-action/",
+    "date": "2026-12-02",
+    "authority": "FSB",
+    "source": "fsb_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.71,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.71,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-2b3794db321b69431897bdcc85c9c4f2",
+    "title": "ESMA and national authorities to examine the use of AI in investment services",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+    "date": "2026-12-02",
+    "authority": "ESMA",
+    "source": "esma_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.71,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.71,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-4e46aca37eaea16b12de6f89994c31c2",
+    "title": "Speech by Commissioner Albuquerque at the Kangaroo Group event on the Competitiveness of the Banking Sector and the Single Market in Banking",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2652",
+    "date": "2026-12-01",
+    "authority": "European Commission",
+    "source": "ec_presscorner",
+    "type": "supervisory_communication",
+    "status": "non-binding",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.57,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.57,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-a5face90d9875fc0d744b755751e8018",
+    "title": "Speech by SRB Chair Dominique Laboureix at the ECON Committee Hearing \"Strengthening Europe's Banking Resilience and Competitiveness\"",
+    "url": "https://www.srb.europa.eu/en/content/speech-srb-chair-dominique-laboureix-econ-committee-hearing-strengthening-europes-banking",
+    "date": "2026-12-01",
+    "authority": "SRB",
+    "source": "srb_rss",
+    "type": "supervisory_communication",
+    "status": "non-binding",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.57,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.57,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-68dac37652d93d778925f480e97dd1f6",
+    "title": "Claudia Buch: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+    "url": "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261201~9eff67dfe3.en.html",
+    "date": "2026-12-01",
+    "authority": "ECB — Banking Supervision",
+    "source": "ecb_supervision_rss",
     "type": "supervisory_communication",
     "status": "informational",
     "topics": [],
@@ -7817,6 +8393,374 @@
    "also": [],
    "size": 1,
    "rank": 129.57,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-15c967fdb8417afe36749313c73a4661",
+    "title": "Daily News 01 / 12 / 2026",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2638",
+    "date": "2026-12-01",
+    "authority": "European Commission",
+    "source": "ec_presscorner",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.57,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.57,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-075d584fcca8db0d6a8c692e4bdf003a",
+    "title": "Pierre Crevits joins the Board of Directors of the National Bank of Belgium (NBB)",
+    "url": "https://www.nbb.be/en/news/pierre-crevits-joins-board-directors-national-bank-belgium-nbb",
+    "date": "2026-12-01",
+    "authority": "BNB / NBB",
+    "source": "bnb_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.57,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.57,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-b5ad7a7672abfebc9f1b24ee48f4b7f0",
+    "title": "Eight Belgian banks again designated as systemically important institutions",
+    "url": "https://www.nbb.be/en/financial-supervision/news/annual-disclosure-belgian-institutions-identified-systemically-important-and-determination-their",
+    "date": "2026-12-01",
+    "authority": "BNB — Supervision (circulars, decisions)",
+    "source": "bnb_circulaires",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.57,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.57,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-df4b92e185f14e772486b77830443d18",
+    "title": "EIOPA assesses how climate adaptation measures can be reflected in prudential requirements",
+    "url": "https://www.eiopa.europa.eu/eiopa-assesses-how-climate-adaptation-measures-can-be-reflected-prudential-requirements-2026-12-01_en",
+    "date": "2026-11-30",
+    "authority": "EIOPA",
+    "source": "eiopa_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.43,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.43,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-b7b8295e3e31467288d4ed2d32d52c59",
+    "title": "Keynote speech by Petra Hielkema at Bafin's Jahreskonferenz der Versicherungsaufsicht 2026",
+    "url": "https://www.eiopa.europa.eu/keynote-speech-petra-hielkema-bafins-jahreskonferenz-der-versicherungsaufsicht-2026-2026-12-01_en",
+    "date": "2026-11-30",
+    "authority": "EIOPA",
+    "source": "eiopa_rss",
+    "type": "supervisory_communication",
+    "status": "non-binding",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.43,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.43,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-277cd22d5c679673f5ffea922f5f58b1",
+    "title": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa",
+    "date": "2026-11-30",
+    "authority": "ESMA",
+    "source": "esma_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.43,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.43,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-e2aec9e576f628bd2a5b873c0c288a89",
+    "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+    "date": "2026-11-30",
+    "authority": "ECB",
+    "source": "ecb_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.43,
+    "tier": "info"
+   },
+   "also": [
+    {
+     "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp260928~a875675544.en.html",
+     "authority": "ECB",
+     "date": "2026-09-28",
+     "is_news": false
+    }
+   ],
+   "size": 2,
+   "rank": 129.43,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-e0f0690b888838bea444008512ee2839",
+    "title": "The FSMA once again took part in Finance Avenue",
+    "url": "http://www.fsma.be/en/news/fsma-once-again-took-part-finance-avenue",
+    "date": "2026-11-30",
+    "authority": "FSMA",
+    "source": "fsma_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.43,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.43,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-9fa5c765266c8690da49176c69e1a596",
+    "title": "OTC Derivatives Market Reforms: Implementation progress in 2026",
+    "url": "https://www.fsb.org/2026/11/otc-derivatives-market-reforms-implementation-progress-in-2026/",
+    "date": "2026-11-30",
+    "authority": "FSB",
+    "source": "fsb_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.43,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.43,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-7bc34b309c618b9e34dfbb96befb1c24",
+    "title": "NBB thanks Vice-Governor Tom Dechaene",
+    "url": "https://www.nbb.be/en/news/nbb-thanks-vice-governor-tom-dechaene",
+    "date": "2026-11-30",
+    "authority": "BNB / NBB",
+    "source": "bnb_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.43,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.43,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-879b1bc438b5d14ffd1b44036a84b0d2",
+    "title": "Updating FAQs on supplementary pensions",
+    "url": "http://www.fsma.be/en/news/updating-faqs-supplementary-pensions",
+    "date": "2026-11-30",
+    "authority": "FSMA",
+    "source": "fsma_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.43,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.43,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-d01a8df43a98af7a15fa17e8fa4120c9",
+    "title": "Digital reporting of sustainability information (CSRD) under the ESRS: update",
+    "url": "https://www.nbb.be/en/news/digital-reporting-sustainability-information-csrd-under-esrs-update",
+    "date": "2026-11-30",
+    "authority": "BNB / NBB",
+    "source": "bnb_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.43,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.43,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-501f281b32419312197865898c26d0a3",
+    "title": "EIOPA outlines its approach for a proportionate and sequential implementation of the IRRD",
+    "url": "https://www.eiopa.europa.eu/eiopa-outlines-its-approach-proportionate-and-sequential-implementation-irrd-2026-11-30_en",
+    "date": "2026-11-29",
+    "authority": "EIOPA",
+    "source": "eiopa_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.29,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.29,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-dbe8bb2824215aaeee970ff879bc943c",
+    "title": "Boris Vujčić: Interview with Kurier",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+    "date": "2026-11-28",
+    "authority": "ECB",
+    "source": "ecb_rss",
+    "type": "supervisory_communication",
+    "status": "non-binding",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.14,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.14,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-e9e490c768f98a914bfb42660084850f",
+    "title": "Call for expression of interest – Donation of IT equipment",
+    "url": "https://www.eba.europa.eu/about-us/procurement/call-expression-interest-donation-it-equipment",
+    "date": "2026-11-27",
+    "authority": "EBA",
+    "source": "eba_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.0,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.0,
    "tier": "info",
    "news_only": false
   },
@@ -7835,12 +8779,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.57,
+    "rank": 129.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.57,
+   "rank": 129.0,
    "tier": "info",
    "news_only": false
   },
@@ -7859,12 +8803,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.57,
+    "rank": 129.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.57,
+   "rank": 129.0,
    "tier": "info",
    "news_only": false
   },
@@ -7883,12 +8827,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 128.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 128.86,
    "tier": "info",
    "news_only": false
   },
@@ -7907,12 +8851,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 128.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 128.86,
    "tier": "info",
    "news_only": false
   },
@@ -7931,12 +8875,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 128.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 128.86,
    "tier": "info",
    "news_only": false
   },
@@ -7955,12 +8899,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 128.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 128.86,
    "tier": "info",
    "news_only": false
   },
@@ -7979,12 +8923,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 128.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 128.86,
    "tier": "info",
    "news_only": false
   },
@@ -8003,12 +8947,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 128.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 128.71,
    "tier": "info",
    "news_only": false
   },
@@ -8027,12 +8971,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 128.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 128.71,
    "tier": "info",
    "news_only": false
   },
@@ -8051,12 +8995,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 128.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 128.71,
    "tier": "info",
    "news_only": false
   },
@@ -8075,12 +9019,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 128.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 128.71,
    "tier": "info",
    "news_only": false
   },
@@ -8099,12 +9043,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 128.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 128.71,
    "tier": "info",
    "news_only": false
   },
@@ -8123,12 +9067,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 128.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 128.71,
    "tier": "info",
    "news_only": false
   },
@@ -8147,12 +9091,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 128.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 128.71,
    "tier": "info",
    "news_only": false
   },
@@ -8171,12 +9115,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.14,
+    "rank": 128.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.14,
+   "rank": 128.57,
    "tier": "info",
    "news_only": false
   },
@@ -8195,12 +9139,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.14,
+    "rank": 128.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.14,
+   "rank": 128.57,
    "tier": "info",
    "news_only": false
   },
@@ -8219,12 +9163,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.14,
+    "rank": 128.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.14,
+   "rank": 128.57,
    "tier": "info",
    "news_only": false
   },
@@ -8243,12 +9187,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.0,
+    "rank": 128.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.0,
+   "rank": 128.43,
    "tier": "info",
    "news_only": false
   },
@@ -8267,12 +9211,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.0,
+    "rank": 128.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.0,
+   "rank": 128.43,
    "tier": "info",
    "news_only": false
   },
@@ -8291,12 +9235,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.0,
+    "rank": 128.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.0,
+   "rank": 128.43,
    "tier": "info",
    "news_only": false
   },
@@ -8315,12 +9259,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.0,
+    "rank": 128.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.0,
+   "rank": 128.43,
    "tier": "info",
    "news_only": false
   },
@@ -8339,12 +9283,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.0,
+    "rank": 128.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.0,
+   "rank": 128.43,
    "tier": "info",
    "news_only": false
   },
@@ -8363,12 +9307,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.0,
+    "rank": 128.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.0,
+   "rank": 128.43,
    "tier": "info",
    "news_only": false
   },
@@ -8387,12 +9331,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.86,
+    "rank": 128.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.86,
+   "rank": 128.29,
    "tier": "info",
    "news_only": false
   },
@@ -8411,12 +9355,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.57,
+    "rank": 128.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.57,
+   "rank": 128.0,
    "tier": "info",
    "news_only": false
   },
@@ -8435,12 +9379,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.57,
+    "rank": 128.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.57,
+   "rank": 128.0,
    "tier": "info",
    "news_only": false
   },
@@ -8459,12 +9403,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.57,
+    "rank": 128.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.57,
+   "rank": 128.0,
    "tier": "info",
    "news_only": false
   },
@@ -8483,12 +9427,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.57,
+    "rank": 128.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.57,
+   "rank": 128.0,
    "tier": "info",
    "news_only": false
   },
@@ -8507,12 +9451,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.57,
+    "rank": 128.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.57,
+   "rank": 128.0,
    "tier": "info",
    "news_only": false
   },
@@ -8531,12 +9475,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.57,
+    "rank": 128.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.57,
+   "rank": 128.0,
    "tier": "info",
    "news_only": false
   },
@@ -8555,12 +9499,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -8579,12 +9523,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -8603,12 +9547,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -8627,12 +9571,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -8651,12 +9595,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -8675,12 +9619,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.29,
+    "rank": 127.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.29,
+   "rank": 127.71,
    "tier": "info",
    "news_only": false
   },
@@ -8699,12 +9643,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.29,
+    "rank": 127.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.29,
+   "rank": 127.71,
    "tier": "info",
    "news_only": false
   },
@@ -8723,12 +9667,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.29,
+    "rank": 127.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.29,
+   "rank": 127.71,
    "tier": "info",
    "news_only": false
   },
@@ -8747,12 +9691,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.29,
+    "rank": 127.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.29,
+   "rank": 127.71,
    "tier": "info",
    "news_only": false
   },
@@ -8771,12 +9715,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.29,
+    "rank": 127.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.29,
+   "rank": 127.71,
    "tier": "info",
    "news_only": false
   },
@@ -8795,12 +9739,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.29,
+    "rank": 127.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.29,
+   "rank": 127.71,
    "tier": "info",
    "news_only": false
   },
@@ -8819,12 +9763,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.14,
+    "rank": 127.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.14,
+   "rank": 127.57,
    "tier": "info",
    "news_only": false
   },
@@ -8843,12 +9787,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.0,
+    "rank": 127.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.0,
+   "rank": 127.43,
    "tier": "info",
    "news_only": false
   },
@@ -8867,12 +9811,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.0,
+    "rank": 127.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.0,
+   "rank": 127.43,
    "tier": "info",
    "news_only": false
   },
@@ -8891,12 +9835,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.0,
+    "rank": 127.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.0,
+   "rank": 127.43,
    "tier": "info",
    "news_only": false
   },
@@ -8915,12 +9859,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.0,
+    "rank": 127.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.0,
+   "rank": 127.43,
    "tier": "info",
    "news_only": false
   },
@@ -8939,12 +9883,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.0,
+    "rank": 127.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.0,
+   "rank": 127.43,
    "tier": "info",
    "news_only": false
   },
@@ -8963,12 +9907,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.0,
+    "rank": 127.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.0,
+   "rank": 127.43,
    "tier": "info",
    "news_only": false
   },
@@ -8987,12 +9931,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 127.57,
+    "rank": 127.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.57,
+   "rank": 127.0,
    "tier": "info",
    "news_only": false
   },
@@ -9011,12 +9955,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.57,
+    "rank": 127.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.57,
+   "rank": 127.0,
    "tier": "info",
    "news_only": false
   },
@@ -9035,7 +9979,7 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.57,
+    "rank": 127.0,
     "tier": "info"
    },
    "also": [
@@ -9048,7 +9992,7 @@
     }
    ],
    "size": 2,
-   "rank": 127.57,
+   "rank": 127.0,
    "tier": "info",
    "news_only": false
   },
@@ -9067,12 +10011,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.57,
+    "rank": 127.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.57,
+   "rank": 127.0,
    "tier": "info",
    "news_only": false
   },
@@ -9091,12 +10035,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.57,
+    "rank": 127.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.57,
+   "rank": 127.0,
    "tier": "info",
    "news_only": false
   },
@@ -9115,12 +10059,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.43,
+    "rank": 126.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.43,
+   "rank": 126.86,
    "tier": "info",
    "news_only": false
   },
@@ -9139,12 +10083,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.43,
+    "rank": 126.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.43,
+   "rank": 126.86,
    "tier": "info",
    "news_only": false
   },
@@ -9163,12 +10107,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.43,
+    "rank": 126.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.43,
+   "rank": 126.86,
    "tier": "info",
    "news_only": false
   },
@@ -9187,12 +10131,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 127.43,
+    "rank": 126.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.43,
+   "rank": 126.86,
    "tier": "info",
    "news_only": false
   },
@@ -9211,12 +10155,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 127.43,
+    "rank": 126.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.43,
+   "rank": 126.86,
    "tier": "info",
    "news_only": false
   },
@@ -9235,7 +10179,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 127.29,
+    "rank": 126.71,
     "tier": "info"
    },
    "also": [
@@ -9248,7 +10192,7 @@
     }
    ],
    "size": 2,
-   "rank": 127.29,
+   "rank": 126.71,
    "tier": "info",
    "news_only": false
   },
@@ -9267,7 +10211,7 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.14,
+    "rank": 126.57,
     "tier": "info"
    },
    "also": [
@@ -9280,7 +10224,7 @@
     }
    ],
    "size": 2,
-   "rank": 127.14,
+   "rank": 126.57,
    "tier": "info",
    "news_only": false
   },
@@ -9299,12 +10243,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 127.14,
+    "rank": 126.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.14,
+   "rank": 126.57,
    "tier": "info",
    "news_only": false
   },
@@ -9323,12 +10267,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.14,
+    "rank": 126.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.14,
+   "rank": 126.57,
    "tier": "info",
    "news_only": false
   },
@@ -9347,12 +10291,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 127.0,
+    "rank": 126.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.0,
+   "rank": 126.43,
    "tier": "info",
    "news_only": false
   },
@@ -9371,12 +10315,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.0,
+    "rank": 126.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.0,
+   "rank": 126.43,
    "tier": "info",
    "news_only": false
   },
@@ -9395,12 +10339,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.0,
+    "rank": 126.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.0,
+   "rank": 126.43,
    "tier": "info",
    "news_only": false
   },
@@ -9419,12 +10363,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.0,
+    "rank": 126.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.0,
+   "rank": 126.43,
    "tier": "info",
    "news_only": false
   },
@@ -9443,12 +10387,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.0,
+    "rank": 126.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.0,
+   "rank": 126.43,
    "tier": "info",
    "news_only": false
   },
@@ -9467,12 +10411,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.0,
+    "rank": 126.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 127.0,
+   "rank": 126.43,
    "tier": "info",
    "news_only": false
   },
@@ -9491,12 +10435,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 126.71,
+    "rank": 126.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.71,
+   "rank": 126.14,
    "tier": "info",
    "news_only": false
   },
@@ -9515,7 +10459,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 126.57,
+    "rank": 126.0,
     "tier": "info"
    },
    "also": [
@@ -9528,7 +10472,7 @@
     }
    ],
    "size": 2,
-   "rank": 126.57,
+   "rank": 126.0,
    "tier": "info",
    "news_only": false
   },
@@ -9547,12 +10491,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 126.57,
+    "rank": 126.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.57,
+   "rank": 126.0,
    "tier": "info",
    "news_only": false
   },
@@ -9571,12 +10515,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 126.57,
+    "rank": 126.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.57,
+   "rank": 126.0,
    "tier": "info",
    "news_only": false
   },
@@ -9595,12 +10539,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 126.57,
+    "rank": 126.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.57,
+   "rank": 126.0,
    "tier": "info",
    "news_only": false
   },
@@ -9619,12 +10563,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 126.57,
+    "rank": 126.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.57,
+   "rank": 126.0,
    "tier": "info",
    "news_only": false
   },
@@ -9643,12 +10587,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 126.43,
+    "rank": 125.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.43,
+   "rank": 125.86,
    "tier": "info",
    "news_only": false
   },
@@ -9667,12 +10611,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 126.43,
+    "rank": 125.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.43,
+   "rank": 125.86,
    "tier": "info",
    "news_only": false
   },
@@ -9691,12 +10635,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 126.43,
+    "rank": 125.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.43,
+   "rank": 125.86,
    "tier": "info",
    "news_only": false
   },
@@ -9715,12 +10659,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 126.43,
+    "rank": 125.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.43,
+   "rank": 125.86,
    "tier": "info",
    "news_only": false
   },
@@ -9739,12 +10683,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 126.43,
+    "rank": 125.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.43,
+   "rank": 125.86,
    "tier": "info",
    "news_only": false
   },
@@ -9763,12 +10707,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 126.29,
+    "rank": 125.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.29,
+   "rank": 125.71,
    "tier": "info",
    "news_only": false
   },
@@ -9787,12 +10731,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 126.29,
+    "rank": 125.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.29,
+   "rank": 125.71,
    "tier": "info",
    "news_only": false
   },
@@ -9811,12 +10755,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 126.14,
+    "rank": 125.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.14,
+   "rank": 125.57,
    "tier": "info",
    "news_only": false
   },
@@ -9835,12 +10779,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 126.14,
+    "rank": 125.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.14,
+   "rank": 125.57,
    "tier": "info",
    "news_only": false
   },
@@ -9859,12 +10803,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 126.0,
+    "rank": 125.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 126.0,
+   "rank": 125.43,
    "tier": "info",
    "news_only": false
   },
@@ -9874,478 +10818,6 @@
     "title": "Philip R. Lane: AI adoption in Europe",
     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261030~08d9d540f0.en.html",
     "date": "2026-10-30",
-    "authority": "ECB",
-    "source": "ecb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 125.57,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.57,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-68fba046262ecfdc29e2ad36017e7f4c",
-    "title": "EIOPA publishes its final advice on enhancements to insurers’ corporate disclosures under the EU Taxonomy",
-    "url": "https://www.eiopa.europa.eu/eiopa-publishes-its-final-advice-enhancements-insurers-corporate-disclosures-under-eu-taxonomy-2026-10-30_en",
-    "date": "2026-10-30",
-    "authority": "EIOPA",
-    "source": "eiopa_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 125.57,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.57,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-3405528c4f7e97560d3c7d0efd81ad63",
-    "title": "Annual report roadshow",
-    "url": "https://www.nbb.be/en/news/annual-report-roadshow",
-    "date": "2026-10-30",
-    "authority": "BNB / NBB",
-    "source": "bnb_rss",
-    "type": "supervisory_communication",
-    "status": "non-binding",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 125.57,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.57,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-ca28a60e58e68bf96729da0e15bed433",
-    "title": "Pedro Machado: Interview with Bloomberg",
-    "url": "https://www.bankingsupervision.europa.eu//press/interviews/date/2026/html/ssm.in261030~21a824d8f2.en.html",
-    "date": "2026-10-30",
-    "authority": "ECB — Banking Supervision",
-    "source": "ecb_supervision_rss",
-    "type": "supervisory_communication",
-    "status": "non-binding",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 125.57,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.57,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-54e7fb656b81c322249ba9460abb64c7",
-    "title": "New video: What is the FSMA?",
-    "url": "http://www.fsma.be/en/news/new-video-what-fsma",
-    "date": "2026-10-30",
-    "authority": "FSMA",
-    "source": "fsma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 125.57,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.57,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-20fbf85ac26b2d2ecf0e53b5a8e9dc12",
-    "title": "Commission takes a key step forward on 2027 financial support for Ukraine",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2301",
-    "date": "2026-10-29",
-    "authority": "European Commission",
-    "source": "ec_presscorner",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 125.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-e09552102c81aaf1dea8ee53c2eec037",
-    "title": "The EBA advises on targeted simplifications to Taxonomy disclosures",
-    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-advises-targeted-simplifications-taxonomy-disclosures",
-    "date": "2026-10-29",
-    "authority": "EBA",
-    "source": "eba_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 125.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-173cb8ee54c181a2a3b2297afe6e75db",
-    "title": "Piero Cipollone: Next-day securities settlement, tokenisation and the transformation of Europe’s financial infrastructure",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261029~e9b57c3495.en.html",
-    "date": "2026-10-29",
-    "authority": "ECB",
-    "source": "ecb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 125.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-f023343ba40adffd6de26171a96e6b2f",
-    "title": "Speech by SRB Chair Dominique Laboureix at the IADI Conference – \"Strengthening the Crisis-Preparedness Community in an Interconnected World\"",
-    "url": "https://www.srb.europa.eu/en/content/speech-srb-chair-dominique-laboureix-iadi-conference-strengthening-crisis-preparedness",
-    "date": "2026-10-29",
-    "authority": "SRB",
-    "source": "srb_rss",
-    "type": "supervisory_communication",
-    "status": "non-binding",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 125.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-7656f2bd74f7ed73512860e666087cc2",
-    "title": "Strengthening the crisis-preparedness community in an interconnected world",
-    "url": "https://www.fsb.org/2026/10/strengthening-the-crisis-preparedness-community-in-an-interconnected-world/",
-    "date": "2026-10-29",
-    "authority": "FSB",
-    "source": "fsb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 125.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-7de14af7ad8bb8e2a6702f7dd67b3f72",
-    "title": "European Supervisory Authorities set priorities for 2027",
-    "url": "https://www.esma.europa.eu/press-news/esma-news/european-supervisory-authorities-set-priorities-2027",
-    "date": "2026-10-29",
-    "authority": "ESMA",
-    "source": "esma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 125.43,
-    "tier": "info"
-   },
-   "also": [
-    {
-     "title": "European Supervisory Authorities set priorities for 2027",
-     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/european-supervisory-authorities-set-priorities-2027",
-     "authority": "EBA",
-     "date": "2026-10-13",
-     "is_news": false
-    }
-   ],
-   "size": 2,
-   "rank": 125.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-bb3bca190a098e55dc652d0122bd56f2",
-    "title": "ESMA's third Sanctions Report highlights the need for greater convergence in enforcement",
-    "url": "https://www.esma.europa.eu/press-news/esma-news/esmas-third-sanctions-report-highlights-need-greater-convergence-enforcement",
-    "date": "2026-10-29",
-    "authority": "ESMA",
-    "source": "esma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 125.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-1b51689ae489dc1994597cb4b75b04f6",
-    "title": "One year to go for T+1 settlement: the regulatory framework is complete, now let’s make it happen",
-    "url": "https://www.esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it",
-    "date": "2026-10-29",
-    "authority": "ESMA",
-    "source": "esma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 125.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-a9ba71c04aab94c94ebf42077250b8f9",
-    "title": "ESMA proposes simpler EU Taxonomy reporting",
-    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-proposes-simpler-eu-taxonomy-reporting",
-    "date": "2026-10-29",
-    "authority": "ESMA",
-    "source": "esma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 125.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-40d420a56e950980e329ff4a46b76c6f",
-    "title": "EIOPA risk dashboard highlights market and cyber risks as key concerns for Europe’s insurers",
-    "url": "https://www.eiopa.europa.eu/eiopa-risk-dashboard-highlights-market-and-cyber-risks-key-concerns-europes-insurers-2026-10-29_en",
-    "date": "2026-10-29",
-    "authority": "EIOPA",
-    "source": "eiopa_rss",
-    "type": "supervisory_communication",
-    "status": "non-binding",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 125.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-1cfc231e67eb698073ff4d5905ac8bb0",
-    "title": "EIOPA’s risk dashboard underlines elevated market risk for occupational pension funds as geopolitical tensions persist",
-    "url": "https://www.eiopa.europa.eu/eiopas-risk-dashboard-underlines-elevated-market-risk-occupational-pension-funds-geopolitical-2026-10-29_en",
-    "date": "2026-10-29",
-    "authority": "EIOPA",
-    "source": "eiopa_rss",
-    "type": "supervisory_communication",
-    "status": "non-binding",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 125.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-47be55bffa6201433febb65128eae40e",
-    "title": "ECB President Lagarde to step down on 7 February 2027",
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261029~abbb6dc64b.en.html",
-    "date": "2026-10-29",
-    "authority": "ECB",
-    "source": "ecb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 125.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-b960ca616d4ab23d309de5fe6717b43e",
-    "title": "Need money fast? Be careful with credit offers on social media",
-    "url": "http://www.fsma.be/en/warnings/need-money-fast-be-careful-credit-offers-social-media-2",
-    "date": "2026-10-28",
-    "authority": "FSMA",
-    "source": "fsma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 125.29,
-    "tier": "info"
-   },
-   "also": [
-    {
-     "title": "Need money fast? Be careful with credit offers on social media",
-     "url": "http://www.fsma.be/en/warnings/need-money-fast-be-careful-credit-offers-social-media-1",
-     "authority": "FSMA",
-     "date": "2026-08-06",
-     "is_news": false
-    }
-   ],
-   "size": 2,
-   "rank": 125.29,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-7d6850f044456df3cfbf489327ed4b2e",
-    "title": "EIOPA staff paper sets out four-pillar approach to integrating behavioral insights into conduct of business supervision",
-    "url": "https://www.eiopa.europa.eu/eiopa-staff-paper-sets-out-four-pillar-approach-integrating-behavioral-insights-conduct-business-2026-10-27_en",
-    "date": "2026-10-27",
-    "authority": "EIOPA",
-    "source": "eiopa_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 125.14,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 125.14,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-708fc4812bb87a4a06c5390ff3961b90",
-    "title": "Frank Elderson: Taking action for nature – investing in economic resilience and prosperity",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261026~d903d7ad85.en.html",
-    "date": "2026-10-26",
     "authority": "ECB",
     "source": "ecb_rss",
     "type": "supervisory_communication",
@@ -10366,60 +10838,108 @@
   },
   {
    "lead": {
-    "id": "legacy-c26e676fa70e830f85432e7819bddeca",
-    "title": "FSB Regional Consultative Group for Sub-Saharan Africa meets in Maseru",
-    "url": "https://www.fsb.org/2026/10/fsb-regional-consultative-group-for-sub-saharan-africa-meets-in-maseru/",
-    "date": "2026-10-24",
-    "authority": "FSB",
-    "source": "fsb_rss",
+    "id": "legacy-68fba046262ecfdc29e2ad36017e7f4c",
+    "title": "EIOPA publishes its final advice on enhancements to insurers’ corporate disclosures under the EU Taxonomy",
+    "url": "https://www.eiopa.europa.eu/eiopa-publishes-its-final-advice-enhancements-insurers-corporate-disclosures-under-eu-taxonomy-2026-10-30_en",
+    "date": "2026-10-30",
+    "authority": "EIOPA",
+    "source": "eiopa_rss",
     "type": "supervisory_communication",
     "status": "informational",
     "topics": [],
     "in_scope": false,
     "is_news": false,
-    "legacy_impact": 2,
+    "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 124.71,
+    "rank": 125.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 124.71,
+   "rank": 125.0,
    "tier": "info",
    "news_only": false
   },
   {
    "lead": {
-    "id": "legacy-56efb909f559353415871af26210e025",
-    "title": "Patrick Montagner: Stress testing in a changing risk environment",
-    "url": "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261023~32ca63a9d1.en.html",
-    "date": "2026-10-23",
+    "id": "legacy-3405528c4f7e97560d3c7d0efd81ad63",
+    "title": "Annual report roadshow",
+    "url": "https://www.nbb.be/en/news/annual-report-roadshow",
+    "date": "2026-10-30",
+    "authority": "BNB / NBB",
+    "source": "bnb_rss",
+    "type": "supervisory_communication",
+    "status": "non-binding",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 125.0,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 125.0,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-ca28a60e58e68bf96729da0e15bed433",
+    "title": "Pedro Machado: Interview with Bloomberg",
+    "url": "https://www.bankingsupervision.europa.eu//press/interviews/date/2026/html/ssm.in261030~21a824d8f2.en.html",
+    "date": "2026-10-30",
     "authority": "ECB — Banking Supervision",
     "source": "ecb_supervision_rss",
     "type": "supervisory_communication",
-    "status": "informational",
+    "status": "non-binding",
     "topics": [],
     "in_scope": false,
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 124.57,
+    "rank": 125.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 124.57,
+   "rank": 125.0,
    "tier": "info",
    "news_only": false
   },
   {
    "lead": {
-    "id": "legacy-149a4f89578a3cc84b4cc7d8c50fa152",
-    "title": "List of supervised entities - Cut-off date 1 September 2026",
-    "url": "https://www.bankingsupervision.europa.eu//ecb/pub/pdf/ssm.listofsupervisedentities202610.en.pdf",
-    "date": "2026-10-23",
-    "authority": "ECB — Banking Supervision publications",
-    "source": "ecb_supervision_pub",
+    "id": "legacy-54e7fb656b81c322249ba9460abb64c7",
+    "title": "New video: What is the FSMA?",
+    "url": "http://www.fsma.be/en/news/new-video-what-fsma",
+    "date": "2026-10-30",
+    "authority": "FSMA",
+    "source": "fsma_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 125.0,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 125.0,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-20fbf85ac26b2d2ecf0e53b5a8e9dc12",
+    "title": "Commission takes a key step forward on 2027 financial support for Ukraine",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2301",
+    "date": "2026-10-29",
+    "authority": "European Commission",
+    "source": "ec_presscorner",
     "type": "supervisory_communication",
     "status": "informational",
     "topics": [],
@@ -10427,21 +10947,21 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 124.57,
+    "rank": 124.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 124.57,
+   "rank": 124.86,
    "tier": "info",
    "news_only": false
   },
   {
    "lead": {
-    "id": "legacy-3af71dd54b3b32dc0beec5a9d12b65a3",
-    "title": "The ​EBA extends some consultation deadlines due to website maintenance​",
-    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-extends-some-consultation-deadlines-due-website-maintenance",
-    "date": "2026-10-22",
+    "id": "legacy-e09552102c81aaf1dea8ee53c2eec037",
+    "title": "The EBA advises on targeted simplifications to Taxonomy disclosures",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-advises-targeted-simplifications-taxonomy-disclosures",
+    "date": "2026-10-29",
     "authority": "EBA",
     "source": "eba_rss",
     "type": "supervisory_communication",
@@ -10449,95 +10969,23 @@
     "topics": [],
     "in_scope": false,
     "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 124.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 124.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-d8625fba51fad9b10b4e032d248f9ac9",
-    "title": "Online speech by Commissioner Albuquerque at the Nordic Financial Unions Conference: Resilience in an era of uncertainty and change",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2237",
-    "date": "2026-10-22",
-    "authority": "European Commission",
-    "source": "ec_presscorner",
-    "type": "supervisory_communication",
-    "status": "non-binding",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 124.43,
+    "rank": 124.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 124.43,
+   "rank": 124.86,
    "tier": "info",
    "news_only": false
   },
   {
    "lead": {
-    "id": "legacy-0b605d88a3398878aa720b8b2727344f",
-    "title": "Internal Auditor",
-    "url": "https://www.srb.europa.eu/en/content/internal-auditor",
-    "date": "2026-10-22",
-    "authority": "SRB",
-    "source": "srb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 124.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 124.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-bf7504065e9f4eefe4a0c3700331f955",
-    "title": "ESMA specifies requirements to facilitate safe use of post-trade risk reduction services",
-    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-specifies-requirements-facilitate-safe-use-post-trade-risk-reduction",
-    "date": "2026-10-21",
-    "authority": "ESMA",
-    "source": "esma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 124.29,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 124.29,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-37c9b279951bcf78cd357db468ea9bdd",
-    "title": "Philip R. Lane: Euro liquidity lines and the international monetary system",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261021~401d6c4b70.en.html",
-    "date": "2026-10-21",
+    "id": "legacy-173cb8ee54c181a2a3b2297afe6e75db",
+    "title": "Piero Cipollone: Next-day securities settlement, tokenisation and the transformation of Europe’s financial infrastructure",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261029~e9b57c3495.en.html",
+    "date": "2026-10-29",
     "authority": "ECB",
     "source": "ecb_rss",
     "type": "supervisory_communication",
@@ -10547,459 +10995,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 124.29,
+    "rank": 124.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 124.29,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-2735f260b803a74ecc160168c1bcfe4b",
-    "title": "Innovation and resilience: managing the risks of a changing financial system",
-    "url": "https://www.fsb.org/2026/10/innovation-and-resilience-managing-the-risks-of-a-changing-financial-system/",
-    "date": "2026-10-21",
-    "authority": "FSB",
-    "source": "fsb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 124.29,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 124.29,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-cd3553266ca5b2a71f28be723fe71d19",
-    "title": "OJ:L_202602356: Council Decision (EU) 2026/2356 of 13 October 2026 on the signing of the Additional Protocol to the Council of Europe Convention on Laundering, Search, Seizure and Confiscation of the Proceeds from Crime and on the Financing of Terrorism with regard to anti-money laundering measures",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602356",
-    "date": "2026-10-20",
-    "authority": "EUR-Lex — Official Journal L",
-    "source": "eurlex_ojl",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 124.14,
-    "tier": "info"
-   },
-   "also": [
-    {
-     "title": "CELEX:32026D2356: Council Decision (EU) 2026/2356 of 13 October 2026 on the signing of the Additional Protocol to the Council of Europe Convention on Laundering, Search, Seizure and Confiscation of the Proceeds from Crime and on the Financing of Terrorism with regard to anti-money laundering measures",
-     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2356",
-     "authority": "EUR-Lex — Official Journal L",
-     "date": "2026-10-20",
-     "is_news": false
-    }
-   ],
-   "size": 2,
-   "rank": 124.14,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-f5cb95581eaaee9810ce42838ba9fdd7",
-    "title": "NBB celebrates European Statistics Day",
-    "url": "https://www.nbb.be/en/news/nbb-celebrates-european-statistics-day",
-    "date": "2026-10-20",
-    "authority": "BNB / NBB",
-    "source": "bnb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 124.14,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 124.14,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-b7ae1816d6cc587bff6407df8db6d0a8",
-    "title": "Frank Elderson: Interview with Die Presse",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261020~97e2e4bc38.en.html",
-    "date": "2026-10-20",
-    "authority": "ECB",
-    "source": "ecb_rss",
-    "type": "supervisory_communication",
-    "status": "non-binding",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 124.14,
-    "tier": "info"
-   },
-   "also": [
-    {
-     "title": "Frank Elderson: Interview with Die Presse",
-     "url": "https://www.bankingsupervision.europa.eu//press/interviews/date/2026/html/ssm.in261020~41cc1155bb.en.html",
-     "authority": "ECB — Banking Supervision",
-     "date": "2026-10-20",
-     "is_news": false
-    }
-   ],
-   "size": 2,
-   "rank": 124.14,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-8eb2d1f2fdcdfba1045c6b290700c0e1",
-    "title": "CELEX:32026D2326: Commission Implementing Decision (EU) 2026/2326 of 13 October 2026 amending Implementing Decision (EU) 2018/1135 as regards simplification and update of the reporting requirements (notified under document C(2026) 7611)",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2326",
-    "date": "2026-10-19",
-    "authority": "EUR-Lex — Official Journal L",
-    "source": "eurlex_ojl",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 124.0,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 124.0,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-32670c093f6fde7e3dfd65510a0e115f",
-    "title": "Press release on the reopening of trading in NYXOAH",
-    "url": "http://www.fsma.be/en/news/press-release-reopening-trading-nyxoah-3",
-    "date": "2026-10-19",
-    "authority": "FSMA",
-    "source": "fsma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 124.0,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 124.0,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-177b04b8168664b9e57871746d9511a7",
-    "title": "Press release on the suspension of trading in NYXOAH",
-    "url": "http://www.fsma.be/en/news/press-release-suspension-trading-nyxoah-4",
-    "date": "2026-10-19",
-    "authority": "FSMA",
-    "source": "fsma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 124.0,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 124.0,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-fcb16bad08ac81f6bd71a99e279314d8",
-    "title": "What’s behind the increase in the federal and regional budget deficits in Belgium?",
-    "url": "https://www.nbb.be/en/publications-research/all-publications/whats-behind-increase-federal-and-regional-budget-deficits-belgium",
-    "date": "2026-10-19",
-    "authority": "BNB / NBB — Publications",
-    "source": "bnb_publications",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 124.0,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 124.0,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-3f0e718540b7824f3aa414fab9f1d607",
-    "title": "Frank Elderson: From climate and nature risks to economic resilience and competitiveness",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261019~f0a3e053de.en.html",
-    "date": "2026-10-19",
-    "authority": "ECB",
-    "source": "ecb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 124.0,
-    "tier": "info"
-   },
-   "also": [
-    {
-     "title": "Frank Elderson: From climate and nature risks to economic resilience and competitiveness",
-     "url": "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261019~1a96adc133.en.html",
-     "authority": "ECB — Banking Supervision",
-     "date": "2026-10-19",
-     "is_news": false
-    }
-   ],
-   "size": 2,
-   "rank": 124.0,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-0713d371d9c737ed65182fb75ef3c662",
-    "title": "Christine Lagarde: IMFC Statement",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261017~7015ea3099.en.html",
-    "date": "2026-10-17",
-    "authority": "ECB",
-    "source": "ecb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 123.71,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 123.71,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-b31462af9619e837ee05ea9f3628d694",
-    "title": "Press release on the reopening of trading in ONTEX",
-    "url": "http://www.fsma.be/en/news/press-release-reopening-trading-ontex-1",
-    "date": "2026-10-16",
-    "authority": "FSMA",
-    "source": "fsma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 123.57,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 123.57,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-6370f3f159ce5dc75fc949e44aed6c5b",
-    "title": "Press release on the suspension of trading in ONTEX",
-    "url": "http://www.fsma.be/en/news/press-release-suspension-trading-ontex-1",
-    "date": "2026-10-16",
-    "authority": "FSMA",
-    "source": "fsma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 123.57,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 123.57,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-32f21928249f85a6df15a3c322b67579",
-    "title": "Speech by Commissioner Albuquerque (by video message) for the Malta's Financial Wellbeing Conference 2026: From Access to Trust",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2176",
-    "date": "2026-10-15",
-    "authority": "European Commission",
-    "source": "ec_presscorner",
-    "type": "supervisory_communication",
-    "status": "non-binding",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 123.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 123.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-4b852141f35c30aabeb0d3a45cb3f9c9",
-    "title": "Press release on the reopening of trading in Hyloris",
-    "url": "http://www.fsma.be/en/news/press-release-reopening-trading-hyloris-2",
-    "date": "2026-10-15",
-    "authority": "FSMA",
-    "source": "fsma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 123.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 123.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-5c34947477cd7693320c8cdd342ad020",
-    "title": "Regulatory reporting on profit and loss: institutions will have option to report under IAS 1 or IFRS 18",
-    "url": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261015~9c7bd1ee8e.en.html",
-    "date": "2026-10-15",
-    "authority": "ECB — Banking Supervision",
-    "source": "ecb_supervision_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 123.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 123.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-80be6aaccfc3e0726eb26d8c636f0c3b",
-    "title": "Press release on the suspension of trading in Hyloris",
-    "url": "http://www.fsma.be/en/news/press-release-suspension-trading-hyloris-2",
-    "date": "2026-10-15",
-    "authority": "FSMA",
-    "source": "fsma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 123.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 123.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-36553e6c7b18f0b5e5922042182595e3",
-    "title": "Sound Practices for Responsible Adoption of Artificial Intelligence (AI): Overview of consultation responses",
-    "url": "https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-overview-of-consultation-responses/",
-    "date": "2026-10-15",
-    "authority": "FSB",
-    "source": "fsb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 123.43,
-    "tier": "info"
-   },
-   "also": [
-    {
-     "title": "FSB finalises sound practices for the responsible adoption of artificial intelligence (AI)",
-     "url": "https://www.fsb.org/2026/10/fsb-finalises-sound-practices-for-the-responsible-adoption-of-artificial-intelligence-ai/",
-     "authority": "FSB",
-     "date": "2026-10-15",
-     "is_news": false
-    },
-    {
-     "title": "Sound Practices for Responsible Adoption of Artificial Intelligence (AI): Final report",
-     "url": "https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report/",
-     "authority": "FSB",
-     "date": "2026-10-15",
-     "is_news": false
-    }
-   ],
-   "size": 3,
-   "rank": 123.43,
+   "rank": 124.86,
    "tier": "info",
    "news_only": false
   }
