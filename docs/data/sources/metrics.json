@@ -1,17 +1,17 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-07T18:21:16+00:00"
+  "generated": "2026-12-08T17:37:40+00:00"
  },
  "run": {
-  "duration_s": 45.4,
-  "requests": 22,
-  "bytes": 1113545,
+  "duration_s": 49.0,
+  "requests": 26,
+  "bytes": 1470101,
   "not_modified_304": 0,
   "retries": 0,
-  "http_errors": 0,
+  "http_errors": 2,
   "robots_blocked": 1,
-  "politeness_wait_s": 31.4,
+  "politeness_wait_s": 32.0,
   "budget": 220,
   "errors": [
    "fsma-news: blocked by robots.txt"
@@ -31,33 +31,33 @@
   }
  },
  "entries": {
-  "total": 732,
-  "in_scope": 273,
-  "new": 19,
-  "changed": 2,
+  "total": 750,
+  "in_scope": 276,
+  "new": 18,
+  "changed": 0,
   "withdrawn": 0,
   "pending_docs": 0
  },
  "documents": {
-  "total": 278,
-  "new": 0,
+  "total": 279,
+  "new": 1,
   "changed": 0,
   "unchanged": 0,
   "errors": 0,
-  "paragraphs": 17853,
-  "corpus_bytes": 5735487,
+  "paragraphs": 17861,
+  "corpus_bytes": 5739874,
   "corpus_warning": false
  },
  "freshness_hours": {
   "this_run": {
-   "n": 19,
-   "p50": 90.4,
-   "p90": 90.4
+   "n": 18,
+   "p50": 17.6,
+   "p90": 41.6
   },
   "last_30_days": {
-   "n": 294,
-   "p50": 16.8,
-   "p90": 39.4
+   "n": 312,
+   "p50": 16.9,
+   "p90": 41.6
   },
   "definition": "first_seen (engine) minus the publication date the source states (date only, so up to 24 h of the figure is the date's own precision). Entries found on the engine's first run are excluded from last_30_days because they are backfill."
  },
@@ -90,19 +90,19 @@
   "cards": 400,
   "tiers": {
    "critical": 69,
-   "important": 168,
-   "info": 163
+   "important": 171,
+   "info": 160
   },
-  "news_cards": 151,
-  "news_dropped": 58,
-  "clustered_items": 533,
+  "news_cards": 153,
+  "news_dropped": 55,
+  "clustered_items": 532,
   "f028": {
-   "archive_items": 885,
+   "archive_items": 891,
    "before": {
-    "critical": 318,
-    "share": 0.359,
-    "informational": 166,
-    "distinct_stories": 299
+    "critical": 322,
+    "share": 0.361,
+    "informational": 169,
+    "distinct_stories": 303
    },
    "after": {
     "critical": 3,
