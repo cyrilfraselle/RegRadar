@@ -1,20 +1,23 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-08T17:37:40+00:00"
+  "generated": "2026-12-09T19:57:04+00:00"
  },
  "run": {
-  "duration_s": 49.0,
-  "requests": 26,
-  "bytes": 1470101,
+  "duration_s": 74.2,
+  "requests": 25,
+  "bytes": 1050417,
   "not_modified_304": 0,
   "retries": 0,
-  "http_errors": 2,
-  "robots_blocked": 1,
-  "politeness_wait_s": 32.0,
+  "http_errors": 4,
+  "robots_blocked": 0,
+  "politeness_wait_s": 60.8,
   "budget": 220,
   "errors": [
-   "fsma-news: blocked by robots.txt"
+   "amla-instruments: HTTP 403",
+   "nbb-supervision-news: HTTP 403 (bot challenge page)",
+   "nbb-aml-decisions: HTTP 403 (bot challenge page)",
+   "nbb-news: HTTP 403 (bot challenge page)"
   ]
  },
  "sources": {
@@ -23,45 +26,45 @@
   "planned": 6,
   "blocked": 4,
   "excluded": 2,
-  "polled_this_run": 14,
+  "polled_this_run": 11,
   "skipped_not_due": 4,
   "health": {
-   "healthy": 18,
-   "degraded": 1
+   "healthy": 15,
+   "degraded": 4
   }
  },
  "entries": {
-  "total": 750,
-  "in_scope": 276,
-  "new": 18,
-  "changed": 0,
+  "total": 771,
+  "in_scope": 277,
+  "new": 21,
+  "changed": 2,
   "withdrawn": 0,
   "pending_docs": 0
  },
  "documents": {
-  "total": 279,
+  "total": 280,
   "new": 1,
-  "changed": 0,
+  "changed": 1,
   "unchanged": 0,
   "errors": 0,
-  "paragraphs": 17861,
-  "corpus_bytes": 5739874,
+  "paragraphs": 17867,
+  "corpus_bytes": 5742964,
   "corpus_warning": false
  },
  "freshness_hours": {
   "this_run": {
-   "n": 18,
-   "p50": 17.6,
-   "p90": 41.6
+   "n": 20,
+   "p50": 20.0,
+   "p90": 22.4
   },
   "last_30_days": {
-   "n": 312,
-   "p50": 16.9,
-   "p90": 41.6
+   "n": 660,
+   "p50": 41.6,
+   "p90": 2120.2
   },
   "definition": "first_seen (engine) minus the publication date the source states (date only, so up to 24 h of the figure is the date's own precision). Entries found on the engine's first run are excluded from last_30_days because they are backfill."
  },
- "proposals_new": 0,
+ "proposals_new": 1,
  "deadlines": 128,
  "coverage": [
   {
@@ -90,19 +93,19 @@
   "cards": 400,
   "tiers": {
    "critical": 69,
-   "important": 171,
-   "info": 160
+   "important": 172,
+   "info": 159
   },
-  "news_cards": 153,
-  "news_dropped": 55,
-  "clustered_items": 532,
+  "news_cards": 155,
+  "news_dropped": 51,
+  "clustered_items": 533,
   "f028": {
-   "archive_items": 891,
+   "archive_items": 901,
    "before": {
-    "critical": 322,
+    "critical": 325,
     "share": 0.361,
-    "informational": 169,
-    "distinct_stories": 303
+    "informational": 172,
+    "distinct_stories": 305
    },
    "after": {
     "critical": 3,
