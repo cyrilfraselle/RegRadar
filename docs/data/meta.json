@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-09T19:55:47.186829",
+  "last_updated": "2026-12-10T21:55:57.581467",
   "last_run_counts": {
-    "total": 10,
-    "critical": 3,
-    "important": 7,
+    "total": 11,
+    "critical": 5,
+    "important": 6,
     "info": 0
   },
-  "archive_size": 901,
+  "archive_size": 912,
   "exec_summary": "",
   "timeline": [
     {
@@ -16,7 +16,7 @@
       "type": "report",
       "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114",
       "basis": "MiCA Art. 140(1)",
-      "days_away": 203
+      "days_away": 202
     },
     {
       "date": "2027-07-10",
@@ -25,7 +25,7 @@
       "type": "application",
       "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1624",
       "basis": "AMLR Art. 90 and Art. 32(1)",
-      "days_away": 213
+      "days_away": 212
     },
     {
       "date": "2027-07-10",
@@ -34,7 +34,7 @@
       "type": "deadline",
       "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1640",
       "basis": "AMLD6 Art. 78(1)",
-      "days_away": 213
+      "days_away": 212
     }
   ],
   "trends": [
@@ -61,13 +61,13 @@
     },
     {
       "theme": "AML/CFT",
-      "this_week": 4,
+      "this_week": 5,
       "avg": 2.6,
-      "pct": 56,
+      "pct": 94,
       "arrow": "▲",
       "label": "RISING",
       "color": "#B91C1C",
-      "spark": "█▄▄▁▄▂▁▆",
+      "spark": "█▄▄▁▄▂▁█",
       "values": [
         5,
         3,
@@ -76,7 +76,7 @@
         3,
         2,
         1,
-        4
+        5
       ],
       "weeks": 8
     },
@@ -165,6 +165,27 @@
       "weeks": 8
     },
     {
+      "theme": "Enforcement/Fines",
+      "this_week": 1,
+      "avg": 1.3,
+      "pct": -22,
+      "arrow": "▬",
+      "label": "STABLE",
+      "color": "#6B7280",
+      "spark": "█▁▁▁▁▁█▁",
+      "values": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "weeks": 8
+    },
+    {
       "theme": "MiCA/Crypto",
       "this_week": 1,
       "avg": 1.7,
@@ -182,27 +203,6 @@
         2,
         2,
         1
-      ],
-      "weeks": 8
-    },
-    {
-      "theme": "Enforcement/Fines",
-      "this_week": 0,
-      "avg": 1.1,
-      "pct": -100,
-      "arrow": "▼",
-      "label": "COOLING",
-      "color": "#2563EB",
-      "spark": "▁█▁▁▁▁▁█",
-      "values": [
-        1,
-        2,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2
       ],
       "weeks": 8
     },
@@ -428,27 +428,27 @@
       "name": "BNB / NBB",
       "country": "BE",
       "kind": "primary",
-      "fetched": 0,
-      "newest": null,
-      "status": "error"
+      "fetched": 20,
+      "newest": "2026-12-09T10:00:00",
+      "status": "ok"
     },
     {
       "id": "bnb_publications",
       "name": "BNB / NBB — Publications",
       "country": "BE",
       "kind": "primary",
-      "fetched": 0,
-      "newest": null,
-      "status": "error"
+      "fetched": 20,
+      "newest": "2026-12-09T09:00:00",
+      "status": "ok"
     },
     {
       "id": "bnb_circulaires",
       "name": "BNB — Supervision (circulars, decisions)",
       "country": "BE",
       "kind": "primary",
-      "fetched": 0,
-      "newest": null,
-      "status": "error"
+      "fetched": 10,
+      "newest": "2026-12-08T00:00:00",
+      "status": "ok"
     },
     {
       "id": "eba_rss",
@@ -465,7 +465,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 15,
-      "newest": "2026-12-09T17:30:00",
+      "newest": "2026-12-10T07:00:00",
       "status": "ok"
     },
     {
@@ -474,7 +474,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 15,
-      "newest": "2026-12-09T17:30:00",
+      "newest": "2026-12-10T07:00:00",
       "status": "ok"
     },
     {
@@ -492,7 +492,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 30,
-      "newest": "2026-12-08T23:00:00",
+      "newest": "2026-12-09T23:00:00",
       "status": "ok"
     },
     {
@@ -501,7 +501,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 10,
-      "newest": "2026-12-09T19:54:24.985439",
+      "newest": "2026-12-10T21:54:31.526146",
       "status": "ok"
     },
     {
@@ -510,7 +510,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 10,
-      "newest": "2026-12-09T17:03:51",
+      "newest": "2026-12-10T16:49:31",
       "status": "ok"
     },
     {
@@ -519,7 +519,7 @@
       "country": "GLOBAL",
       "kind": "primary",
       "fetched": 10,
-      "newest": "2026-12-09T15:00:00",
+      "newest": "2026-12-10T15:07:31",
       "status": "ok"
     },
     {
@@ -528,7 +528,7 @@
       "country": "BE",
       "kind": "primary",
       "fetched": 30,
-      "newest": "2026-12-09T07:15:41",
+      "newest": "2026-12-10T14:04:15",
       "status": "ok"
     },
     {
