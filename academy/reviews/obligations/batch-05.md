@@ -5,7 +5,7 @@ Reviewer: CHECK stream (did not write the drafts). Source: `docs/data/laws/32024
 Verdict key: **yes** = register as an obligation; **merge X** = fold into unit X; **no** = not a register item; **split** = one unit holds several register items.
 
 ## Summary
-- 25 units reviewed: **11 yes**, **9 merge**, **5 no** (not register items for an obliged entity), 0 split. (`art36-p1` and `art37-p1` are long but each is one coherent duty with sub-points (a) to (e)/(f); they may be shown as checklists.)
+- 25 units reviewed: **12 yes**, **9 merge**, **4 no** (not register items for an obliged entity), 0 split. (`art36-p1` and `art37-p1` are long but each is one coherent duty with sub-points (a) to (e)/(f); they may be shown as checklists.)
 - Text check: all 25 draft texts occur verbatim in the AMLR text after normalising quote marks and whitespace (scripted check). One text is incomplete: `art26-p3` stops after point (b) and the footnote marker; **point (c) "they become aware of a relevant fact which pertains to the customer" is missing** (draft text must be re-extracted, otherwise the register would drop a trigger).
 - `binds` wrong: `art26-p4-s4` (`unspecified`; text binds obliged entities, in the sense that they remain bound by other rules), `art33-p1-s2` and `art33-p4-s2` (`unspecified`, the subject is the obliged entity). `art29-p6-s2` is tagged `commission`; the notification duty binds the **Member State** that imposes additional countermeasures (the sentence has no subject; read with s1 of paragraph 6).
 - Topic tags: sanctions tag on `art26-p4*` is sensible (Art. 20(1)(d)). `art29-p4`, `art36-*`, `art37-*`: `third` ok, add `cdd` (they are enhanced due diligence); `art37-*` `crypto` ok. Art. 27 `sanctions` ok.
