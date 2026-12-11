@@ -1,17 +1,17 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-10T21:57:16+00:00"
+  "generated": "2026-12-11T22:50:09+00:00"
  },
  "run": {
-  "duration_s": 76.3,
-  "requests": 23,
-  "bytes": 1141348,
+  "duration_s": 81.6,
+  "requests": 28,
+  "bytes": 1227458,
   "not_modified_304": 0,
   "retries": 0,
   "http_errors": 1,
   "robots_blocked": 0,
-  "politeness_wait_s": 59.2,
+  "politeness_wait_s": 64.8,
   "budget": 220,
   "errors": [
    "amla-instruments: HTTP 403"
@@ -27,42 +27,42 @@
   "skipped_not_due": 4,
   "health": {
    "healthy": 18,
-   "degraded": 1
+   "failing": 1
   }
  },
  "entries": {
-  "total": 785,
-  "in_scope": 277,
-  "new": 14,
-  "changed": 0,
+  "total": 801,
+  "in_scope": 282,
+  "new": 16,
+  "changed": 1,
   "withdrawn": 0,
-  "pending_docs": 0
+  "pending_docs": 1
  },
  "documents": {
-  "total": 280,
-  "new": 0,
+  "total": 284,
+  "new": 4,
   "changed": 0,
   "unchanged": 0,
   "errors": 0,
-  "paragraphs": 17867,
-  "corpus_bytes": 5742964,
+  "paragraphs": 18143,
+  "corpus_bytes": 5883191,
   "corpus_warning": false
  },
  "freshness_hours": {
   "this_run": {
-   "n": 12,
-   "p50": 22.0,
-   "p90": 46.0
+   "n": 15,
+   "p50": 22.8,
+   "p90": 22.8
   },
   "last_30_days": {
-   "n": 672,
-   "p50": 41.6,
-   "p90": 2062.6
+   "n": 687,
+   "p50": 39.2,
+   "p90": 1861.0
   },
   "definition": "first_seen (engine) minus the publication date the source states (date only, so up to 24 h of the figure is the date's own precision). Entries found on the engine's first run are excluded from last_30_days because they are backfill."
  },
- "proposals_new": 0,
- "deadlines": 128,
+ "proposals_new": 3,
+ "deadlines": 133,
  "coverage": [
   {
    "source": "eba-news",
@@ -90,19 +90,19 @@
   "cards": 400,
   "tiers": {
    "critical": 69,
-   "important": 170,
-   "info": 161
+   "important": 175,
+   "info": 156
   },
-  "news_cards": 157,
-  "news_dropped": 49,
+  "news_cards": 159,
+  "news_dropped": 47,
   "clustered_items": 533,
   "f028": {
-   "archive_items": 912,
+   "archive_items": 917,
    "before": {
-    "critical": 330,
-    "share": 0.362,
-    "informational": 177,
-    "distinct_stories": 310
+    "critical": 334,
+    "share": 0.364,
+    "informational": 181,
+    "distinct_stories": 314
    },
    "after": {
     "critical": 3,
