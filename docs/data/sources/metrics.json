@@ -1,20 +1,21 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-11T22:50:09+00:00"
+  "generated": "2026-12-12T21:29:36+00:00"
  },
  "run": {
-  "duration_s": 81.6,
-  "requests": 28,
-  "bytes": 1227458,
+  "duration_s": 234.8,
+  "requests": 87,
+  "bytes": 8192055,
   "not_modified_304": 0,
-  "retries": 0,
-  "http_errors": 1,
+  "retries": 3,
+  "http_errors": 2,
   "robots_blocked": 0,
-  "politeness_wait_s": 64.8,
+  "politeness_wait_s": 139.6,
   "budget": 220,
   "errors": [
-   "amla-instruments: HTTP 403"
+   "amla-instruments: HTTP 403",
+   "amla-hearings: HTTP 429"
   ]
  },
  "sources": {
@@ -23,36 +24,37 @@
   "planned": 6,
   "blocked": 4,
   "excluded": 2,
-  "polled_this_run": 14,
-  "skipped_not_due": 4,
+  "polled_this_run": 17,
+  "skipped_not_due": 0,
   "health": {
-   "healthy": 18,
-   "failing": 1
+   "healthy": 17,
+   "failing": 1,
+   "degraded": 1
   }
  },
  "entries": {
   "total": 801,
   "in_scope": 282,
-  "new": 16,
-  "changed": 1,
+  "new": 0,
+  "changed": 3,
   "withdrawn": 0,
-  "pending_docs": 1
+  "pending_docs": 0
  },
  "documents": {
-  "total": 284,
-  "new": 4,
-  "changed": 0,
+  "total": 285,
+  "new": 1,
+  "changed": 1,
   "unchanged": 0,
   "errors": 0,
-  "paragraphs": 18143,
-  "corpus_bytes": 5883191,
+  "paragraphs": 18171,
+  "corpus_bytes": 5889788,
   "corpus_warning": false
  },
  "freshness_hours": {
   "this_run": {
-   "n": 15,
-   "p50": 22.8,
-   "p90": 22.8
+   "n": 0,
+   "p50": null,
+   "p90": null
   },
   "last_30_days": {
    "n": 687,
@@ -61,7 +63,7 @@
   },
   "definition": "first_seen (engine) minus the publication date the source states (date only, so up to 24 h of the figure is the date's own precision). Entries found on the engine's first run are excluded from last_30_days because they are backfill."
  },
- "proposals_new": 3,
+ "proposals_new": 1,
  "deadlines": 133,
  "coverage": [
   {
@@ -90,11 +92,11 @@
   "cards": 400,
   "tiers": {
    "critical": 69,
-   "important": 175,
-   "info": 156
+   "important": 176,
+   "info": 155
   },
   "news_cards": 159,
-  "news_dropped": 47,
+  "news_dropped": 45,
   "clustered_items": 533,
   "f028": {
    "archive_items": 917,
