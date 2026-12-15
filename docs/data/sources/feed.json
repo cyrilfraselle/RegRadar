@@ -4,12 +4,12 @@
   "ranking": "regwatch_sources/classify.py rank(): band (2 in-scope primary, 1 other primary, 0 news) x 100 + score; score = type weight (legislation 85 ... supervisory communication 30; news 15), +5 open/final/in force, +2 per topic (max 10), -1 per week of age (max 20). Primary always outranks news.",
   "tiers": {
    "critical": 69,
-   "important": 176,
-   "info": 155
+   "important": 184,
+   "info": 147
   },
-  "news_cap": "news-only cards are at most 20% of the feed; 44 lower-ranked news cards dropped this run",
+  "news_cap": "news-only cards are at most 20% of the feed; 40 lower-ranked news cards dropped this run",
   "window_days": 120,
-  "generated": "2026-12-13T20:50:30+00:00",
+  "generated": "2026-12-15T00:23:47+00:00",
   "cards": 400
  },
  "cards": [
@@ -31,12 +31,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2354",
     "origin": "engine",
-    "rank": 284.57,
+    "rank": 284.29,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 284.57,
+   "rank": 284.29,
    "tier": "critical",
    "news_only": false
   },
@@ -56,12 +56,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 283.43,
+    "rank": 283.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 283.43,
+   "rank": 283.14,
    "tier": "important",
    "news_only": false
   },
@@ -81,12 +81,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 281.57,
+    "rank": 281.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 281.57,
+   "rank": 281.29,
    "tier": "important",
    "news_only": false
   },
@@ -107,12 +107,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 281.43,
+    "rank": 281.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 281.43,
+   "rank": 281.14,
    "tier": "critical",
    "news_only": false
   },
@@ -133,12 +133,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 279.43,
+    "rank": 279.14,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 279.43,
+   "rank": 279.14,
    "tier": "critical",
    "news_only": false
   },
@@ -161,12 +161,12 @@
     "is_news": false,
     "doc_id": "amla-hearings-1013e19890eb",
     "origin": "engine",
-    "rank": 273.43,
+    "rank": 273.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 273.43,
+   "rank": 273.14,
    "tier": "important",
    "news_only": false
   },
@@ -186,7 +186,7 @@
     "is_news": false,
     "doc_id": "amla-library-65ef96fabeee",
     "origin": "engine",
-    "rank": 273.14,
+    "rank": 272.86,
     "tier": "important"
    },
    "also": [
@@ -199,7 +199,7 @@
     }
    ],
    "size": 2,
-   "rank": 273.14,
+   "rank": 272.86,
    "tier": "important",
    "news_only": false
   },
@@ -222,7 +222,7 @@
     "is_news": false,
     "doc_id": "amla-consultations-acf37ab90cd7",
     "origin": "engine",
-    "rank": 271.57,
+    "rank": 271.29,
     "tier": "important"
    },
    "also": [
@@ -270,7 +270,7 @@
     }
    ],
    "size": 7,
-   "rank": 271.57,
+   "rank": 271.29,
    "tier": "important",
    "news_only": false
   },
@@ -290,7 +290,7 @@
     "is_news": false,
     "doc_id": "amla-library-35ef3aab82cb",
     "origin": "engine",
-    "rank": 271.29,
+    "rank": 271.0,
     "tier": "critical"
    },
    "also": [
@@ -324,7 +324,7 @@
     }
    ],
    "size": 5,
-   "rank": 271.29,
+   "rank": 271.0,
    "tier": "critical",
    "news_only": false
   },
@@ -344,7 +344,7 @@
     "is_news": false,
     "doc_id": "amla-library-b322780192c5",
     "origin": "engine",
-    "rank": 271.29,
+    "rank": 271.0,
     "tier": "critical"
    },
    "also": [
@@ -357,7 +357,7 @@
     }
    ],
    "size": 2,
-   "rank": 271.29,
+   "rank": 271.0,
    "tier": "critical",
    "news_only": false
   },
@@ -379,12 +379,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-84122fe5a17a",
     "origin": "engine",
-    "rank": 270.14,
+    "rank": 269.86,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 270.14,
+   "rank": 269.86,
    "tier": "critical",
    "news_only": false
   },
@@ -406,12 +406,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-7a222d3e9b70",
     "origin": "engine",
-    "rank": 270.14,
+    "rank": 269.86,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 270.14,
+   "rank": 269.86,
    "tier": "critical",
    "news_only": false
   },
@@ -433,7 +433,7 @@
     "is_news": false,
     "doc_id": "amla-consultations-0f4246d85d76",
     "origin": "engine",
-    "rank": 269.57,
+    "rank": 269.29,
     "tier": "important"
    },
    "also": [
@@ -446,7 +446,7 @@
     }
    ],
    "size": 2,
-   "rank": 269.57,
+   "rank": 269.29,
    "tier": "important",
    "news_only": false
   },
@@ -468,7 +468,7 @@
     "is_news": false,
     "doc_id": "amla-consultations-8cef65086620",
     "origin": "engine",
-    "rank": 269.57,
+    "rank": 269.29,
     "tier": "important"
    },
    "also": [
@@ -481,7 +481,7 @@
     }
    ],
    "size": 2,
-   "rank": 269.57,
+   "rank": 269.29,
    "tier": "important",
    "news_only": false
   },
@@ -501,7 +501,7 @@
     "is_news": false,
     "doc_id": "amla-news-2992a0d7915e",
     "origin": "engine",
-    "rank": 268.43,
+    "rank": 268.14,
     "tier": "critical"
    },
    "also": [
@@ -521,7 +521,7 @@
     }
    ],
    "size": 3,
-   "rank": 268.43,
+   "rank": 268.14,
    "tier": "critical",
    "news_only": false
   },
@@ -543,7 +543,7 @@
     "is_news": false,
     "doc_id": "amla-instruments-dbe5e7761f34",
     "origin": "engine",
-    "rank": 267.86,
+    "rank": 267.57,
     "tier": "critical"
    },
    "also": [
@@ -563,7 +563,7 @@
     }
    ],
    "size": 3,
-   "rank": 267.86,
+   "rank": 267.57,
    "tier": "critical",
    "news_only": false
   },
@@ -585,7 +585,7 @@
     "is_news": false,
     "doc_id": "amla-instruments-2c9307a49c44",
     "origin": "engine",
-    "rank": 267.86,
+    "rank": 267.57,
     "tier": "critical"
    },
    "also": [
@@ -612,7 +612,7 @@
     }
    ],
    "size": 4,
-   "rank": 267.86,
+   "rank": 267.57,
    "tier": "critical",
    "news_only": false
   },
@@ -634,7 +634,7 @@
     "is_news": false,
     "doc_id": "amla-instruments-cfde034916be",
     "origin": "engine",
-    "rank": 267.86,
+    "rank": 267.57,
     "tier": "critical"
    },
    "also": [
@@ -675,7 +675,7 @@
     }
    ],
    "size": 6,
-   "rank": 267.86,
+   "rank": 267.57,
    "tier": "critical",
    "news_only": false
   },
@@ -697,7 +697,7 @@
     "is_news": false,
     "doc_id": "amla-instruments-d2114c2e15ee",
     "origin": "engine",
-    "rank": 267.86,
+    "rank": 267.57,
     "tier": "critical"
    },
    "also": [
@@ -724,7 +724,7 @@
     }
    ],
    "size": 4,
-   "rank": 267.86,
+   "rank": 267.57,
    "tier": "critical",
    "news_only": false
   },
@@ -746,12 +746,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-51a0aec27558",
     "origin": "engine",
-    "rank": 267.86,
+    "rank": 267.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 267.86,
+   "rank": 267.57,
    "tier": "critical",
    "news_only": false
   },
@@ -773,12 +773,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-48e5213f80e7",
     "origin": "engine",
-    "rank": 267.86,
+    "rank": 267.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 267.86,
+   "rank": 267.57,
    "tier": "critical",
    "news_only": false
   },
@@ -798,7 +798,7 @@
     "is_news": false,
     "doc_id": "amla-consultations-244151150bf0",
     "origin": "engine",
-    "rank": 267.57,
+    "rank": 267.29,
     "tier": "important"
    },
    "also": [
@@ -811,7 +811,7 @@
     }
    ],
    "size": 2,
-   "rank": 267.57,
+   "rank": 267.29,
    "tier": "important",
    "news_only": false
   },
@@ -831,7 +831,7 @@
     "is_news": false,
     "doc_id": "amla-hearings-7025fae417ee",
     "origin": "engine",
-    "rank": 267.43,
+    "rank": 267.14,
     "tier": "important"
    },
    "also": [
@@ -865,7 +865,7 @@
     }
    ],
    "size": 5,
-   "rank": 267.43,
+   "rank": 267.14,
    "tier": "important",
    "news_only": false
   },
@@ -885,7 +885,7 @@
     "is_news": false,
     "doc_id": "amla-news-37eae2cd9ccc",
     "origin": "engine",
-    "rank": 267.43,
+    "rank": 267.14,
     "tier": "important"
    },
    "also": [
@@ -905,7 +905,7 @@
     }
    ],
    "size": 3,
-   "rank": 267.43,
+   "rank": 267.14,
    "tier": "important",
    "news_only": false
   },
@@ -925,7 +925,7 @@
     "is_news": false,
     "doc_id": "amla-instruments-638d7cd1a2f0",
     "origin": "engine",
-    "rank": 267.29,
+    "rank": 267.0,
     "tier": "important"
    },
    "also": [
@@ -987,7 +987,7 @@
     }
    ],
    "size": 9,
-   "rank": 267.29,
+   "rank": 267.0,
    "tier": "important",
    "news_only": false
   },
@@ -1007,7 +1007,7 @@
     "is_news": false,
     "doc_id": "amla-news-47e6555737ba",
     "origin": "engine",
-    "rank": 267.14,
+    "rank": 266.86,
     "tier": "important"
    },
    "also": [
@@ -1027,7 +1027,7 @@
     }
    ],
    "size": 3,
-   "rank": 267.14,
+   "rank": 266.86,
    "tier": "important",
    "news_only": false
   },
@@ -1047,12 +1047,12 @@
     "is_news": false,
     "doc_id": "amla-hearings-dca764782172",
     "origin": "engine",
-    "rank": 267.14,
+    "rank": 266.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 267.14,
+   "rank": 266.86,
    "tier": "important",
    "news_only": false
   },
@@ -1072,12 +1072,12 @@
     "is_news": false,
     "doc_id": "amla-library-2a00943677fd",
     "origin": "engine",
-    "rank": 266.29,
+    "rank": 266.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 266.29,
+   "rank": 266.0,
    "tier": "important",
    "news_only": false
   },
@@ -1097,12 +1097,12 @@
     "is_news": false,
     "doc_id": "amla-library-58150b878892",
     "origin": "engine",
-    "rank": 266.29,
+    "rank": 266.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 266.29,
+   "rank": 266.0,
    "tier": "important",
    "news_only": false
   },
@@ -1122,12 +1122,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-1b17f68f9277",
     "origin": "engine",
-    "rank": 265.86,
+    "rank": 265.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 265.86,
+   "rank": 265.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1147,12 +1147,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-04b1e9cef1d4",
     "origin": "engine",
-    "rank": 265.86,
+    "rank": 265.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 265.86,
+   "rank": 265.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1172,12 +1172,12 @@
     "is_news": false,
     "doc_id": "amla-library-43d001486f81",
     "origin": "engine",
-    "rank": 263.29,
+    "rank": 263.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 263.29,
+   "rank": 263.0,
    "tier": "important",
    "news_only": false
   },
@@ -1197,12 +1197,12 @@
     "is_news": false,
     "doc_id": "amla-library-ed5e2388851d",
     "origin": "engine",
-    "rank": 263.29,
+    "rank": 263.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 263.29,
+   "rank": 263.0,
    "tier": "important",
    "news_only": false
   },
@@ -1222,12 +1222,12 @@
     "is_news": false,
     "doc_id": "amla-library-148273efc0e5",
     "origin": "engine",
-    "rank": 263.29,
+    "rank": 263.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 263.29,
+   "rank": 263.0,
    "tier": "important",
    "news_only": false
   },
@@ -1247,12 +1247,12 @@
     "is_news": false,
     "doc_id": "amla-library-f562217654c5",
     "origin": "engine",
-    "rank": 263.29,
+    "rank": 263.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 263.29,
+   "rank": 263.0,
    "tier": "important",
    "news_only": false
   },
@@ -1272,12 +1272,12 @@
     "is_news": false,
     "doc_id": "amla-library-64711cbaea86",
     "origin": "engine",
-    "rank": 263.29,
+    "rank": 263.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 263.29,
+   "rank": 263.0,
    "tier": "important",
    "news_only": false
   },
@@ -1297,12 +1297,12 @@
     "is_news": false,
     "doc_id": "amla-library-0e49e767e94f",
     "origin": "engine",
-    "rank": 263.29,
+    "rank": 263.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 263.29,
+   "rank": 263.0,
    "tier": "important",
    "news_only": false
   },
@@ -1325,12 +1325,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-9741e52ff554",
     "origin": "engine",
-    "rank": 262.86,
+    "rank": 262.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 262.86,
+   "rank": 262.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1353,12 +1353,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-3ab1b9e903ac",
     "origin": "engine",
-    "rank": 262.86,
+    "rank": 262.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 262.86,
+   "rank": 262.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1379,12 +1379,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 262.71,
+    "rank": 262.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 262.71,
+   "rank": 262.43,
    "tier": "important",
    "news_only": false
   },
@@ -1406,12 +1406,12 @@
     "is_news": false,
     "doc_id": "amla-library-964d9792a3fe",
     "origin": "engine",
-    "rank": 262.43,
+    "rank": 262.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 262.43,
+   "rank": 262.14,
    "tier": "important",
    "news_only": false
   },
@@ -1433,7 +1433,7 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-47069e15ab91",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [
@@ -1453,7 +1453,7 @@
     }
    ],
    "size": 3,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1475,12 +1475,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-c5c9212ddeec",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1502,12 +1502,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-bf3f16404b06",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1529,12 +1529,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-aa4e7d7bb5ac",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1556,12 +1556,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-24db17d00bff",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1583,12 +1583,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-b6d5a68dd3d2",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1610,12 +1610,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-b4ca444898d5",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1637,12 +1637,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-77cfe8c32aa6",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1664,12 +1664,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-ee754b3ea7f8",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1691,12 +1691,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-1afceb0721b5",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1718,12 +1718,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-b583341af431",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1745,12 +1745,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-d6e628013ba9",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1772,12 +1772,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-4f0755308c1a",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1799,12 +1799,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-2a87324713b2",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1824,7 +1824,7 @@
     "is_news": false,
     "doc_id": "amla-instruments-b7b6ebdd96a2",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "important"
    },
    "also": [
@@ -1886,7 +1886,7 @@
     }
    ],
    "size": 9,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "important",
    "news_only": false
   },
@@ -1908,12 +1908,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-76d8e02d513c",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1935,12 +1935,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-acff2900485a",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1962,12 +1962,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-966dd0c52e75",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -1989,12 +1989,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-36b204445abb",
     "origin": "engine",
-    "rank": 260.86,
+    "rank": 260.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.86,
+   "rank": 260.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2016,12 +2016,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-c0699ac4a5e2",
     "origin": "engine",
-    "rank": 260.57,
+    "rank": 260.29,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.57,
+   "rank": 260.29,
    "tier": "critical",
    "news_only": false
   },
@@ -2043,12 +2043,12 @@
     "is_news": false,
     "doc_id": "amla-instruments-6ff99b83b295",
     "origin": "engine",
-    "rank": 260.57,
+    "rank": 260.29,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 260.57,
+   "rank": 260.29,
    "tier": "critical",
    "news_only": false
   },
@@ -2070,12 +2070,12 @@
     "is_news": false,
     "doc_id": "amla-hearings-168a050ac865",
     "origin": "engine",
-    "rank": 260.57,
+    "rank": 260.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 260.57,
+   "rank": 260.29,
    "tier": "important",
    "news_only": false
   },
@@ -2095,12 +2095,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-4a0f76f9b1dd",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2120,12 +2120,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-db5fd39f3a69",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2145,12 +2145,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-b25d25446fec",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2170,7 +2170,7 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-5d0cf948f345",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [
@@ -2197,7 +2197,7 @@
     }
    ],
    "size": 4,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2217,12 +2217,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-3f4ec22c6e49",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2242,12 +2242,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-13c47f42acd7",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2267,12 +2267,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-daccaecea7cf",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2292,12 +2292,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-e3e9eb161869",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2317,12 +2317,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-6016bf3ec727",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2342,12 +2342,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-1d09dfdf83a4",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2367,12 +2367,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-a1335a4c34a2",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2392,12 +2392,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-740d36c89d7a",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2417,12 +2417,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-7184f72ff840",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2442,12 +2442,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-7b0d0497ca7f",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2467,12 +2467,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-04cdb233860f",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2492,12 +2492,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-5f8b542c5834",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2517,12 +2517,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-8052810a2e97",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2542,12 +2542,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-f3cc4fb2697d",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2567,12 +2567,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-75cbf13977b0",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2592,12 +2592,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-33bdaca97f51",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2617,12 +2617,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-a941734e9fb1",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2642,12 +2642,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-8b55356c5bdd",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2667,12 +2667,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-53f6cfbb7327",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2692,12 +2692,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-39835c904ef8",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2717,12 +2717,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-e016dccae34d",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2742,12 +2742,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-f3bb00e67091",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2767,12 +2767,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-38ab6ef6b587",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2792,12 +2792,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-590747fa0f34",
     "origin": "engine",
-    "rank": 258.86,
+    "rank": 258.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 258.86,
+   "rank": 258.57,
    "tier": "critical",
    "news_only": false
   },
@@ -2819,12 +2819,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 257.86,
+    "rank": 257.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 257.86,
+   "rank": 257.57,
    "tier": "important",
    "news_only": false
   },
@@ -2846,12 +2846,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 257.86,
+    "rank": 257.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 257.86,
+   "rank": 257.57,
    "tier": "important",
    "news_only": false
   },
@@ -2873,12 +2873,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 257.86,
+    "rank": 257.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 257.86,
+   "rank": 257.57,
    "tier": "important",
    "news_only": false
   },
@@ -2900,12 +2900,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 257.86,
+    "rank": 257.57,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 257.86,
+   "rank": 257.57,
    "tier": "important",
    "news_only": false
   },
@@ -2926,7 +2926,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 254.71,
+    "rank": 254.43,
     "tier": "critical"
    },
    "also": [
@@ -3030,7 +3030,7 @@
     }
    ],
    "size": 15,
-   "rank": 254.71,
+   "rank": 254.43,
    "tier": "critical",
    "news_only": false
   },
@@ -3051,7 +3051,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 243.71,
+    "rank": 243.43,
     "tier": "important"
    },
    "also": [
@@ -3064,7 +3064,7 @@
     }
    ],
    "size": 2,
-   "rank": 243.71,
+   "rank": 243.43,
    "tier": "important",
    "news_only": false
   },
@@ -3086,12 +3086,174 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 241.29,
+    "rank": 241.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 241.29,
+   "rank": 241.0,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "celex-32026R2748",
+    "title": "Council Implementing Regulation (EU) 2026/2748 of 14 December 2026 implementing Regulation (EU) 2019/796 concerning restrictive measures against cyber-attacks threatening the Union or its Member States",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2748",
+    "date": "2026-12-14",
+    "date_missing": false,
+    "authority": "EU Publications Office (EUR-Lex data)",
+    "source": "eurlex-cellar-ojl-recent",
+    "type": "legislation",
+    "status": "in force",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "celex-32026R2748",
+    "origin": "engine",
+    "rank": 236.86,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 236.86,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "celex-32026D2747",
+    "title": "Council Decision (CFSP) 2026/2747 of 14 December 2026 amending Decision (CFSP) 2019/797 concerning restrictive measures against cyber-attacks threatening the Union or its Member States",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2747",
+    "date": "2026-12-14",
+    "date_missing": false,
+    "authority": "EU Publications Office (EUR-Lex data)",
+    "source": "eurlex-cellar-ojl-recent",
+    "type": "legislation",
+    "status": "in force",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "celex-32026D2747",
+    "origin": "engine",
+    "rank": 236.86,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 236.86,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "celex-32026D2774",
+    "title": "Council Decision (CFSP) 2026/2774 of 14 December 2026 amending Decision (CFSP) 2024/2643 concerning restrictive measures in view of Russia’s destabilising activities",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2774",
+    "date": "2026-12-14",
+    "date_missing": false,
+    "authority": "EU Publications Office (EUR-Lex data)",
+    "source": "eurlex-cellar-ojl-recent",
+    "type": "legislation",
+    "status": "in force",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "celex-32026D2774",
+    "origin": "engine",
+    "rank": 236.86,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 236.86,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "celex-32026R2765",
+    "title": "Council Implementing Regulation (EU) 2026/2765 of 14 December 2026 implementing Regulation (EU) 2024/2642 concerning restrictive measures in view of Russia’s destabilising activities",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2765",
+    "date": "2026-12-14",
+    "date_missing": false,
+    "authority": "EU Publications Office (EUR-Lex data)",
+    "source": "eurlex-cellar-ojl-recent",
+    "type": "legislation",
+    "status": "in force",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "celex-32026R2765",
+    "origin": "engine",
+    "rank": 236.86,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 236.86,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "celex-32026D2745",
+    "title": "Council Implementing Decision (CFSP) 2026/2745 of 14 December 2026 implementing Decision (CFSP) 2015/1333 concerning restrictive measures in view of the situation in Libya",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2745",
+    "date": "2026-12-14",
+    "date_missing": false,
+    "authority": "EU Publications Office (EUR-Lex data)",
+    "source": "eurlex-cellar-ojl-recent",
+    "type": "legislation",
+    "status": "in force",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "",
+    "origin": "engine",
+    "rank": 236.86,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 236.86,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "celex-32026R2807",
+    "title": "Commission Implementing Regulation (EU) 2026/2807 of 14 December 2026 amending Council Regulation (EU) 2016/44 concerning restrictive measures in view of the situation in Libya",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2807",
+    "date": "2026-12-14",
+    "date_missing": false,
+    "authority": "EU Publications Office (EUR-Lex data)",
+    "source": "eurlex-cellar-ojl-recent",
+    "type": "legislation",
+    "status": "in force",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "",
+    "origin": "engine",
+    "rank": 236.86,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 236.86,
    "tier": "important",
    "news_only": false
   },
@@ -3113,12 +3275,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2734",
     "origin": "engine",
-    "rank": 236.71,
+    "rank": 236.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 236.71,
+   "rank": 236.43,
    "tier": "important",
    "news_only": false
   },
@@ -3140,12 +3302,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2740",
     "origin": "engine",
-    "rank": 236.71,
+    "rank": 236.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 236.71,
+   "rank": 236.43,
    "tier": "important",
    "news_only": false
   },
@@ -3167,12 +3329,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2730",
     "origin": "engine",
-    "rank": 236.71,
+    "rank": 236.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 236.71,
+   "rank": 236.43,
    "tier": "important",
    "news_only": false
   },
@@ -3194,12 +3356,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2729",
     "origin": "engine",
-    "rank": 236.71,
+    "rank": 236.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 236.71,
+   "rank": 236.43,
    "tier": "important",
    "news_only": false
   },
@@ -3221,12 +3383,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2731",
     "origin": "engine",
-    "rank": 236.71,
+    "rank": 236.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 236.71,
+   "rank": 236.43,
    "tier": "important",
    "news_only": false
   },
@@ -3248,12 +3410,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2664",
     "origin": "engine",
-    "rank": 235.43,
+    "rank": 235.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 235.43,
+   "rank": 235.14,
    "tier": "important",
    "news_only": false
   },
@@ -3275,12 +3437,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2665",
     "origin": "engine",
-    "rank": 235.43,
+    "rank": 235.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 235.43,
+   "rank": 235.14,
    "tier": "important",
    "news_only": false
   },
@@ -3302,12 +3464,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2622",
     "origin": "engine",
-    "rank": 234.57,
+    "rank": 234.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 234.57,
+   "rank": 234.29,
    "tier": "important",
    "news_only": false
   },
@@ -3329,12 +3491,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2632",
     "origin": "engine",
-    "rank": 234.57,
+    "rank": 234.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 234.57,
+   "rank": 234.29,
    "tier": "important",
    "news_only": false
   },
@@ -3356,12 +3518,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2621",
     "origin": "engine",
-    "rank": 234.29,
+    "rank": 234.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 234.29,
+   "rank": 234.0,
    "tier": "important",
    "news_only": false
   },
@@ -3383,12 +3545,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2605",
     "origin": "engine",
-    "rank": 234.14,
+    "rank": 233.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 234.14,
+   "rank": 233.86,
    "tier": "important",
    "news_only": false
   },
@@ -3410,12 +3572,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2616",
     "origin": "engine",
-    "rank": 234.14,
+    "rank": 233.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 234.14,
+   "rank": 233.86,
    "tier": "important",
    "news_only": false
   },
@@ -3437,12 +3599,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2546",
     "origin": "engine",
-    "rank": 233.14,
+    "rank": 232.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 233.14,
+   "rank": 232.86,
    "tier": "important",
    "news_only": false
   },
@@ -3464,12 +3626,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2550",
     "origin": "engine",
-    "rank": 233.14,
+    "rank": 232.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 233.14,
+   "rank": 232.86,
    "tier": "important",
    "news_only": false
   },
@@ -3491,12 +3653,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2568",
     "origin": "engine",
-    "rank": 233.14,
+    "rank": 232.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 233.14,
+   "rank": 232.86,
    "tier": "important",
    "news_only": false
   },
@@ -3518,12 +3680,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2570",
     "origin": "engine",
-    "rank": 233.14,
+    "rank": 232.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 233.14,
+   "rank": 232.86,
    "tier": "important",
    "news_only": false
   },
@@ -3545,12 +3707,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2558",
     "origin": "engine",
-    "rank": 233.14,
+    "rank": 232.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 233.14,
+   "rank": 232.86,
    "tier": "important",
    "news_only": false
   },
@@ -3572,12 +3734,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2556",
     "origin": "engine",
-    "rank": 233.14,
+    "rank": 232.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 233.14,
+   "rank": 232.86,
    "tier": "important",
    "news_only": false
   },
@@ -3599,12 +3761,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2569",
     "origin": "engine",
-    "rank": 233.14,
+    "rank": 232.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 233.14,
+   "rank": 232.86,
    "tier": "important",
    "news_only": false
   },
@@ -3626,12 +3788,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2574",
     "origin": "engine",
-    "rank": 233.14,
+    "rank": 232.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 233.14,
+   "rank": 232.86,
    "tier": "important",
    "news_only": false
   },
@@ -3653,12 +3815,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2575",
     "origin": "engine",
-    "rank": 233.14,
+    "rank": 232.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 233.14,
+   "rank": 232.86,
    "tier": "important",
    "news_only": false
   },
@@ -3680,12 +3842,64 @@
     "is_news": false,
     "doc_id": "celex-32026D2571",
     "origin": "engine",
-    "rank": 233.14,
+    "rank": 232.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 233.14,
+   "rank": 232.86,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-4c7b466798d29b6ce68f253ea9b948f9",
+    "title": "Questions and answers on the new EU sanctions framework countering threats posed by organised crime",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2821",
+    "date": "2026-12-14",
+    "authority": "European Commission",
+    "source": "ec_presscorner",
+    "type": "faq",
+    "status": "interpretive",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 231.86,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 231.86,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-b862789d255c524966267740a070124f",
+    "title": "Commission welcomes new sanctions regime to fight migrant smuggling, human trafficking, and organised crime",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820",
+    "date": "2026-12-14",
+    "authority": "European Commission",
+    "source": "ec_presscorner",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 231.86,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 231.86,
    "tier": "important",
    "news_only": false
   },
@@ -3707,7 +3921,7 @@
     "is_news": false,
     "doc_id": "amla-news-0d7c0b5b23a1",
     "origin": "engine",
-    "rank": 231.43,
+    "rank": 231.14,
     "tier": "important"
    },
    "also": [
@@ -3734,7 +3948,7 @@
     }
    ],
    "size": 4,
-   "rank": 231.43,
+   "rank": 231.14,
    "tier": "important",
    "news_only": false
   },
@@ -3756,12 +3970,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2490",
     "origin": "engine",
-    "rank": 231.43,
+    "rank": 231.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 231.43,
+   "rank": 231.14,
    "tier": "important",
    "news_only": false
   },
@@ -3783,12 +3997,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 231.14,
+    "rank": 230.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 231.14,
+   "rank": 230.86,
    "tier": "important",
    "news_only": false
   },
@@ -3810,12 +4024,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 231.14,
+    "rank": 230.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 231.14,
+   "rank": 230.86,
    "tier": "important",
    "news_only": false
   },
@@ -3837,7 +4051,7 @@
     "is_news": false,
     "doc_id": "nbb-news-3a613eb2a3d3",
     "origin": "engine",
-    "rank": 230.43,
+    "rank": 230.14,
     "tier": "important"
    },
    "also": [
@@ -3850,7 +4064,7 @@
     }
    ],
    "size": 2,
-   "rank": 230.43,
+   "rank": 230.14,
    "tier": "important",
    "news_only": false
   },
@@ -3871,12 +4085,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 230.43,
+    "rank": 230.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 230.43,
+   "rank": 230.14,
    "tier": "important",
    "news_only": false
   },
@@ -3898,7 +4112,7 @@
     "is_news": false,
     "doc_id": "eba-news-dbc425f464c0",
     "origin": "engine",
-    "rank": 230.29,
+    "rank": 230.0,
     "tier": "important"
    },
    "also": [
@@ -3911,7 +4125,7 @@
     }
    ],
    "size": 2,
-   "rank": 230.29,
+   "rank": 230.0,
    "tier": "important",
    "news_only": false
   },
@@ -3933,12 +4147,12 @@
     "is_news": false,
     "doc_id": "celex-32026R2374",
     "origin": "engine",
-    "rank": 230.29,
+    "rank": 230.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 230.29,
+   "rank": 230.0,
    "tier": "important",
    "news_only": false
   },
@@ -3960,12 +4174,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2397",
     "origin": "engine",
-    "rank": 230.29,
+    "rank": 230.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 230.29,
+   "rank": 230.0,
    "tier": "important",
    "news_only": false
   },
@@ -3987,12 +4201,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2378",
     "origin": "engine",
-    "rank": 230.29,
+    "rank": 230.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 230.29,
+   "rank": 230.0,
    "tier": "important",
    "news_only": false
   },
@@ -4014,12 +4228,12 @@
     "is_news": false,
     "doc_id": "celex-32026D2372",
     "origin": "engine",
-    "rank": 230.29,
+    "rank": 230.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 230.29,
+   "rank": 230.0,
    "tier": "important",
    "news_only": false
   },
@@ -4041,7 +4255,7 @@
     "is_news": false,
     "doc_id": "amla-news-c19461d56dd9",
     "origin": "engine",
-    "rank": 230.14,
+    "rank": 229.86,
     "tier": "important"
    },
    "also": [
@@ -4061,7 +4275,7 @@
     }
    ],
    "size": 3,
-   "rank": 230.14,
+   "rank": 229.86,
    "tier": "important",
    "news_only": false
   },
@@ -4083,7 +4297,7 @@
     "is_news": false,
     "doc_id": "amla-news-97ebd8e06bf4",
     "origin": "engine",
-    "rank": 230.14,
+    "rank": 229.86,
     "tier": "important"
    },
    "also": [
@@ -4103,7 +4317,7 @@
     }
    ],
    "size": 3,
-   "rank": 230.14,
+   "rank": 229.86,
    "tier": "important",
    "news_only": false
   },
@@ -4125,7 +4339,7 @@
     "is_news": false,
     "doc_id": "amla-news-f329fa5cdf36",
     "origin": "engine",
-    "rank": 229.57,
+    "rank": 229.29,
     "tier": "important"
    },
    "also": [
@@ -4138,7 +4352,7 @@
     }
    ],
    "size": 2,
-   "rank": 229.57,
+   "rank": 229.29,
    "tier": "important",
    "news_only": false
   },
@@ -4160,7 +4374,7 @@
     "is_news": false,
     "doc_id": "eba-news-8386049943eb",
     "origin": "engine",
-    "rank": 229.43,
+    "rank": 229.14,
     "tier": "important"
    },
    "also": [
@@ -4173,7 +4387,7 @@
     }
    ],
    "size": 2,
-   "rank": 229.43,
+   "rank": 229.14,
    "tier": "important",
    "news_only": false
   },
@@ -4193,12 +4407,12 @@
     "is_news": false,
     "doc_id": "amla-library-9c75ca82f11c",
     "origin": "engine",
-    "rank": 229.29,
+    "rank": 229.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 229.29,
+   "rank": 229.0,
    "tier": "important",
    "news_only": false
   },
@@ -4218,12 +4432,12 @@
     "is_news": false,
     "doc_id": "ec-aml-international-d93b59608d19",
     "origin": "engine",
-    "rank": 229.14,
+    "rank": 228.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 229.14,
+   "rank": 228.86,
    "tier": "important",
    "news_only": false
   },
@@ -4245,7 +4459,7 @@
     "is_news": false,
     "doc_id": "amla-news-501b504c31aa",
     "origin": "engine",
-    "rank": 228.71,
+    "rank": 228.43,
     "tier": "important"
    },
    "also": [
@@ -4258,7 +4472,7 @@
     }
    ],
    "size": 2,
-   "rank": 228.71,
+   "rank": 228.43,
    "tier": "important",
    "news_only": false
   },
@@ -4279,12 +4493,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 228.71,
+    "rank": 228.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 228.71,
+   "rank": 228.43,
    "tier": "important",
    "news_only": false
   },
@@ -4304,7 +4518,7 @@
     "is_news": false,
     "doc_id": "amla-reports-36e2b2ff3942",
     "origin": "engine",
-    "rank": 228.57,
+    "rank": 228.29,
     "tier": "important"
    },
    "also": [
@@ -4317,7 +4531,7 @@
     }
    ],
    "size": 2,
-   "rank": 228.57,
+   "rank": 228.29,
    "tier": "important",
    "news_only": false
   },
@@ -4338,12 +4552,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 228.57,
+    "rank": 228.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 228.57,
+   "rank": 228.29,
    "tier": "important",
    "news_only": false
   },
@@ -4363,7 +4577,7 @@
     "is_news": false,
     "doc_id": "amla-news-f317b0684222",
     "origin": "engine",
-    "rank": 228.14,
+    "rank": 227.86,
     "tier": "important"
    },
    "also": [
@@ -4376,7 +4590,7 @@
     }
    ],
    "size": 2,
-   "rank": 228.14,
+   "rank": 227.86,
    "tier": "important",
    "news_only": false
   },
@@ -4396,7 +4610,7 @@
     "is_news": false,
     "doc_id": "amla-news-07dea8a5f943",
     "origin": "engine",
-    "rank": 228.14,
+    "rank": 227.86,
     "tier": "important"
    },
    "also": [
@@ -4409,7 +4623,7 @@
     }
    ],
    "size": 2,
-   "rank": 228.14,
+   "rank": 227.86,
    "tier": "important",
    "news_only": false
   },
@@ -4429,7 +4643,7 @@
     "is_news": false,
     "doc_id": "amla-news-567bf8308331",
     "origin": "engine",
-    "rank": 227.71,
+    "rank": 227.43,
     "tier": "important"
    },
    "also": [
@@ -4449,7 +4663,7 @@
     }
    ],
    "size": 3,
-   "rank": 227.71,
+   "rank": 227.43,
    "tier": "important",
    "news_only": false
   },
@@ -4469,7 +4683,7 @@
     "is_news": false,
     "doc_id": "amla-news-b9931ca39b9f",
     "origin": "engine",
-    "rank": 227.57,
+    "rank": 227.29,
     "tier": "important"
    },
    "also": [
@@ -4482,7 +4696,7 @@
     }
    ],
    "size": 2,
-   "rank": 227.57,
+   "rank": 227.29,
    "tier": "important",
    "news_only": false
   },
@@ -4503,12 +4717,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 227.43,
+    "rank": 227.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 227.43,
+   "rank": 227.14,
    "tier": "important",
    "news_only": false
   },
@@ -4529,12 +4743,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 227.43,
+    "rank": 227.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 227.43,
+   "rank": 227.14,
    "tier": "important",
    "news_only": false
   },
@@ -4554,12 +4768,12 @@
     "is_news": false,
     "doc_id": "celex-52026IP0159",
     "origin": "engine",
-    "rank": 227.29,
+    "rank": 227.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 227.29,
+   "rank": 227.0,
    "tier": "important",
    "news_only": false
   },
@@ -4579,7 +4793,7 @@
     "is_news": false,
     "doc_id": "amla-news-8c2eb709ca08",
     "origin": "engine",
-    "rank": 227.14,
+    "rank": 226.86,
     "tier": "important"
    },
    "also": [
@@ -4592,7 +4806,7 @@
     }
    ],
    "size": 2,
-   "rank": 227.14,
+   "rank": 226.86,
    "tier": "important",
    "news_only": false
   },
@@ -4612,7 +4826,7 @@
     "is_news": false,
     "doc_id": "amla-reports-49fe354c0962",
     "origin": "engine",
-    "rank": 227.14,
+    "rank": 226.86,
     "tier": "important"
    },
    "also": [
@@ -4625,7 +4839,7 @@
     }
    ],
    "size": 2,
-   "rank": 227.14,
+   "rank": 226.86,
    "tier": "important",
    "news_only": false
   },
@@ -4645,7 +4859,7 @@
     "is_news": false,
     "doc_id": "amla-news-69b783c5ee7e",
     "origin": "engine",
-    "rank": 226.43,
+    "rank": 226.14,
     "tier": "important"
    },
    "also": [
@@ -4658,7 +4872,7 @@
     }
    ],
    "size": 2,
-   "rank": 226.43,
+   "rank": 226.14,
    "tier": "important",
    "news_only": false
   },
@@ -4680,12 +4894,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 226.43,
+    "rank": 226.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 226.43,
+   "rank": 226.14,
    "tier": "important",
    "news_only": false
   },
@@ -4706,12 +4920,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 226.43,
+    "rank": 226.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 226.43,
+   "rank": 226.14,
    "tier": "important",
    "news_only": false
   },
@@ -4731,7 +4945,7 @@
     "is_news": false,
     "doc_id": "amla-news-cfff4167fd42",
     "origin": "engine",
-    "rank": 226.29,
+    "rank": 226.0,
     "tier": "important"
    },
    "also": [
@@ -4744,7 +4958,7 @@
     }
    ],
    "size": 2,
-   "rank": 226.29,
+   "rank": 226.0,
    "tier": "important",
    "news_only": false
   },
@@ -4764,7 +4978,7 @@
     "is_news": false,
     "doc_id": "amla-library-59cf94b53227",
     "origin": "engine",
-    "rank": 226.29,
+    "rank": 226.0,
     "tier": "important"
    },
    "also": [
@@ -4777,7 +4991,7 @@
     }
    ],
    "size": 2,
-   "rank": 226.29,
+   "rank": 226.0,
    "tier": "important",
    "news_only": false
   },
@@ -4798,12 +5012,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 226.29,
+    "rank": 226.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 226.29,
+   "rank": 226.0,
    "tier": "important",
    "news_only": false
   },
@@ -4824,12 +5038,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 226.29,
+    "rank": 226.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 226.29,
+   "rank": 226.0,
    "tier": "important",
    "news_only": false
   },
@@ -4849,7 +5063,7 @@
     "is_news": false,
     "doc_id": "amla-news-0ab8fede43d1",
     "origin": "engine",
-    "rank": 226.14,
+    "rank": 225.86,
     "tier": "important"
    },
    "also": [
@@ -4862,7 +5076,7 @@
     }
    ],
    "size": 2,
-   "rank": 226.14,
+   "rank": 225.86,
    "tier": "important",
    "news_only": false
   },
@@ -4884,12 +5098,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-a2ddb91ba23e",
     "origin": "engine",
-    "rank": 225.86,
+    "rank": 225.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 225.86,
+   "rank": 225.57,
    "tier": "critical",
    "news_only": false
   },
@@ -4911,12 +5125,12 @@
     "is_news": false,
     "doc_id": "nbb-aml-guidance-2824c1a97323",
     "origin": "engine",
-    "rank": 225.86,
+    "rank": 225.57,
     "tier": "critical"
    },
    "also": [],
    "size": 1,
-   "rank": 225.86,
+   "rank": 225.57,
    "tier": "critical",
    "news_only": false
   },
@@ -4938,12 +5152,12 @@
     "is_news": false,
     "doc_id": "",
     "origin": "engine",
-    "rank": 225.29,
+    "rank": 225.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.29,
+   "rank": 225.0,
    "tier": "important",
    "news_only": false
   },
@@ -4964,12 +5178,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.14,
+    "rank": 224.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.14,
+   "rank": 224.86,
    "tier": "important",
    "news_only": false
   },
@@ -4990,12 +5204,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.14,
+    "rank": 224.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.14,
+   "rank": 224.86,
    "tier": "important",
    "news_only": false
   },
@@ -5016,12 +5230,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.14,
+    "rank": 224.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.14,
+   "rank": 224.86,
    "tier": "important",
    "news_only": false
   },
@@ -5042,12 +5256,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.14,
+    "rank": 224.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.14,
+   "rank": 224.86,
    "tier": "important",
    "news_only": false
   },
@@ -5068,12 +5282,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 225.14,
+    "rank": 224.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 225.14,
+   "rank": 224.86,
    "tier": "important",
    "news_only": false
   },
@@ -5093,7 +5307,7 @@
     "is_news": false,
     "doc_id": "amla-news-2792009b59d1",
     "origin": "engine",
-    "rank": 224.43,
+    "rank": 224.14,
     "tier": "important"
    },
    "also": [
@@ -5106,7 +5320,7 @@
     }
    ],
    "size": 2,
-   "rank": 224.43,
+   "rank": 224.14,
    "tier": "important",
    "news_only": false
   },
@@ -5127,12 +5341,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 224.43,
+    "rank": 224.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 224.43,
+   "rank": 224.14,
    "tier": "important",
    "news_only": false
   },
@@ -5152,7 +5366,7 @@
     "is_news": false,
     "doc_id": "amla-news-8c712d4c9fa0",
     "origin": "engine",
-    "rank": 223.71,
+    "rank": 223.43,
     "tier": "important"
    },
    "also": [
@@ -5165,7 +5379,7 @@
     }
    ],
    "size": 2,
-   "rank": 223.71,
+   "rank": 223.43,
    "tier": "important",
    "news_only": false
   },
@@ -5185,12 +5399,12 @@
     "is_news": false,
     "doc_id": "amla-library-cd27b232a75d",
     "origin": "engine",
-    "rank": 223.71,
+    "rank": 223.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.71,
+   "rank": 223.43,
    "tier": "important",
    "news_only": false
   },
@@ -5212,7 +5426,7 @@
     "is_news": false,
     "doc_id": "eba-news-9e1e23e0ddaa",
     "origin": "engine",
-    "rank": 223.43,
+    "rank": 223.14,
     "tier": "important"
    },
    "also": [
@@ -5225,7 +5439,7 @@
     }
    ],
    "size": 2,
-   "rank": 223.43,
+   "rank": 223.14,
    "tier": "important",
    "news_only": false
   },
@@ -5246,12 +5460,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.43,
+    "rank": 223.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.43,
+   "rank": 223.14,
    "tier": "important",
    "news_only": false
   },
@@ -5272,12 +5486,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.43,
+    "rank": 223.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.43,
+   "rank": 223.14,
    "tier": "important",
    "news_only": false
   },
@@ -5298,12 +5512,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.29,
+    "rank": 223.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.29,
+   "rank": 223.0,
    "tier": "important",
    "news_only": false
   },
@@ -5324,12 +5538,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.29,
+    "rank": 223.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.29,
+   "rank": 223.0,
    "tier": "important",
    "news_only": false
   },
@@ -5350,12 +5564,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.29,
+    "rank": 223.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.29,
+   "rank": 223.0,
    "tier": "important",
    "news_only": false
   },
@@ -5376,12 +5590,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.29,
+    "rank": 223.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.29,
+   "rank": 223.0,
    "tier": "important",
    "news_only": false
   },
@@ -5402,12 +5616,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.29,
+    "rank": 223.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.29,
+   "rank": 223.0,
    "tier": "important",
    "news_only": false
   },
@@ -5427,7 +5641,7 @@
     "is_news": false,
     "doc_id": "amla-news-f788b3addd04",
     "origin": "engine",
-    "rank": 223.14,
+    "rank": 222.86,
     "tier": "important"
    },
    "also": [
@@ -5440,7 +5654,7 @@
     }
    ],
    "size": 2,
-   "rank": 223.14,
+   "rank": 222.86,
    "tier": "important",
    "news_only": false
   },
@@ -5461,12 +5675,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.14,
+    "rank": 222.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.14,
+   "rank": 222.86,
    "tier": "important",
    "news_only": false
   },
@@ -5487,12 +5701,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 223.14,
+    "rank": 222.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.14,
+   "rank": 222.86,
    "tier": "important",
    "news_only": false
   },
@@ -5513,12 +5727,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 223.14,
+    "rank": 222.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.14,
+   "rank": 222.86,
    "tier": "important",
    "news_only": false
   },
@@ -5539,12 +5753,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.71,
    "tier": "important",
    "news_only": false
   },
@@ -5565,12 +5779,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.71,
    "tier": "important",
    "news_only": false
   },
@@ -5591,12 +5805,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.71,
    "tier": "important",
    "news_only": false
   },
@@ -5617,12 +5831,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.71,
    "tier": "important",
    "news_only": false
   },
@@ -5643,12 +5857,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.71,
    "tier": "important",
    "news_only": false
   },
@@ -5669,12 +5883,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.71,
    "tier": "important",
    "news_only": false
   },
@@ -5695,12 +5909,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.71,
    "tier": "important",
    "news_only": false
   },
@@ -5721,12 +5935,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.71,
    "tier": "important",
    "news_only": false
   },
@@ -5747,12 +5961,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.71,
    "tier": "important",
    "news_only": false
   },
@@ -5773,12 +5987,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.71,
    "tier": "important",
    "news_only": false
   },
@@ -5799,12 +6013,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 223.0,
+    "rank": 222.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 223.0,
+   "rank": 222.71,
    "tier": "important",
    "news_only": false
   },
@@ -5824,7 +6038,7 @@
     "is_news": false,
     "doc_id": "amla-news-25ba5b2df2f3",
     "origin": "engine",
-    "rank": 222.71,
+    "rank": 222.43,
     "tier": "important"
    },
    "also": [
@@ -5837,7 +6051,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.71,
+   "rank": 222.43,
    "tier": "important",
    "news_only": false
   },
@@ -5858,12 +6072,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.57,
+    "rank": 222.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.57,
+   "rank": 222.29,
    "tier": "important",
    "news_only": false
   },
@@ -5884,12 +6098,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.57,
+    "rank": 222.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.57,
+   "rank": 222.29,
    "tier": "important",
    "news_only": false
   },
@@ -5910,12 +6124,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.57,
+    "rank": 222.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.57,
+   "rank": 222.29,
    "tier": "important",
    "news_only": false
   },
@@ -5935,7 +6149,7 @@
     "is_news": false,
     "doc_id": "amla-news-bb51330afd2e",
     "origin": "engine",
-    "rank": 222.43,
+    "rank": 222.14,
     "tier": "important"
    },
    "also": [
@@ -5948,7 +6162,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.43,
+   "rank": 222.14,
    "tier": "important",
    "news_only": false
   },
@@ -5970,7 +6184,7 @@
     "is_news": false,
     "doc_id": "amla-news-c97a25fb94e1",
     "origin": "engine",
-    "rank": 222.43,
+    "rank": 222.14,
     "tier": "important"
    },
    "also": [
@@ -5983,7 +6197,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.43,
+   "rank": 222.14,
    "tier": "important",
    "news_only": false
   },
@@ -6004,7 +6218,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.43,
+    "rank": 222.14,
     "tier": "important"
    },
    "also": [
@@ -6017,7 +6231,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.43,
+   "rank": 222.14,
    "tier": "important",
    "news_only": false
   },
@@ -6038,7 +6252,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.43,
+    "rank": 222.14,
     "tier": "important"
    },
    "also": [
@@ -6051,7 +6265,7 @@
     }
    ],
    "size": 2,
-   "rank": 222.43,
+   "rank": 222.14,
    "tier": "important",
    "news_only": false
   },
@@ -6072,12 +6286,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.43,
+    "rank": 222.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.43,
+   "rank": 222.14,
    "tier": "important",
    "news_only": false
   },
@@ -6098,12 +6312,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 222.43,
+    "rank": 222.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 222.43,
+   "rank": 222.14,
    "tier": "important",
    "news_only": false
   },
@@ -6124,12 +6338,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 221.57,
+    "rank": 221.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.57,
+   "rank": 221.29,
    "tier": "important",
    "news_only": false
   },
@@ -6150,12 +6364,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 221.14,
+    "rank": 220.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.14,
+   "rank": 220.86,
    "tier": "important",
    "news_only": false
   },
@@ -6176,12 +6390,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 221.14,
+    "rank": 220.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.14,
+   "rank": 220.86,
    "tier": "important",
    "news_only": false
   },
@@ -6202,12 +6416,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 221.14,
+    "rank": 220.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.14,
+   "rank": 220.86,
    "tier": "important",
    "news_only": false
   },
@@ -6228,12 +6442,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 221.0,
+    "rank": 220.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.0,
+   "rank": 220.71,
    "tier": "important",
    "news_only": false
   },
@@ -6254,12 +6468,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 221.0,
+    "rank": 220.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.0,
+   "rank": 220.71,
    "tier": "important",
    "news_only": false
   },
@@ -6280,12 +6494,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 221.0,
+    "rank": 220.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.0,
+   "rank": 220.71,
    "tier": "important",
    "news_only": false
   },
@@ -6306,12 +6520,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 221.0,
+    "rank": 220.71,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 221.0,
+   "rank": 220.71,
    "tier": "important",
    "news_only": false
   },
@@ -6331,7 +6545,7 @@
     "is_news": false,
     "doc_id": "amla-news-c2518b65d16a",
     "origin": "engine",
-    "rank": 220.71,
+    "rank": 220.43,
     "tier": "important"
    },
    "also": [
@@ -6344,7 +6558,7 @@
     }
    ],
    "size": 2,
-   "rank": 220.71,
+   "rank": 220.43,
    "tier": "important",
    "news_only": false
   },
@@ -6364,7 +6578,7 @@
     "is_news": false,
     "doc_id": "amla-news-cdc99a25a64b",
     "origin": "engine",
-    "rank": 220.57,
+    "rank": 220.29,
     "tier": "important"
    },
    "also": [
@@ -6377,7 +6591,7 @@
     }
    ],
    "size": 2,
-   "rank": 220.57,
+   "rank": 220.29,
    "tier": "important",
    "news_only": false
   },
@@ -6398,7 +6612,7 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 220.57,
+    "rank": 220.29,
     "tier": "important"
    },
    "also": [
@@ -6411,7 +6625,7 @@
     }
    ],
    "size": 2,
-   "rank": 220.57,
+   "rank": 220.29,
    "tier": "important",
    "news_only": false
   },
@@ -6431,7 +6645,7 @@
     "is_news": false,
     "doc_id": "amla-news-2e337f7ab926",
     "origin": "engine",
-    "rank": 220.43,
+    "rank": 220.14,
     "tier": "important"
    },
    "also": [
@@ -6444,7 +6658,7 @@
     }
    ],
    "size": 2,
-   "rank": 220.43,
+   "rank": 220.14,
    "tier": "important",
    "news_only": false
   },
@@ -6464,12 +6678,12 @@
     "is_news": false,
     "doc_id": "amla-library-38ddd130dcf9",
     "origin": "engine",
-    "rank": 220.43,
+    "rank": 220.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 220.43,
+   "rank": 220.14,
    "tier": "important",
    "news_only": false
   },
@@ -6490,7 +6704,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 220.43,
+    "rank": 220.14,
     "tier": "important"
    },
    "also": [
@@ -6503,7 +6717,7 @@
     }
    ],
    "size": 2,
-   "rank": 220.43,
+   "rank": 220.14,
    "tier": "important",
    "news_only": false
   },
@@ -6524,7 +6738,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 220.43,
+    "rank": 220.14,
     "tier": "important"
    },
    "also": [
@@ -6537,7 +6751,7 @@
     }
    ],
    "size": 2,
-   "rank": 220.43,
+   "rank": 220.14,
    "tier": "important",
    "news_only": false
   },
@@ -6557,7 +6771,7 @@
     "is_news": false,
     "doc_id": "amla-news-6777126e95c2",
     "origin": "engine",
-    "rank": 220.29,
+    "rank": 220.0,
     "tier": "important"
    },
    "also": [
@@ -6570,7 +6784,7 @@
     }
    ],
    "size": 2,
-   "rank": 220.29,
+   "rank": 220.0,
    "tier": "important",
    "news_only": false
   },
@@ -6590,7 +6804,7 @@
     "is_news": false,
     "doc_id": "amla-news-55bc303d93b0",
     "origin": "engine",
-    "rank": 220.29,
+    "rank": 220.0,
     "tier": "important"
    },
    "also": [
@@ -6603,7 +6817,7 @@
     }
    ],
    "size": 2,
-   "rank": 220.29,
+   "rank": 220.0,
    "tier": "important",
    "news_only": false
   },
@@ -6625,7 +6839,7 @@
     "is_news": false,
     "doc_id": "amla-news-fcba9a8ef8a6",
     "origin": "engine",
-    "rank": 220.29,
+    "rank": 220.0,
     "tier": "important"
    },
    "also": [
@@ -6638,7 +6852,7 @@
     }
    ],
    "size": 2,
-   "rank": 220.29,
+   "rank": 220.0,
    "tier": "important",
    "news_only": false
   },
@@ -6648,110 +6862,6 @@
     "title": "CELEX:32026R2138: Council Implementing Regulation (EU) 2026/2138 of 22 September 2026 implementing Article 11(4) of Regulation (EU) No 753/2011 concerning restrictive measures directed against certain individuals, groups, undertakings and entities in view of the situation in Afghanistan",
     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2138",
     "date": "2026-09-22",
-    "authority": "EUR-Lex — Official Journal L",
-    "source": "eurlex_ojl",
-    "type": "legislation",
-    "status": "binding",
-    "topics": [
-     "sanctions"
-    ],
-    "in_scope": true,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 220.29,
-    "tier": "important"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 220.29,
-   "tier": "important",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-0c6989ec38bcde18a98c1bad507e479c",
-    "title": "CELEX:32026D2137: Council Implementing Decision (CFSP) 2026/2137 of 22 September 2026 implementing Decision 2011/486/CFSP concerning restrictive measures directed against certain individuals, groups, undertakings and entities in view of the situation in Afghanistan",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2137",
-    "date": "2026-09-22",
-    "authority": "EUR-Lex — Official Journal L",
-    "source": "eurlex_ojl",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [
-     "sanctions"
-    ],
-    "in_scope": true,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 220.29,
-    "tier": "important"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 220.29,
-   "tier": "important",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-a9c7e0a86fd8440359ea8c2466032b66",
-    "title": "CELEX:32026R2160: Council Implementing Regulation (EU) 2026/2160 of 22 September 2026 implementing Regulation (EU) No 269/2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2160",
-    "date": "2026-09-21",
-    "authority": "EUR-Lex — Official Journal L",
-    "source": "eurlex_ojl",
-    "type": "legislation",
-    "status": "binding",
-    "topics": [
-     "sanctions"
-    ],
-    "in_scope": true,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 220.14,
-    "tier": "important"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 220.14,
-   "tier": "important",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-1b59c0667d7919631d40e92ddcff0073",
-    "title": "CELEX:32026D2161: Council Decision (CFSP) 2026/2161 of 22 September 2026 amending Decision 2014/145/CFSP concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2161",
-    "date": "2026-09-21",
-    "authority": "EUR-Lex — Official Journal L",
-    "source": "eurlex_ojl",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [
-     "sanctions"
-    ],
-    "in_scope": true,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 220.14,
-    "tier": "important"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 220.14,
-   "tier": "important",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-9746edbac760fbd1d9cbf1e03c6ce467",
-    "title": "CELEX:32026R2143: Commission Implementing Regulation (EU) 2026/2143 of 18 September 2026 amending for the 361st time Council Regulation (EC) No 881/2002 imposing certain specific restrictive measures directed against certain persons and entities associated with the ISIL (Da'esh) and Al-Qaida organisations",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2143",
-    "date": "2026-09-20",
     "authority": "EUR-Lex — Official Journal L",
     "source": "eurlex_ojl",
     "type": "legislation",
@@ -6774,6 +6884,110 @@
   },
   {
    "lead": {
+    "id": "legacy-0c6989ec38bcde18a98c1bad507e479c",
+    "title": "CELEX:32026D2137: Council Implementing Decision (CFSP) 2026/2137 of 22 September 2026 implementing Decision 2011/486/CFSP concerning restrictive measures directed against certain individuals, groups, undertakings and entities in view of the situation in Afghanistan",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2137",
+    "date": "2026-09-22",
+    "authority": "EUR-Lex — Official Journal L",
+    "source": "eurlex_ojl",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 220.0,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 220.0,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-a9c7e0a86fd8440359ea8c2466032b66",
+    "title": "CELEX:32026R2160: Council Implementing Regulation (EU) 2026/2160 of 22 September 2026 implementing Regulation (EU) No 269/2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2160",
+    "date": "2026-09-21",
+    "authority": "EUR-Lex — Official Journal L",
+    "source": "eurlex_ojl",
+    "type": "legislation",
+    "status": "binding",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 219.86,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 219.86,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-1b59c0667d7919631d40e92ddcff0073",
+    "title": "CELEX:32026D2161: Council Decision (CFSP) 2026/2161 of 22 September 2026 amending Decision 2014/145/CFSP concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2161",
+    "date": "2026-09-21",
+    "authority": "EUR-Lex — Official Journal L",
+    "source": "eurlex_ojl",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 219.86,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 219.86,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-9746edbac760fbd1d9cbf1e03c6ce467",
+    "title": "CELEX:32026R2143: Commission Implementing Regulation (EU) 2026/2143 of 18 September 2026 amending for the 361st time Council Regulation (EC) No 881/2002 imposing certain specific restrictive measures directed against certain persons and entities associated with the ISIL (Da'esh) and Al-Qaida organisations",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2143",
+    "date": "2026-09-20",
+    "authority": "EUR-Lex — Official Journal L",
+    "source": "eurlex_ojl",
+    "type": "legislation",
+    "status": "binding",
+    "topics": [
+     "sanctions"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 219.71,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 219.71,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
     "id": "amla-library-ff54c0d692f3",
     "title": "News Announcement_SDD_GL",
     "url": "https://www.amla.europa.eu/document/download/af293466-527f-4cfd-950b-d165a08a2678_en?filename=News%20Announcement%20-%20SDD%20GL.pdf",
@@ -6788,12 +7002,12 @@
     "is_news": false,
     "doc_id": "amla-library-ff54c0d692f3",
     "origin": "engine",
-    "rank": 219.71,
+    "rank": 219.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 219.71,
+   "rank": 219.43,
    "tier": "important",
    "news_only": false
   },
@@ -6813,12 +7027,12 @@
     "is_news": false,
     "doc_id": "amla-library-c8c0f6f109b2",
     "origin": "engine",
-    "rank": 219.71,
+    "rank": 219.43,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 219.71,
+   "rank": 219.43,
    "tier": "important",
    "news_only": false
   },
@@ -6840,7 +7054,7 @@
     "is_news": false,
     "doc_id": "amla-news-b87f876ecb19",
     "origin": "engine",
-    "rank": 219.71,
+    "rank": 219.43,
     "tier": "important"
    },
    "also": [
@@ -6853,7 +7067,7 @@
     }
    ],
    "size": 2,
-   "rank": 219.71,
+   "rank": 219.43,
    "tier": "important",
    "news_only": false
   },
@@ -6873,7 +7087,7 @@
     "is_news": false,
     "doc_id": "amla-news-0fee8ddae26e",
     "origin": "engine",
-    "rank": 219.57,
+    "rank": 219.29,
     "tier": "important"
    },
    "also": [
@@ -6900,7 +7114,7 @@
     }
    ],
    "size": 4,
-   "rank": 219.57,
+   "rank": 219.29,
    "tier": "important",
    "news_only": false
   },
@@ -6920,7 +7134,7 @@
     "is_news": false,
     "doc_id": "amla-news-5d411692ff70",
     "origin": "engine",
-    "rank": 219.57,
+    "rank": 219.29,
     "tier": "important"
    },
    "also": [
@@ -6940,7 +7154,7 @@
     }
    ],
    "size": 3,
-   "rank": 219.57,
+   "rank": 219.29,
    "tier": "important",
    "news_only": false
   },
@@ -6960,12 +7174,12 @@
     "is_news": false,
     "doc_id": "amla-library-eb900769d03c",
     "origin": "engine",
-    "rank": 219.57,
+    "rank": 219.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 219.57,
+   "rank": 219.29,
    "tier": "important",
    "news_only": false
   },
@@ -6986,12 +7200,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 219.57,
+    "rank": 219.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 219.57,
+   "rank": 219.29,
    "tier": "important",
    "news_only": false
   },
@@ -7013,12 +7227,12 @@
     "is_news": false,
     "doc_id": "amla-news-672f202ee9be",
     "origin": "engine",
-    "rank": 219.43,
+    "rank": 219.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 219.43,
+   "rank": 219.14,
    "tier": "important",
    "news_only": false
   },
@@ -7039,12 +7253,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 219.14,
+    "rank": 218.86,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 219.14,
+   "rank": 218.86,
    "tier": "important",
    "news_only": false
   },
@@ -7064,7 +7278,7 @@
     "is_news": false,
     "doc_id": "amla-news-16f9ae59ea35",
     "origin": "engine",
-    "rank": 218.43,
+    "rank": 218.14,
     "tier": "important"
    },
    "also": [
@@ -7077,7 +7291,7 @@
     }
    ],
    "size": 2,
-   "rank": 218.43,
+   "rank": 218.14,
    "tier": "important",
    "news_only": false
   },
@@ -7097,12 +7311,12 @@
     "is_news": false,
     "doc_id": "amla-library-7e6bbdde4a21",
     "origin": "engine",
-    "rank": 218.43,
+    "rank": 218.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 218.43,
+   "rank": 218.14,
    "tier": "important",
    "news_only": false
   },
@@ -7122,12 +7336,12 @@
     "is_news": false,
     "doc_id": "amla-news-6f6fe2c360a2",
     "origin": "engine",
-    "rank": 217.43,
+    "rank": 217.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 217.43,
+   "rank": 217.14,
    "tier": "important",
    "news_only": false
   },
@@ -7147,12 +7361,12 @@
     "is_news": false,
     "doc_id": "amla-library-656e536eb6b4",
     "origin": "engine",
-    "rank": 217.43,
+    "rank": 217.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 217.43,
+   "rank": 217.14,
    "tier": "important",
    "news_only": false
   },
@@ -7172,12 +7386,12 @@
     "is_news": false,
     "doc_id": "amla-news-6354ca0b6f00",
     "origin": "engine",
-    "rank": 216.57,
+    "rank": 216.29,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 216.57,
+   "rank": 216.29,
    "tier": "important",
    "news_only": false
   },
@@ -7198,12 +7412,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 216.43,
+    "rank": 216.14,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 216.43,
+   "rank": 216.14,
    "tier": "important",
    "news_only": false
   },
@@ -7224,7 +7438,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 215.71,
+    "rank": 215.43,
     "tier": "important"
    },
    "also": [
@@ -7237,7 +7451,7 @@
     }
    ],
    "size": 2,
-   "rank": 215.71,
+   "rank": 215.43,
    "tier": "important",
    "news_only": false
   },
@@ -7259,12 +7473,12 @@
     "is_news": false,
     "doc_id": "amla-library-427903da878f",
     "origin": "engine",
-    "rank": 215.29,
+    "rank": 215.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 215.29,
+   "rank": 215.0,
    "tier": "important",
    "news_only": false
   },
@@ -7284,7 +7498,7 @@
     "is_news": false,
     "doc_id": "amla-library-69f6d9e46e55",
     "origin": "engine",
-    "rank": 213.29,
+    "rank": 213.0,
     "tier": "important"
    },
    "also": [
@@ -7297,7 +7511,7 @@
     }
    ],
    "size": 2,
-   "rank": 213.29,
+   "rank": 213.0,
    "tier": "important",
    "news_only": false
   },
@@ -7317,12 +7531,12 @@
     "is_news": false,
     "doc_id": "amla-library-04c336501f91",
     "origin": "engine",
-    "rank": 213.29,
+    "rank": 213.0,
     "tier": "important"
    },
    "also": [],
    "size": 1,
-   "rank": 213.29,
+   "rank": 213.0,
    "tier": "important",
    "news_only": false
   },
@@ -7341,12 +7555,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 180.29,
+    "rank": 180.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 180.29,
+   "rank": 180.0,
    "tier": "info",
    "news_only": false
   },
@@ -7365,12 +7579,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 178.57,
+    "rank": 178.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 178.57,
+   "rank": 178.29,
    "tier": "info",
    "news_only": false
   },
@@ -7389,12 +7603,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 177.57,
+    "rank": 177.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 177.57,
+   "rank": 177.29,
    "tier": "info",
    "news_only": false
   },
@@ -7413,12 +7627,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 177.57,
+    "rank": 177.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 177.57,
+   "rank": 177.29,
    "tier": "info",
    "news_only": false
   },
@@ -7437,12 +7651,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 177.57,
+    "rank": 177.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 177.57,
+   "rank": 177.29,
    "tier": "info",
    "news_only": false
   },
@@ -7461,7 +7675,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 177.29,
+    "rank": 177.0,
     "tier": "info"
    },
    "also": [
@@ -7474,7 +7688,7 @@
     }
    ],
    "size": 2,
-   "rank": 177.29,
+   "rank": 177.0,
    "tier": "info",
    "news_only": false
   },
@@ -7493,12 +7707,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 177.29,
+    "rank": 177.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 177.29,
+   "rank": 177.0,
    "tier": "info",
    "news_only": false
   },
@@ -7517,12 +7731,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 176.57,
+    "rank": 176.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 176.57,
+   "rank": 176.29,
    "tier": "info",
    "news_only": false
   },
@@ -7541,12 +7755,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 172.0,
+    "rank": 171.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 172.0,
+   "rank": 171.71,
    "tier": "info",
    "news_only": false
   },
@@ -7565,12 +7779,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 171.57,
+    "rank": 171.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 171.57,
+   "rank": 171.29,
    "tier": "info",
    "news_only": false
   },
@@ -7589,12 +7803,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 171.29,
+    "rank": 171.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 171.29,
+   "rank": 171.0,
    "tier": "info",
    "news_only": false
   },
@@ -7613,12 +7827,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 171.29,
+    "rank": 171.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 171.29,
+   "rank": 171.0,
    "tier": "info",
    "news_only": false
   },
@@ -7637,12 +7851,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 170.43,
+    "rank": 170.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 170.43,
+   "rank": 170.14,
    "tier": "info",
    "news_only": false
   },
@@ -7661,12 +7875,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 169.14,
+    "rank": 168.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 169.14,
+   "rank": 168.86,
    "tier": "info",
    "news_only": false
   },
@@ -7685,12 +7899,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 169.14,
+    "rank": 168.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 169.14,
+   "rank": 168.86,
    "tier": "info",
    "news_only": false
   },
@@ -7709,12 +7923,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 168.14,
+    "rank": 167.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 168.14,
+   "rank": 167.86,
    "tier": "info",
    "news_only": false
   },
@@ -7733,12 +7947,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 164.57,
+    "rank": 164.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 164.57,
+   "rank": 164.29,
    "tier": "info",
    "news_only": false
   },
@@ -7757,12 +7971,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 164.43,
+    "rank": 164.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 164.43,
+   "rank": 164.14,
    "tier": "info",
    "news_only": false
   },
@@ -7781,12 +7995,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 162.0,
+    "rank": 161.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 162.0,
+   "rank": 161.71,
    "tier": "info",
    "news_only": false
   },
@@ -7805,7 +8019,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 161.43,
+    "rank": 161.14,
     "tier": "info"
    },
    "also": [
@@ -7818,7 +8032,7 @@
     }
    ],
    "size": 2,
-   "rank": 161.43,
+   "rank": 161.14,
    "tier": "info",
    "news_only": false
   },
@@ -7837,12 +8051,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.57,
+    "rank": 160.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 160.57,
+   "rank": 160.29,
    "tier": "info",
    "news_only": false
   },
@@ -7861,12 +8075,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.43,
+    "rank": 160.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 160.43,
+   "rank": 160.14,
    "tier": "info",
    "news_only": false
   },
@@ -7885,7 +8099,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.29,
+    "rank": 160.0,
     "tier": "info"
    },
    "also": [
@@ -7898,7 +8112,7 @@
     }
    ],
    "size": 2,
-   "rank": 160.29,
+   "rank": 160.0,
    "tier": "info",
    "news_only": false
   },
@@ -7917,12 +8131,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.29,
+    "rank": 160.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 160.29,
+   "rank": 160.0,
    "tier": "info",
    "news_only": false
   },
@@ -7941,12 +8155,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.29,
+    "rank": 160.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 160.29,
+   "rank": 160.0,
    "tier": "info",
    "news_only": false
   },
@@ -7965,12 +8179,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.29,
+    "rank": 160.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 160.29,
+   "rank": 160.0,
    "tier": "info",
    "news_only": false
   },
@@ -7989,12 +8203,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.29,
+    "rank": 160.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 160.29,
+   "rank": 160.0,
    "tier": "info",
    "news_only": false
   },
@@ -8013,7 +8227,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.29,
+    "rank": 160.0,
     "tier": "info"
    },
    "also": [
@@ -8026,7 +8240,7 @@
     }
    ],
    "size": 2,
-   "rank": 160.29,
+   "rank": 160.0,
    "tier": "info",
    "news_only": false
   },
@@ -8045,12 +8259,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.29,
+    "rank": 160.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 160.29,
+   "rank": 160.0,
    "tier": "info",
    "news_only": false
   },
@@ -8069,12 +8283,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.14,
+    "rank": 159.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 160.14,
+   "rank": 159.86,
    "tier": "info",
    "news_only": false
   },
@@ -8093,12 +8307,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 160.14,
+    "rank": 159.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 160.14,
+   "rank": 159.86,
    "tier": "info",
    "news_only": false
   },
@@ -8117,12 +8331,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 159.57,
+    "rank": 159.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 159.57,
+   "rank": 159.29,
    "tier": "info",
    "news_only": false
   },
@@ -8141,12 +8355,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 158.71,
+    "rank": 158.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 158.71,
+   "rank": 158.43,
    "tier": "info",
    "news_only": false
   },
@@ -8165,12 +8379,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 158.71,
+    "rank": 158.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 158.71,
+   "rank": 158.43,
    "tier": "info",
    "news_only": false
   },
@@ -8189,12 +8403,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 157.43,
+    "rank": 157.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 157.43,
+   "rank": 157.14,
    "tier": "info",
    "news_only": false
   },
@@ -8213,12 +8427,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 157.43,
+    "rank": 157.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 157.43,
+   "rank": 157.14,
    "tier": "info",
    "news_only": false
   },
@@ -8237,12 +8451,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 157.29,
+    "rank": 157.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 157.29,
+   "rank": 157.0,
    "tier": "info",
    "news_only": false
   },
@@ -8261,12 +8475,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 156.57,
+    "rank": 156.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 156.57,
+   "rank": 156.29,
    "tier": "info",
    "news_only": false
   },
@@ -8285,12 +8499,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 155.14,
+    "rank": 154.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 155.14,
+   "rank": 154.86,
    "tier": "info",
    "news_only": false
   },
@@ -8309,7 +8523,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 154.43,
+    "rank": 154.14,
     "tier": "info"
    },
    "also": [
@@ -8322,7 +8536,7 @@
     }
    ],
    "size": 2,
-   "rank": 154.43,
+   "rank": 154.14,
    "tier": "info",
    "news_only": false
   },
@@ -8341,12 +8555,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 152.57,
+    "rank": 152.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 152.57,
+   "rank": 152.29,
    "tier": "info",
    "news_only": false
   },
@@ -8365,12 +8579,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 141.71,
+    "rank": 141.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 141.71,
+   "rank": 141.43,
    "tier": "info",
    "news_only": false
   },
@@ -8389,12 +8603,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 141.71,
+    "rank": 141.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 141.71,
+   "rank": 141.43,
    "tier": "info",
    "news_only": false
   },
@@ -8413,12 +8627,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 141.71,
+    "rank": 141.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 141.71,
+   "rank": 141.43,
    "tier": "info",
    "news_only": false
   },
@@ -8437,12 +8651,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 141.71,
+    "rank": 141.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 141.71,
+   "rank": 141.43,
    "tier": "info",
    "news_only": false
   },
@@ -8461,12 +8675,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 141.71,
+    "rank": 141.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 141.71,
+   "rank": 141.43,
    "tier": "info",
    "news_only": false
   },
@@ -8485,12 +8699,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 141.71,
+    "rank": 141.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 141.71,
+   "rank": 141.43,
    "tier": "info",
    "news_only": false
   },
@@ -8509,12 +8723,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 141.71,
+    "rank": 141.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 141.71,
+   "rank": 141.43,
    "tier": "info",
    "news_only": false
   },
@@ -8533,7 +8747,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 141.57,
+    "rank": 141.29,
     "tier": "info"
    },
    "also": [
@@ -8546,7 +8760,7 @@
     }
    ],
    "size": 2,
-   "rank": 141.57,
+   "rank": 141.29,
    "tier": "info",
    "news_only": false
   },
@@ -8565,12 +8779,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 140.71,
+    "rank": 140.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 140.71,
+   "rank": 140.43,
    "tier": "info",
    "news_only": false
   },
@@ -8589,12 +8803,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 139.71,
+    "rank": 139.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 139.71,
+   "rank": 139.43,
    "tier": "info",
    "news_only": false
   },
@@ -8613,12 +8827,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 139.71,
+    "rank": 139.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 139.71,
+   "rank": 139.43,
    "tier": "info",
    "news_only": false
   },
@@ -8637,12 +8851,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 138.57,
+    "rank": 138.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 138.57,
+   "rank": 138.29,
    "tier": "info",
    "news_only": false
   },
@@ -8661,12 +8875,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 136.71,
+    "rank": 136.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 136.71,
+   "rank": 136.43,
    "tier": "info",
    "news_only": false
   },
@@ -8685,12 +8899,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 136.71,
+    "rank": 136.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 136.71,
+   "rank": 136.43,
    "tier": "info",
    "news_only": false
   },
@@ -8709,12 +8923,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 135.71,
+    "rank": 135.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 135.71,
+   "rank": 135.43,
    "tier": "info",
    "news_only": false
   },
@@ -8733,12 +8947,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 135.71,
+    "rank": 135.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 135.71,
+   "rank": 135.43,
    "tier": "info",
    "news_only": false
   },
@@ -8757,12 +8971,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 135.71,
+    "rank": 135.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 135.71,
+   "rank": 135.43,
    "tier": "info",
    "news_only": false
   },
@@ -8781,12 +8995,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 135.71,
+    "rank": 135.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 135.71,
+   "rank": 135.43,
    "tier": "info",
    "news_only": false
   },
@@ -8805,12 +9019,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 135.71,
+    "rank": 135.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 135.71,
+   "rank": 135.43,
    "tier": "info",
    "news_only": false
   },
@@ -8829,12 +9043,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 135.71,
+    "rank": 135.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 135.71,
+   "rank": 135.43,
    "tier": "info",
    "news_only": false
   },
@@ -8853,12 +9067,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 135.71,
+    "rank": 135.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 135.71,
+   "rank": 135.43,
    "tier": "info",
    "news_only": false
   },
@@ -8877,12 +9091,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 135.71,
+    "rank": 135.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 135.71,
+   "rank": 135.43,
    "tier": "info",
    "news_only": false
   },
@@ -8901,12 +9115,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 135.71,
+    "rank": 135.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 135.71,
+   "rank": 135.43,
    "tier": "info",
    "news_only": false
   },
@@ -8925,12 +9139,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 135.71,
+    "rank": 135.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 135.71,
+   "rank": 135.43,
    "tier": "info",
    "news_only": false
   },
@@ -8949,12 +9163,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 134.71,
+    "rank": 134.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 134.71,
+   "rank": 134.43,
    "tier": "info",
    "news_only": false
   },
@@ -8973,12 +9187,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 132.71,
+    "rank": 132.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 132.71,
+   "rank": 132.43,
    "tier": "info",
    "news_only": false
   },
@@ -8997,12 +9211,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 132.71,
+    "rank": 132.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 132.71,
+   "rank": 132.43,
    "tier": "info",
    "news_only": false
   },
@@ -9021,12 +9235,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 132.71,
+    "rank": 132.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 132.71,
+   "rank": 132.43,
    "tier": "info",
    "news_only": false
   },
@@ -9045,12 +9259,188 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 132.71,
+    "rank": 132.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 132.71,
+   "rank": 132.43,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-0d11e5ccedb8e61386211942d908baf0",
+    "title": "ESMA publishes its data-based assessment of the structure of EU equity markets",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets",
+    "date": "2026-12-15",
+    "authority": "ESMA",
+    "source": "esma_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 130.0,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 130.0,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-986cfe4cece2aaf3b515bd350d5a586d",
+    "title": "The EBA completes the initial validation of ISDA SIMM and publishes key regulatory products on initial margin authorisation",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-completes-initial-validation-isda-simm-and-publishes-key-regulatory-products-initial-margin",
+    "date": "2026-12-14",
+    "authority": "EBA",
+    "source": "eba_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.86,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.86,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-268277b06e0f271da778b9260d59b2a2",
+    "title": "The EBA confirms that existing mappings apply to credit ratings excluding government support",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support",
+    "date": "2026-12-14",
+    "authority": "EBA",
+    "source": "eba_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.86,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.86,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-edf8e2aeef8b78437d176d7dfcafeee5",
+    "title": "Letter from Claudia Buch, Chair of the Supervisory Board, to Mr Emmanouil Fragkos, MEP, on banking supervision",
+    "url": "https://www.bankingsupervision.europa.eu//ecb/pub/pdf/ssm.mepletter261214_Fragkos~1bd9337ca8.en.pdf",
+    "date": "2026-12-14",
+    "authority": "ECB — Banking Supervision publications",
+    "source": "ecb_supervision_pub",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.86,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.86,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-491b3f5ba6b49ca49551a616e27b1098",
+    "title": "ECB extends temporary arrangement allowing banks to use ratings that assume government support",
+    "url": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261214~429efa766a.en.html",
+    "date": "2026-12-14",
+    "authority": "ECB — Banking Supervision",
+    "source": "ecb_supervision_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.86,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.86,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-633aea28591853a89f3f8c02a313d529",
+    "title": "Need money fast? Be careful with credit offers on social media",
+    "url": "http://www.fsma.be/en/warnings/need-money-fast-be-careful-credit-offers-social-media-3",
+    "date": "2026-12-14",
+    "authority": "FSMA",
+    "source": "fsma_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 129.86,
+    "tier": "info"
+   },
+   "also": [
+    {
+     "title": "Need money fast? Be careful with credit offers on social media",
+     "url": "http://www.fsma.be/en/warnings/need-money-fast-be-careful-credit-offers-social-media-2",
+     "authority": "FSMA",
+     "date": "2026-10-28",
+     "is_news": false
+    }
+   ],
+   "size": 2,
+   "rank": 129.86,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-fa1fa0600e92b9e79df8148d066da5ea",
+    "title": "EIOPA calls on the Cypriot occupational pensions supervisor to address compliance issues in its market and improve ongoing supervision of undertakings",
+    "url": "https://www.eiopa.europa.eu/eiopa-calls-cypriot-occupational-pensions-supervisor-address-compliance-issues-its-market-and-2026-12-14_en",
+    "date": "2026-12-13",
+    "authority": "EIOPA",
+    "source": "eiopa_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.71,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.71,
    "tier": "info",
    "news_only": false
   },
@@ -9069,12 +9459,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.71,
+    "rank": 129.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.71,
+   "rank": 129.43,
    "tier": "info",
    "news_only": false
   },
@@ -9093,12 +9483,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.71,
+    "rank": 129.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.71,
+   "rank": 129.43,
    "tier": "info",
    "news_only": false
   },
@@ -9117,12 +9507,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.71,
+    "rank": 129.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.71,
+   "rank": 129.43,
    "tier": "info",
    "news_only": false
   },
@@ -9141,12 +9531,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.71,
+    "rank": 129.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.71,
+   "rank": 129.43,
    "tier": "info",
    "news_only": false
   },
@@ -9165,12 +9555,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.71,
+    "rank": 129.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.71,
+   "rank": 129.43,
    "tier": "info",
    "news_only": false
   },
@@ -9189,12 +9579,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.57,
+    "rank": 129.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.57,
+   "rank": 129.29,
    "tier": "info",
    "news_only": false
   },
@@ -9213,12 +9603,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.57,
+    "rank": 129.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.57,
+   "rank": 129.29,
    "tier": "info",
    "news_only": false
   },
@@ -9237,12 +9627,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.57,
+    "rank": 129.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.57,
+   "rank": 129.29,
    "tier": "info",
    "news_only": false
   },
@@ -9261,12 +9651,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.57,
+    "rank": 129.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.57,
+   "rank": 129.29,
    "tier": "info",
    "news_only": false
   },
@@ -9285,12 +9675,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.57,
+    "rank": 129.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.57,
+   "rank": 129.29,
    "tier": "info",
    "news_only": false
   },
@@ -9309,12 +9699,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.57,
+    "rank": 129.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.57,
+   "rank": 129.29,
    "tier": "info",
    "news_only": false
   },
@@ -9333,12 +9723,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.57,
+    "rank": 129.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.57,
+   "rank": 129.29,
    "tier": "info",
    "news_only": false
   },
@@ -9357,12 +9747,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 129.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 129.14,
    "tier": "info",
    "news_only": false
   },
@@ -9381,12 +9771,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 129.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 129.14,
    "tier": "info",
    "news_only": false
   },
@@ -9405,12 +9795,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 129.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 129.14,
    "tier": "info",
    "news_only": false
   },
@@ -9429,12 +9819,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 129.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 129.14,
    "tier": "info",
    "news_only": false
   },
@@ -9453,12 +9843,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 129.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 129.14,
    "tier": "info",
    "news_only": false
   },
@@ -9477,12 +9867,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 129.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 129.14,
    "tier": "info",
    "news_only": false
   },
@@ -9501,12 +9891,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 129.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 129.14,
    "tier": "info",
    "news_only": false
   },
@@ -9525,12 +9915,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 129.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 129.14,
    "tier": "info",
    "news_only": false
   },
@@ -9549,12 +9939,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.43,
+    "rank": 129.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.43,
+   "rank": 129.14,
    "tier": "info",
    "news_only": false
   },
@@ -9573,12 +9963,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 129.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 129.0,
    "tier": "info",
    "news_only": false
   },
@@ -9597,12 +9987,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 129.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 129.0,
    "tier": "info",
    "news_only": false
   },
@@ -9621,12 +10011,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 129.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 129.0,
    "tier": "info",
    "news_only": false
   },
@@ -9645,12 +10035,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 129.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 129.0,
    "tier": "info",
    "news_only": false
   },
@@ -9669,12 +10059,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 129.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 129.0,
    "tier": "info",
    "news_only": false
   },
@@ -9693,12 +10083,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 129.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 129.0,
    "tier": "info",
    "news_only": false
   },
@@ -9717,12 +10107,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 129.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 129.0,
    "tier": "info",
    "news_only": false
   },
@@ -9741,12 +10131,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 129.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 129.0,
    "tier": "info",
    "news_only": false
   },
@@ -9765,12 +10155,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.29,
+    "rank": 129.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.29,
+   "rank": 129.0,
    "tier": "info",
    "news_only": false
   },
@@ -9789,12 +10179,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.14,
+    "rank": 128.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.14,
+   "rank": 128.86,
    "tier": "info",
    "news_only": false
   },
@@ -9813,12 +10203,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 129.14,
+    "rank": 128.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.14,
+   "rank": 128.86,
    "tier": "info",
    "news_only": false
   },
@@ -9837,12 +10227,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 129.14,
+    "rank": 128.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 129.14,
+   "rank": 128.86,
    "tier": "info",
    "news_only": false
   },
@@ -9861,12 +10251,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.71,
+    "rank": 128.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.71,
+   "rank": 128.43,
    "tier": "info",
    "news_only": false
   },
@@ -9885,12 +10275,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.71,
+    "rank": 128.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.71,
+   "rank": 128.43,
    "tier": "info",
    "news_only": false
   },
@@ -9909,12 +10299,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.71,
+    "rank": 128.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.71,
+   "rank": 128.43,
    "tier": "info",
    "news_only": false
   },
@@ -9933,12 +10323,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.71,
+    "rank": 128.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.71,
+   "rank": 128.43,
    "tier": "info",
    "news_only": false
   },
@@ -9957,12 +10347,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.71,
+    "rank": 128.43,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.71,
+   "rank": 128.43,
    "tier": "info",
    "news_only": false
   },
@@ -9981,12 +10371,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.57,
+    "rank": 128.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.57,
+   "rank": 128.29,
    "tier": "info",
    "news_only": false
   },
@@ -10005,12 +10395,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.57,
+    "rank": 128.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.57,
+   "rank": 128.29,
    "tier": "info",
    "news_only": false
   },
@@ -10029,12 +10419,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.57,
+    "rank": 128.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.57,
+   "rank": 128.29,
    "tier": "info",
    "news_only": false
   },
@@ -10053,12 +10443,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.57,
+    "rank": 128.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.57,
+   "rank": 128.29,
    "tier": "info",
    "news_only": false
   },
@@ -10077,12 +10467,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.57,
+    "rank": 128.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.57,
+   "rank": 128.29,
    "tier": "info",
    "news_only": false
   },
@@ -10101,12 +10491,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.57,
+    "rank": 128.29,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.57,
+   "rank": 128.29,
    "tier": "info",
    "news_only": false
   },
@@ -10125,12 +10515,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 128.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 128.14,
    "tier": "info",
    "news_only": false
   },
@@ -10149,12 +10539,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 128.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 128.14,
    "tier": "info",
    "news_only": false
   },
@@ -10173,12 +10563,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 128.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 128.14,
    "tier": "info",
    "news_only": false
   },
@@ -10197,12 +10587,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 128.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 128.14,
    "tier": "info",
    "news_only": false
   },
@@ -10221,7 +10611,7 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 128.14,
     "tier": "info"
    },
    "also": [
@@ -10234,7 +10624,7 @@
     }
    ],
    "size": 2,
-   "rank": 128.43,
+   "rank": 128.14,
    "tier": "info",
    "news_only": false
   },
@@ -10253,12 +10643,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 128.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 128.14,
    "tier": "info",
    "news_only": false
   },
@@ -10277,12 +10667,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 128.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 128.14,
    "tier": "info",
    "news_only": false
   },
@@ -10301,12 +10691,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 128.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 128.14,
    "tier": "info",
    "news_only": false
   },
@@ -10325,12 +10715,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.43,
+    "rank": 128.14,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.43,
+   "rank": 128.14,
    "tier": "info",
    "news_only": false
   },
@@ -10349,12 +10739,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.29,
+    "rank": 128.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.29,
+   "rank": 128.0,
    "tier": "info",
    "news_only": false
   },
@@ -10373,12 +10763,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.29,
+    "rank": 128.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.29,
+   "rank": 128.0,
    "tier": "info",
    "news_only": false
   },
@@ -10397,12 +10787,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.29,
+    "rank": 128.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.29,
+   "rank": 128.0,
    "tier": "info",
    "news_only": false
   },
@@ -10421,12 +10811,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.29,
+    "rank": 128.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.29,
+   "rank": 128.0,
    "tier": "info",
    "news_only": false
   },
@@ -10445,12 +10835,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.29,
+    "rank": 128.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.29,
+   "rank": 128.0,
    "tier": "info",
    "news_only": false
   },
@@ -10469,12 +10859,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.29,
+    "rank": 128.0,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.29,
+   "rank": 128.0,
    "tier": "info",
    "news_only": false
   },
@@ -10493,12 +10883,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.14,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.14,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -10517,12 +10907,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.14,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.14,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -10541,12 +10931,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.14,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.14,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -10565,7 +10955,7 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.14,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [
@@ -10578,7 +10968,7 @@
     }
    ],
    "size": 2,
-   "rank": 128.14,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -10597,12 +10987,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.14,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.14,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -10621,12 +11011,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.14,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.14,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -10645,12 +11035,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.14,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.14,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -10669,12 +11059,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.14,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.14,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -10693,12 +11083,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 128.14,
+    "rank": 127.86,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.14,
+   "rank": 127.86,
    "tier": "info",
    "news_only": false
   },
@@ -10717,12 +11107,12 @@
     "is_news": false,
     "legacy_impact": 3,
     "origin": "legacy items.json",
-    "rank": 128.0,
+    "rank": 127.71,
     "tier": "info"
    },
    "also": [],
    "size": 1,
-   "rank": 128.0,
+   "rank": 127.71,
    "tier": "info",
    "news_only": false
   },
@@ -10741,372 +11131,12 @@
     "is_news": false,
     "legacy_impact": 2,
     "origin": "legacy items.json",
-    "rank": 127.86,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.86,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-e9e490c768f98a914bfb42660084850f",
-    "title": "Call for expression of interest – Donation of IT equipment",
-    "url": "https://www.eba.europa.eu/about-us/procurement/call-expression-interest-donation-it-equipment",
-    "date": "2026-11-27",
-    "authority": "EBA",
-    "source": "eba_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.71,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.71,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-93b50adf10acf61ff5954364a881fea1",
-    "title": "Channelling long-term household savings towards risk capital: insights from the Belgian insurance sector",
-    "url": "https://www.nbb.be/en/publications-research/all-publications/channelling-long-term-household-savings-towards-risk-capital-insights-belgian-insurance-sector",
-    "date": "2026-11-27",
-    "authority": "BNB / NBB — Publications",
-    "source": "bnb_publications",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.71,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.71,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-9173026df3d36e44fd3adf87c9cdf378",
-    "title": "Three new employers enter into an agreed settlement regarding individual pension commitments",
-    "url": "http://www.fsma.be/en/news/three-new-employers-enter-agreed-settlement-regarding-individual-pension-commitments",
-    "date": "2026-11-27",
-    "authority": "FSMA",
-    "source": "fsma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.71,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.71,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-f3276033d63c5a00eae30f527eb755b2",
-    "title": "The EBA follow-up review confirms high level of supervisory convergence in applying default rules across the EU/EEA",
-    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-follow-review-confirms-high-level-supervisory-convergence-applying-default-rules-across-eueea",
-    "date": "2026-11-26",
-    "authority": "EBA",
-    "source": "eba_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
     "rank": 127.57,
     "tier": "info"
    },
    "also": [],
    "size": 1,
    "rank": 127.57,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-cd55e1cc33d6d3d06871b2512f43b631",
-    "title": "Central Point of Contact 2.3: expected changes",
-    "url": "https://www.nbb.be/en/news/central-point-contact-23-expected-changes",
-    "date": "2026-11-26",
-    "authority": "BNB / NBB",
-    "source": "bnb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.57,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.57,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-5ea69e5783cd55bf45e901d90c8fd56b",
-    "title": "Carbon footprint of bank loans in the euro area decreasing",
-    "url": "https://www.nbb.be/en/news/carbon-footprint-bank-loans-euro-area-decreasing",
-    "date": "2026-11-26",
-    "authority": "BNB / NBB",
-    "source": "bnb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.57,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.57,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-01aa7fc4a9ac9d573ec5ad7c34d75b70",
-    "title": "The FSMA is once again warning against recovery room fraud",
-    "url": "http://www.fsma.be/en/warnings/fsma-once-again-warning-against-recovery-room-fraud",
-    "date": "2026-11-26",
-    "authority": "FSMA",
-    "source": "fsma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.57,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.57,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-a93882ca963c3425a250a2abc2025910",
-    "title": "Crisis readiness and simplification at the heart of SRB’s 2027 Work Programme",
-    "url": "https://www.srb.europa.eu/en/content/press-release-srb-2027-work-programme",
-    "date": "2026-11-26",
-    "authority": "SRB",
-    "source": "srb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 127.57,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.57,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-0108a3a8b54e22dd8ece517b5c86b233",
-    "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-    "date": "2026-11-25",
-    "authority": "ECB",
-    "source": "ecb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-6a226855f82c06f1a8563ebec9fe8197",
-    "title": "FSB publishes 2026 G-SIB list",
-    "url": "https://www.fsb.org/2026/11/fsb-publishes-2026-g-sib-list/",
-    "date": "2026-11-25",
-    "authority": "FSB",
-    "source": "fsb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 127.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-b84434d19c10686e290f658ed3ee52f0",
-    "title": "2026 List of Global Systemically Important Banks (G-SIBs)",
-    "url": "https://www.fsb.org/2026/11/2026-list-of-global-systemically-important-banks-g-sibs/",
-    "date": "2026-11-25",
-    "authority": "FSB",
-    "source": "fsb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-cc4cf161580faad7c9d1deb6863593ac",
-    "title": "EBA publishes hotfix for the reporting framework v4.4 - Phase 1",
-    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-hotfix-reporting-framework-v44-phase-1",
-    "date": "2026-11-25",
-    "authority": "EBA",
-    "source": "eba_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 127.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-95b1b448791634543dfa8397b32fd362",
-    "title": "Administrative Specialist",
-    "url": "https://www.srb.europa.eu/en/content/administrative-specialist",
-    "date": "2026-11-25",
-    "authority": "SRB",
-    "source": "srb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-f8d38d6390da520c59f6e482469fc975",
-    "title": "Belgians making fewer payments with cash and continue to be dissatisfied with the availability of cash machines",
-    "url": "https://www.nbb.be/en/news/belgians-making-fewer-payments-cash-and-continue-be-dissatisfied-availability-cash-machines",
-    "date": "2026-11-25",
-    "authority": "BNB / NBB",
-    "source": "bnb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.43,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-0f07fb3095468a14e53e64e29783c640",
-    "title": "Card payments edge past cash in shops; euro area consumers want both",
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-    "date": "2026-11-25",
-    "authority": "ECB",
-    "source": "ecb_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.43,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.43,
    "tier": "info",
    "news_only": false
   }
