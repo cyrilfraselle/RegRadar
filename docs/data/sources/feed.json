@@ -4,12 +4,12 @@
   "ranking": "regwatch_sources/classify.py rank(): band (2 in-scope primary, 1 other primary, 0 news) x 100 + score; score = type weight (legislation 85 ... supervisory communication 30; news 15), +5 open/final/in force, +2 per topic (max 10), -1 per week of age (max 20). Primary always outranks news.",
   "tiers": {
    "critical": 69,
-   "important": 191,
-   "info": 140
+   "important": 188,
+   "info": 143
   },
-  "news_cap": "news-only cards are at most 20% of the feed; 35 lower-ranked news cards dropped this run",
+  "news_cap": "news-only cards are at most 20% of the feed; 34 lower-ranked news cards dropped this run",
   "window_days": 120,
-  "generated": "2026-12-16T01:54:04+00:00",
+  "generated": "2026-12-16T16:42:08+00:00",
   "cards": 400
  },
  "cards": [
@@ -144,71 +144,10 @@
   },
   {
    "lead": {
-    "id": "amla-hearings-1013e19890eb",
-    "title": "Public Hearing on the draft Guidelines on outsourcing, reliance on customer due diligence performed by another obliged entity and other third-party arrangements",
-    "url": "https://www.amla.europa.eu/events/public-hearing-draft-guidelines-outsourcing-reliance-customer-due-diligence-performed-another-2027-02-10_en",
-    "date": "2026-12-09",
-    "date_missing": false,
-    "authority": "AMLA",
-    "source": "amla-hearings",
-    "type": "consultation",
-    "status": "draft",
-    "topics": [
-     "cdd",
-     "outsourcing-reliance"
-    ],
-    "in_scope": true,
-    "is_news": false,
-    "doc_id": "amla-hearings-1013e19890eb",
-    "origin": "engine",
-    "rank": 273.0,
-    "tier": "important"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 273.0,
-   "tier": "important",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "amla-library-65ef96fabeee",
-    "title": "Annexes - draft ITS Art 69(3) AMLR",
-    "url": "https://www.amla.europa.eu/document/download/745d97b0-f616-4ff2-90d5-f91713b610bc_en?filename=Annexes%20to%20Draft%20ITS%20Art%2069%283%29%20AMLR.pdf",
-    "date": "2026-11-30",
-    "date_missing": false,
-    "authority": "AMLA",
-    "source": "amla-library",
-    "type": "rts_its_draft",
-    "status": "draft",
-    "topics": [],
-    "in_scope": true,
-    "is_news": false,
-    "doc_id": "amla-library-65ef96fabeee",
-    "origin": "engine",
-    "rank": 272.71,
-    "tier": "important"
-   },
-   "also": [
-    {
-     "title": "Annexes - draft ITS under Article 69(3) AMLR",
-     "url": "https://www.amla.europa.eu/document/download/6198dbbf-e73e-4909-8302-5deac9100973_en?filename=Annexes%20-%20draft%20RTS%20under%20Article%2069%283%29%20AMLR.pdf",
-     "authority": "AMLA",
-     "date": "2026-10-13",
-     "is_news": false
-    }
-   ],
-   "size": 2,
-   "rank": 272.71,
-   "tier": "important",
-   "news_only": false
-  },
-  {
-   "lead": {
     "id": "amla-consultations-acf37ab90cd7",
     "title": "Consultation on the draft Guidelines for reliance, outsourcing, and third-party arrangements",
     "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en",
-    "date": "2026-11-26",
+    "date": "2026-12-16",
     "date_missing": false,
     "authority": "AMLA",
     "source": "amla-consultations",
@@ -222,10 +161,17 @@
     "is_news": false,
     "doc_id": "amla-consultations-acf37ab90cd7",
     "origin": "engine",
-    "rank": 271.14,
+    "rank": 274.0,
     "tier": "important"
    },
    "also": [
+    {
+     "title": "Public Hearing on the draft Guidelines on outsourcing, reliance on customer due diligence performed by another obliged entity and other third-party arrangements",
+     "url": "https://www.amla.europa.eu/events/public-hearing-draft-guidelines-outsourcing-reliance-customer-due-diligence-performed-another-2027-02-10_en",
+     "authority": "AMLA",
+     "date": "2026-12-09",
+     "is_news": false
+    },
     {
      "title": "Consultation on the draft Guidelines for reliance, outsourcing, and third-party arrangements",
      "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en",
@@ -269,8 +215,41 @@
      "is_news": false
     }
    ],
-   "size": 7,
-   "rank": 271.14,
+   "size": 8,
+   "rank": 274.0,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "amla-library-65ef96fabeee",
+    "title": "Annexes - draft ITS Art 69(3) AMLR",
+    "url": "https://www.amla.europa.eu/document/download/745d97b0-f616-4ff2-90d5-f91713b610bc_en?filename=Annexes%20to%20Draft%20ITS%20Art%2069%283%29%20AMLR.pdf",
+    "date": "2026-11-30",
+    "date_missing": false,
+    "authority": "AMLA",
+    "source": "amla-library",
+    "type": "rts_its_draft",
+    "status": "draft",
+    "topics": [],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "amla-library-65ef96fabeee",
+    "origin": "engine",
+    "rank": 272.71,
+    "tier": "important"
+   },
+   "also": [
+    {
+     "title": "Annexes - draft ITS under Article 69(3) AMLR",
+     "url": "https://www.amla.europa.eu/document/download/6198dbbf-e73e-4909-8302-5deac9100973_en?filename=Annexes%20-%20draft%20RTS%20under%20Article%2069%283%29%20AMLR.pdf",
+     "authority": "AMLA",
+     "date": "2026-10-13",
+     "is_news": false
+    }
+   ],
+   "size": 2,
+   "rank": 272.71,
    "tier": "important",
    "news_only": false
   },
@@ -3327,7 +3306,7 @@
     ],
     "in_scope": true,
     "is_news": false,
-    "doc_id": "",
+    "doc_id": "celex-32026D2745",
     "origin": "engine",
     "rank": 236.71,
     "tier": "important"
@@ -3354,7 +3333,7 @@
     ],
     "in_scope": true,
     "is_news": false,
-    "doc_id": "",
+    "doc_id": "celex-32026R2807",
     "origin": "engine",
     "rank": 236.71,
     "tier": "important"
@@ -3995,6 +3974,40 @@
   },
   {
    "lead": {
+    "id": "legacy-bd27d45f49b08391ff3ae242038d8203",
+    "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
+    "date": "2026-12-16",
+    "authority": "ESMA",
+    "source": "esma_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [
+     "outsourcing-reliance"
+    ],
+    "in_scope": true,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 232.0,
+    "tier": "important"
+   },
+   "also": [
+    {
+     "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+     "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
+     "authority": "ESMA",
+     "date": "2026-12-16",
+     "is_news": false
+    }
+   ],
+   "size": 2,
+   "rank": 232.0,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
     "id": "amla-news-3dcd223533f3",
     "title": "Stronger together: AMLA Executive Board Member Hennie Verbeek-Kusters speaks at FIU Liechtenstein's 25th anniversary",
     "url": "https://www.amla.europa.eu/news-media/news-articles/stronger-together-amla-executive-board-member-hennie-verbeek-kusters-speaks-fiu-liechtensteins-25th_en",
@@ -4343,6 +4356,31 @@
   },
   {
    "lead": {
+    "id": "amla-library-39e2c916925b",
+    "title": "Blockchain Webinar - Call for expression of interest",
+    "url": "https://www.amla.europa.eu/document/download/84587cc6-6d5e-41e2-9c20-fba92a751cca_en?filename=Blockchain%20Webinar%20-%20Call%20for%20expression%20of%20interest.pdf",
+    "date": "2026-12-15",
+    "date_missing": false,
+    "authority": "AMLA",
+    "source": "amla-library",
+    "type": "supervisory_communication",
+    "status": "published",
+    "topics": [],
+    "in_scope": true,
+    "is_news": false,
+    "doc_id": "amla-library-39e2c916925b",
+    "origin": "engine",
+    "rank": 229.86,
+    "tier": "important"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 229.86,
+   "tier": "important",
+   "news_only": false
+  },
+  {
+   "lead": {
     "id": "eba-news-dbc425f464c0",
     "title": "The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
@@ -4372,112 +4410,6 @@
     }
    ],
    "size": 2,
-   "rank": 229.86,
-   "tier": "important",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "celex-32026R2374",
-    "title": "Council Regulation (EU) 2026/2374 of 26 October 2026 amending Regulation (EC) No 1183/2005 concerning restrictive measures in view of the situation in the Democratic Republic of the Congo",
-    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2374",
-    "date": "2026-10-27",
-    "date_missing": false,
-    "authority": "EU Publications Office (EUR-Lex data)",
-    "source": "eurlex-cellar-ojl-recent",
-    "type": "legislation",
-    "status": "in force",
-    "topics": [
-     "sanctions"
-    ],
-    "in_scope": true,
-    "is_news": false,
-    "doc_id": "celex-32026R2374",
-    "origin": "engine",
-    "rank": 229.86,
-    "tier": "important"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 229.86,
-   "tier": "important",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "celex-32026D2397",
-    "title": "Council Decision (CFSP) 2026/2397 of 26 October 2026 amending Decision 2010/573/CFSP concerning restrictive measures against the leadership of the Transnistrian region of the Republic of Moldova",
-    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2397",
-    "date": "2026-10-27",
-    "date_missing": false,
-    "authority": "EU Publications Office (EUR-Lex data)",
-    "source": "eurlex-cellar-ojl-recent",
-    "type": "legislation",
-    "status": "in force",
-    "topics": [
-     "sanctions"
-    ],
-    "in_scope": true,
-    "is_news": false,
-    "doc_id": "celex-32026D2397",
-    "origin": "engine",
-    "rank": 229.86,
-    "tier": "important"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 229.86,
-   "tier": "important",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "celex-32026D2378",
-    "title": "Council Decision (CFSP) 2026/2378 of 26 October 2026 amending Decision (CFSP) 2016/1693 concerning restrictive measures against ISIL (Da’esh) and Al-Qaeda and persons, groups, undertakings and entities associated with them",
-    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2378",
-    "date": "2026-10-27",
-    "date_missing": false,
-    "authority": "EU Publications Office (EUR-Lex data)",
-    "source": "eurlex-cellar-ojl-recent",
-    "type": "legislation",
-    "status": "in force",
-    "topics": [
-     "sanctions"
-    ],
-    "in_scope": true,
-    "is_news": false,
-    "doc_id": "celex-32026D2378",
-    "origin": "engine",
-    "rank": 229.86,
-    "tier": "important"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 229.86,
-   "tier": "important",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "amla-library-39e2c916925b",
-    "title": "Blockchain Webinar - Call for expression of interest",
-    "url": "https://www.amla.europa.eu/document/download/84587cc6-6d5e-41e2-9c20-fba92a751cca_en?filename=Blockchain%20Webinar%20-%20Call%20for%20expression%20of%20interest.pdf",
-    "date": "2026-12-15",
-    "date_missing": false,
-    "authority": "AMLA",
-    "source": "amla-library",
-    "type": "supervisory_communication",
-    "status": "published",
-    "topics": [],
-    "in_scope": true,
-    "is_news": false,
-    "doc_id": "amla-library-39e2c916925b",
-    "origin": "engine",
-    "rank": 229.86,
-    "tier": "important"
-   },
-   "also": [],
-   "size": 1,
    "rank": 229.86,
    "tier": "important",
    "news_only": false
@@ -9560,6 +9492,150 @@
   },
   {
    "lead": {
+    "id": "legacy-c561db6c91a3b4a82b888b0a1151dc9a",
+    "title": "ESMA strengthens risk-based supervision to support simplification across the EU",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu",
+    "date": "2026-12-16",
+    "authority": "ESMA",
+    "source": "esma_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 130.0,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 130.0,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-7f9fdfa987b6187b3594bdcc070c17b9",
+    "title": "ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres",
+    "date": "2026-12-16",
+    "authority": "ESMA",
+    "source": "esma_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 130.0,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 130.0,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-2bf5b3bd50962508dd234b5838f29e9c",
+    "title": "The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
+    "date": "2026-12-16",
+    "authority": "EBA",
+    "source": "eba_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 130.0,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 130.0,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-30aeb4c404579a84542f1c0986352522",
+    "title": "ECB publishes supervisory banking statistics on significant institutions for the third quarter of 2026",
+    "url": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261216~71e8e7ca40.en.html",
+    "date": "2026-12-16",
+    "authority": "ECB — Banking Supervision",
+    "source": "ecb_supervision_rss",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 130.0,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 130.0,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-14273c6395a2e88de709615242c38d99",
+    "title": "Methodological note for the publication of aggregated Supervisory Banking Statistics",
+    "url": "https://www.bankingsupervision.europa.eu//ecb/pub/pdf/ssm.methodologicalnote_supervisorybankingstatistics202612.en.pdf",
+    "date": "2026-12-16",
+    "authority": "ECB — Banking Supervision publications",
+    "source": "ecb_supervision_pub",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 130.0,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 130.0,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-b850e436e3200e0acdbeffddfc7a4ab9",
+    "title": "Supervisory Banking Statistics for significant institutions - Third quarter 2026",
+    "url": "https://www.bankingsupervision.europa.eu//ecb/pub/pdf/ssm.supervisorybankingstatistics_third_quarter_2026_202612.en.pdf",
+    "date": "2026-12-16",
+    "authority": "ECB — Banking Supervision publications",
+    "source": "ecb_supervision_pub",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 2,
+    "origin": "legacy items.json",
+    "rank": 130.0,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 130.0,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
     "id": "legacy-6374fc476955d1a5405270edeb0b7fee",
     "title": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds",
     "url": "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds",
@@ -9579,6 +9655,30 @@
    "also": [],
    "size": 1,
    "rank": 130.0,
+   "tier": "info",
+   "news_only": false
+  },
+  {
+   "lead": {
+    "id": "legacy-b6786cdf68de7220eb70ea34d4d14185",
+    "title": "Commission decides to refer Portugal to the Court of Justice of the European Union for failing to transpose the Directive on reducing reporting requirements for businesses",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2691",
+    "date": "2026-12-15",
+    "authority": "European Commission",
+    "source": "ec_presscorner",
+    "type": "supervisory_communication",
+    "status": "informational",
+    "topics": [],
+    "in_scope": false,
+    "is_news": false,
+    "legacy_impact": 3,
+    "origin": "legacy items.json",
+    "rank": 129.86,
+    "tier": "info"
+   },
+   "also": [],
+   "size": 1,
+   "rank": 129.86,
    "tier": "info",
    "news_only": false
   },
@@ -11083,102 +11183,6 @@
    "also": [],
    "size": 1,
    "rank": 128.0,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-2b3794db321b69431897bdcc85c9c4f2",
-    "title": "ESMA and national authorities to examine the use of AI in investment services",
-    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
-    "date": "2026-12-02",
-    "authority": "ESMA",
-    "source": "esma_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 128.0,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 128.0,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-4e46aca37eaea16b12de6f89994c31c2",
-    "title": "Speech by Commissioner Albuquerque at the Kangaroo Group event on the Competitiveness of the Banking Sector and the Single Market in Banking",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2652",
-    "date": "2026-12-01",
-    "authority": "European Commission",
-    "source": "ec_presscorner",
-    "type": "supervisory_communication",
-    "status": "non-binding",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.86,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.86,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-a5face90d9875fc0d744b755751e8018",
-    "title": "Speech by SRB Chair Dominique Laboureix at the ECON Committee Hearing \"Strengthening Europe's Banking Resilience and Competitiveness\"",
-    "url": "https://www.srb.europa.eu/en/content/speech-srb-chair-dominique-laboureix-econ-committee-hearing-strengthening-europes-banking",
-    "date": "2026-12-01",
-    "authority": "SRB",
-    "source": "srb_rss",
-    "type": "supervisory_communication",
-    "status": "non-binding",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 3,
-    "origin": "legacy items.json",
-    "rank": 127.86,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.86,
-   "tier": "info",
-   "news_only": false
-  },
-  {
-   "lead": {
-    "id": "legacy-68dac37652d93d778925f480e97dd1f6",
-    "title": "Claudia Buch: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-    "url": "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261201~9eff67dfe3.en.html",
-    "date": "2026-12-01",
-    "authority": "ECB — Banking Supervision",
-    "source": "ecb_supervision_rss",
-    "type": "supervisory_communication",
-    "status": "informational",
-    "topics": [],
-    "in_scope": false,
-    "is_news": false,
-    "legacy_impact": 2,
-    "origin": "legacy items.json",
-    "rank": 127.86,
-    "tier": "info"
-   },
-   "also": [],
-   "size": 1,
-   "rank": 127.86,
    "tier": "info",
    "news_only": false
   }
