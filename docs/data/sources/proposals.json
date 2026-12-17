@@ -2,10 +2,170 @@
  "_meta": {
   "purpose": "Proposal stubs: inputs for human and fact-checker review of possible new or changed obligations. NOT obligations, never auto-published.",
   "method": "One stub per new or changed in-scope document version. Quotes are verbatim paragraphs (with locators) that carry normative wording and a topic tag; for a changed document only added paragraphs are quoted. 'may_touch' lists register obligations whose article the document cites or whose topic it shares.",
-  "generated": "2026-12-16T16:42:08+00:00",
-  "count": 118
+  "generated": "2026-12-17T12:19:35+00:00",
+  "count": 119
  },
  "proposals": [
+  {
+   "id": "prop-amla-library-3fc2bec46ba3-60e1bd91",
+   "created": "2026-12-17T12:19:35+00:00",
+   "doc_id": "amla-library-3fc2bec46ba3",
+   "source": "amla-library",
+   "authority": "AMLA",
+   "title": "Interpretative note - ITS 69 (3) AMLR",
+   "url": "https://www.amla.europa.eu/document/download/ec43ef87-e67b-4c40-85bf-b7639842700c_en?filename=Interpretative%20note%20-%20ITS%2069%20%283%29%20AMLR.pdf",
+   "type": "supervisory_communication",
+   "status": "published",
+   "change": "new",
+   "what_changed": {
+    "summary": "new document"
+   },
+   "topics": [
+    "cdd",
+    "cdd-natural-person",
+    "cdd-legal-entity",
+    "pep",
+    "beneficial-ownership",
+    "reporting-str",
+    "sanctions",
+    "crypto-assets",
+    "transfers-of-funds",
+    "payments-emoney"
+   ],
+   "may_touch": {
+    "obligations": [
+     {
+      "obligation_id": "AMLR-art69",
+      "why": [
+       "cites AMLR Art. 69",
+       "topic STR/SAR"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art19",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art20",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art21",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art22",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art23",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art24",
+      "why": [
+       "topic UBO"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art25",
+      "why": [
+       "topic CDD"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art42",
+      "why": [
+       "topic PEP"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art46",
+      "why": [
+       "topic PEP"
+      ]
+     }
+    ],
+    "topics": [
+     "cdd",
+     "cdd-natural-person",
+     "cdd-legal-entity",
+     "pep",
+     "beneficial-ownership",
+     "reporting-str",
+     "sanctions",
+     "crypto-assets",
+     "transfers-of-funds",
+     "payments-emoney"
+    ]
+   },
+   "quotes": [
+    {
+     "text": "Alphanumerical If the name is uncertain or unknown, it must be specified in data points ASR.02.01C0560 to ASR.02.01-C0600 or ASR.02.01C0550. However, payment service providers should always provide the name of the person (payer or payee), as it is an obligation under Article 4 of Regulation (EU) 2023/1113.",
+     "loc": "p. 27, para 6",
+     "topics": [
+      "transfers-of-funds",
+      "payments-emoney"
+     ],
+     "why": "normative wording (must) on transfers-of-funds, payments-emoney"
+    },
+    {
+     "text": "Alphanumerical If the name is uncertain or unknown, must be specified in data points ASR.02.01C0560 to ASR.02.01-C0600 or ASR.02.01C0550. However, payment service providers should always provide the name of the person (payer or payee), as it is an obligation under Article 4 of Regulation (EU) 2023/1113.",
+     "loc": "p. 28, para 4",
+     "topics": [
+      "transfers-of-funds",
+      "payments-emoney"
+     ],
+     "why": "normative wording (must) on transfers-of-funds, payments-emoney"
+    },
+    {
+     "text": "If the name is uncertain or unknown, must be specified in data points ASR.02.01C0560 to ASR.02.01-C0600 or ASR.02.01C0550. However, payment service providers should always provide the name of the person (payer or payee), as it is an obligation under Article 4 of Regulation (EU) 2023/1113.",
+     "loc": "p. 28, para 7",
+     "topics": [
+      "transfers-of-funds",
+      "payments-emoney"
+     ],
+     "why": "normative wording (must) on transfers-of-funds, payments-emoney"
+    },
+    {
+     "text": "1.5 ASR.05.01 “Adverse information” category This category aims at capturing structured information collected about a suspicion, a natural person or a legal entity. Some of the data points in this category shall be completed depending on the answer provided for data points ASR.02.01-C0200 or ASR.03.01-C0200: if Customer within a business relationship for whom CDD is performed / Person conducting a transaction within a business relationship for whom CDD is performed / Prospective customer for whom CDD has been performed, this category is to be filled with the available information. For other values, the available and relevant information is required. Ref. Number Data point name Description High-level attribute Possible values for the enumeration, possible form of data Guidance Applies to ASR.05.01C0200 PEP status Indication whether the person has been identified by the reporting entity as a Politically Exposed Person (PEP), a family member or a close associate of a PEP.",
+     "loc": "p. 58, para 3",
+     "topics": [
+      "cdd",
+      "pep"
+     ],
+     "why": "normative wording (shall) on cdd, pep"
+    },
+    {
+     "text": "All OEs (I.1 – I.4) ASR.05.01C0240 Sanctions status Detection by the reporting entity of a match (full or partial) with a person subject to Targeted Financial Sanctions (TFS) for Terrorist Financing and TFS for Proliferation Financing (UN financial sanctions) and TFS pursuant to Council Decisions adopted on the basis of Article 29 TEU and Council Regulations adopted Boolean This data points shall be completed for any natural person or legal entity known or suspected to be subject to sanctions as detailed in the definition: their customers, the beneficial owners and the entities or persons which control or meet the ownership conditions.",
+     "loc": "p. 60, para 4",
+     "topics": [
+      "beneficial-ownership",
+      "sanctions"
+     ],
+     "why": "normative wording (shall) on beneficial-ownership, sanctions"
+    },
+    {
+     "text": "This Note does not create, amend or supersede any legally binding requirement and does not provide legal assurance. In the event of any inconsistency, the applicable Union legal acts (including Regulations and delegated/implementing acts, such as RTS/ITS) shall prevail. Scope of the Note and future updates This Interpretative Note supports only the reporting of suspicions and the provision of transaction records as required by FIUs under EU and national applicable laws, whose format is developed in the draft ITS pursuant to Article 69(3) AMLR.",
+     "loc": "p. 3, para 9",
+     "topics": [
+      "reporting-str"
+     ],
+     "why": "normative wording (shall) on reporting-str"
+    }
+   ],
+   "review_status": "needs-review"
+  },
   {
    "id": "prop-celex-32026D2797-86715c05",
    "created": "2026-12-16T01:54:04+00:00",
