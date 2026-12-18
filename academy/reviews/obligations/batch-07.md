@@ -5,7 +5,7 @@ Reviewer: CHECK stream (did not write the drafts). Sources: `docs/data/laws/3202
 Verdict key: **yes** = register as an obligation; **merge X** = fold into unit X; **no** = not a register item for an obliged entity; **split** = one unit holds several register items.
 
 ## Summary
-- 25 units reviewed: **13 yes**, **7 merge**, **5 no** (a definition, a deadline/sanction consequence for companies, and units that only complete another unit), **0 split**. Lettered sub-points in `art77-p1`, `tfr-art4-p1`, `tfr-art4-p2`, `tfr-art14-p1` should be shown as checklists.
+- 25 units reviewed: **15 yes**, **5 merge**, **5 no** (`art53-p3`, a definition feeding beneficial-owner identification; `art79-p3` and its three follow-on sentences, which bind companies that issue bearer shares, not obliged entities), **0 split**. Lettered sub-points in `art77-p1`, `tfr-art4-p1`, `tfr-art14-p1` should be shown as checklists.
 - Text check: all 25 draft texts occur verbatim in the law text (scripted check, case, spacing, punctuation and quote marks normalised).
 - **Wrong text-completeness (omits a qualifier that changes the duty):**
   - `art71-p1` stops before the second sentence: "Obliged entities may carry out the transaction concerned after having assessed the risks of proceeding with the transaction if they have not received instructions to the contrary from the FIU within 3 working days of submitting the report." Without it the duty reads as an open-ended freeze. Add it to the register text.
