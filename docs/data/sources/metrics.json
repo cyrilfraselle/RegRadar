@@ -1,20 +1,24 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-18T11:57:54+00:00"
+  "generated": "2026-12-19T11:29:27+00:00"
  },
  "run": {
-  "duration_s": 86.1,
-  "requests": 31,
-  "bytes": 2435309,
+  "duration_s": 142.5,
+  "requests": 43,
+  "bytes": 2675195,
   "not_modified_304": 1,
   "retries": 0,
-  "http_errors": 1,
+  "http_errors": 5,
   "robots_blocked": 0,
-  "politeness_wait_s": 66.0,
+  "politeness_wait_s": 124.9,
   "budget": 220,
   "errors": [
-   "amla-instruments: HTTP 410"
+   "amla-instruments: HTTP 410",
+   "nbb-supervision-news: HTTP 403 (bot challenge page)",
+   "nbb-aml-guidance: https://www.nbb.be/en/financial-supervision/aml/information-and-recommendations/scope: HTTP 403 (bot challenge page)",
+   "nbb-aml-decisions: HTTP 403 (bot challenge page)",
+   "nbb-news: HTTP 403 (bot challenge page)"
   ]
  },
  "sources": {
@@ -24,51 +28,52 @@
   "blocked": 4,
   "excluded": 2,
   "polled_this_run": 14,
-  "skipped_not_due": 4,
+  "skipped_not_due": 0,
   "health": {
-   "healthy": 18,
-   "failing": 1
+   "healthy": 14,
+   "failing": 1,
+   "degraded": 4
   }
  },
  "entries": {
-  "total": 861,
-  "in_scope": 305,
-  "new": 34,
+  "total": 850,
+  "in_scope": 312,
+  "new": 16,
   "changed": 3,
   "withdrawn": 0,
-  "pending_docs": 6
+  "pending_docs": 2
  },
  "documents": {
-  "total": 308,
-  "new": 6,
-  "changed": 0,
+  "total": 320,
+  "new": 12,
+  "changed": 1,
   "unchanged": 1,
   "errors": 0,
-  "paragraphs": 22593,
-  "corpus_bytes": 7318155,
+  "paragraphs": 23384,
+  "corpus_bytes": 7609977,
   "corpus_warning": false
  },
  "freshness_hours": {
   "this_run": {
-   "n": 34,
-   "p50": 36.0,
-   "p90": 36.0
+   "n": 13,
+   "p50": 35.5,
+   "p90": 35.5
   },
   "last_30_days": {
-   "n": 437,
-   "p50": 18.3,
-   "p90": 38.3
+   "n": 398,
+   "p50": 21.0,
+   "p90": 38.6
   },
   "definition": "first_seen (engine) minus the publication date the source states (date only, so up to 24 h of the figure is the date's own precision). Entries found on the engine's first run are excluded from last_30_days because they are backfill."
  },
- "proposals_new": 4,
- "deadlines": 152,
+ "proposals_new": 7,
+ "deadlines": 154,
  "coverage": [
   {
    "source": "eba-news",
-   "recall": 0.933,
+   "recall": 1.0,
    "in_period": 15,
-   "matched": 14,
+   "matched": 15,
    "error": null
   },
   {
@@ -81,8 +86,8 @@
   {
    "source": "amla-consultations",
    "recall": 1.0,
-   "in_period": 14,
-   "matched": 14,
+   "in_period": 15,
+   "matched": 15,
    "error": null
   }
  ],
@@ -90,19 +95,19 @@
   "cards": 400,
   "tiers": {
    "critical": 69,
-   "important": 195,
-   "info": 136
+   "important": 200,
+   "info": 131
   },
-  "news_cards": 171,
-  "news_dropped": 25,
-  "clustered_items": 538,
+  "news_cards": 173,
+  "news_dropped": 23,
+  "clustered_items": 546,
   "f028": {
-   "archive_items": 958,
+   "archive_items": 970,
    "before": {
-    "critical": 354,
-    "share": 0.37,
-    "informational": 194,
-    "distinct_stories": 334
+    "critical": 365,
+    "share": 0.376,
+    "informational": 196,
+    "distinct_stories": 344
    },
    "after": {
     "critical": 3,

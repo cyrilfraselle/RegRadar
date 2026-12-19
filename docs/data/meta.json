@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-18T11:56:35.696030",
+  "last_updated": "2026-12-19T11:28:10.402268",
   "last_run_counts": {
-    "total": 7,
-    "critical": 3,
-    "important": 4,
+    "total": 12,
+    "critical": 11,
+    "important": 1,
     "info": 0
   },
-  "archive_size": 958,
+  "archive_size": 970,
   "exec_summary": "",
   "timeline": [
     {
@@ -16,7 +16,7 @@
       "type": "report",
       "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114",
       "basis": "MiCA Art. 140(1)",
-      "days_away": 194
+      "days_away": 193
     },
     {
       "date": "2027-07-10",
@@ -25,7 +25,7 @@
       "type": "application",
       "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1624",
       "basis": "AMLR Art. 90 and Art. 32(1)",
-      "days_away": 204
+      "days_away": 203
     },
     {
       "date": "2027-07-10",
@@ -34,40 +34,40 @@
       "type": "deadline",
       "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1640",
       "basis": "AMLD6 Art. 78(1)",
-      "days_away": 204
+      "days_away": 203
     }
   ],
   "trends": [
     {
-      "theme": "MiCA/Crypto",
-      "this_week": 3,
-      "avg": 1.6,
-      "pct": 91,
+      "theme": "Market Infrastructure",
+      "this_week": 4,
+      "avg": 1.9,
+      "pct": 115,
       "arrow": "▲",
       "label": "RISING",
       "color": "#B91C1C",
-      "spark": "▁▄▁▄▄▄▁█",
+      "spark": "▁▃▃▅▁▃▃█",
       "values": [
         1,
         2,
+        2,
+        3,
         1,
         2,
         2,
-        2,
-        1,
-        3
+        4
       ],
       "weeks": 8
     },
     {
       "theme": "General",
-      "this_week": 3,
+      "this_week": 4,
       "avg": 2.1,
-      "pct": 40,
+      "pct": 87,
       "arrow": "▲",
       "label": "RISING",
       "color": "#B91C1C",
-      "spark": "▁▁▃█▁▁▂▃",
+      "spark": "▁▁▃█▁▁▂▅",
       "values": [
         1,
         1,
@@ -76,6 +76,27 @@
         1,
         1,
         2,
+        4
+      ],
+      "weeks": 8
+    },
+    {
+      "theme": "AML/CFT",
+      "this_week": 3,
+      "avg": 2.0,
+      "pct": 50,
+      "arrow": "▲",
+      "label": "RISING",
+      "color": "#B91C1C",
+      "spark": "██▁█▄▁▁█",
+      "values": [
+        3,
+        3,
+        1,
+        3,
+        2,
+        1,
+        1,
         3
       ],
       "weeks": 8
@@ -102,43 +123,22 @@
       "weeks": 8
     },
     {
-      "theme": "Market Infrastructure",
+      "theme": "Payments",
       "this_week": 2,
-      "avg": 1.9,
-      "pct": 8,
-      "arrow": "▬",
-      "label": "STABLE",
-      "color": "#6B7280",
-      "spark": "▁▄▄█▁▄▄▄",
+      "avg": 1.4,
+      "pct": 40,
+      "arrow": "▲",
+      "label": "RISING",
+      "color": "#B91C1C",
+      "spark": "▁▁▁▁████",
       "values": [
         1,
-        2,
-        2,
-        3,
+        1,
+        1,
         1,
         2,
         2,
-        2
-      ],
-      "weeks": 8
-    },
-    {
-      "theme": "AML/CFT",
-      "this_week": 2,
-      "avg": 2.0,
-      "pct": 0,
-      "arrow": "▬",
-      "label": "STABLE",
-      "color": "#6B7280",
-      "spark": "██▁█▄▁▁▄",
-      "values": [
-        3,
-        3,
-        1,
-        3,
         2,
-        1,
-        1,
         2
       ],
       "weeks": 8
@@ -207,22 +207,22 @@
       "weeks": 8
     },
     {
-      "theme": "Payments",
+      "theme": "MiCA/Crypto",
       "this_week": 1,
-      "avg": 1.4,
-      "pct": -30,
+      "avg": 1.6,
+      "pct": -36,
       "arrow": "▼",
       "label": "COOLING",
       "color": "#2563EB",
-      "spark": "▁▁▁▁███▁",
+      "spark": "▁█▁███▁▁",
       "values": [
         1,
-        1,
-        1,
+        2,
         1,
         2,
         2,
         2,
+        1,
         1
       ],
       "weeks": 8
@@ -402,7 +402,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 30,
-      "newest": "2026-12-15T13:03:24",
+      "newest": "2026-12-18T15:50:48",
       "status": "ok"
     },
     {
@@ -410,8 +410,8 @@
       "name": "AMLA — Consultations",
       "country": "EU",
       "kind": "primary",
-      "fetched": 18,
-      "newest": "2026-12-16T15:37:19",
+      "fetched": 19,
+      "newest": "2026-12-18T15:56:40",
       "status": "ok"
     },
     {
@@ -428,35 +428,35 @@
       "name": "BNB / NBB",
       "country": "BE",
       "kind": "primary",
-      "fetched": 20,
-      "newest": "2026-12-17T13:53:00",
-      "status": "ok"
+      "fetched": 0,
+      "newest": null,
+      "status": "error"
     },
     {
       "id": "bnb_publications",
       "name": "BNB / NBB — Publications",
       "country": "BE",
       "kind": "primary",
-      "fetched": 20,
-      "newest": "2026-12-09T09:00:00",
-      "status": "ok"
+      "fetched": 0,
+      "newest": null,
+      "status": "error"
     },
     {
       "id": "bnb_circulaires",
       "name": "BNB — Supervision (circulars, decisions)",
       "country": "BE",
       "kind": "primary",
-      "fetched": 10,
-      "newest": "2026-12-18T00:00:00",
-      "status": "ok"
+      "fetched": 0,
+      "newest": null,
+      "status": "error"
     },
     {
       "id": "eba_rss",
       "name": "EBA",
       "country": "EU",
       "kind": "primary",
-      "fetched": 17,
-      "newest": "2026-12-17T16:00:02",
+      "fetched": 23,
+      "newest": "2026-12-18T16:00:03",
       "status": "ok"
     },
     {
@@ -465,7 +465,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 15,
-      "newest": "2026-12-18T09:00:00",
+      "newest": "2026-12-18T14:00:00",
       "status": "ok"
     },
     {
@@ -501,7 +501,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 10,
-      "newest": "2026-12-18T11:55:37.434118",
+      "newest": "2026-12-19T11:26:52.262133",
       "status": "ok"
     },
     {
@@ -510,7 +510,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 10,
-      "newest": "2026-12-18T09:59:05",
+      "newest": "2026-12-18T14:01:51",
       "status": "ok"
     },
     {
@@ -528,7 +528,7 @@
       "country": "BE",
       "kind": "primary",
       "fetched": 30,
-      "newest": "2026-12-17T08:00:00",
+      "newest": "2026-12-18T13:40:00",
       "status": "ok"
     },
     {
