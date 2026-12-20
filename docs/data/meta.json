@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-19T11:28:10.402268",
+  "last_updated": "2026-12-20T11:34:06.566253",
   "last_run_counts": {
-    "total": 12,
-    "critical": 11,
+    "total": 1,
+    "critical": 0,
     "important": 1,
     "info": 0
   },
-  "archive_size": 970,
+  "archive_size": 971,
   "exec_summary": "",
   "timeline": [
     {
@@ -16,7 +16,7 @@
       "type": "report",
       "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114",
       "basis": "MiCA Art. 140(1)",
-      "days_away": 193
+      "days_away": 192
     },
     {
       "date": "2027-07-10",
@@ -25,7 +25,7 @@
       "type": "application",
       "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1624",
       "basis": "AMLR Art. 90 and Art. 32(1)",
-      "days_away": 203
+      "days_away": 202
     },
     {
       "date": "2027-07-10",
@@ -34,7 +34,7 @@
       "type": "deadline",
       "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1640",
       "basis": "AMLD6 Art. 78(1)",
-      "days_away": 203
+      "days_away": 202
     }
   ],
   "trends": [
@@ -54,27 +54,6 @@
         3,
         1,
         2,
-        2,
-        4
-      ],
-      "weeks": 8
-    },
-    {
-      "theme": "General",
-      "this_week": 4,
-      "avg": 2.1,
-      "pct": 87,
-      "arrow": "▲",
-      "label": "RISING",
-      "color": "#B91C1C",
-      "spark": "▁▁▃█▁▁▂▅",
-      "values": [
-        1,
-        1,
-        3,
-        6,
-        1,
-        1,
         2,
         4
       ],
@@ -244,6 +223,27 @@
         1,
         2,
         1,
+        1
+      ],
+      "weeks": 8
+    },
+    {
+      "theme": "General",
+      "this_week": 1,
+      "avg": 2.1,
+      "pct": -53,
+      "arrow": "▼",
+      "label": "COOLING",
+      "color": "#2563EB",
+      "spark": "▁▁▃█▁▁▂▁",
+      "values": [
+        1,
+        1,
+        3,
+        6,
+        1,
+        1,
+        2,
         1
       ],
       "weeks": 8
@@ -428,27 +428,27 @@
       "name": "BNB / NBB",
       "country": "BE",
       "kind": "primary",
-      "fetched": 0,
-      "newest": null,
-      "status": "error"
+      "fetched": 20,
+      "newest": "2026-12-17T13:53:00",
+      "status": "ok"
     },
     {
       "id": "bnb_publications",
       "name": "BNB / NBB — Publications",
       "country": "BE",
       "kind": "primary",
-      "fetched": 0,
-      "newest": null,
-      "status": "error"
+      "fetched": 20,
+      "newest": "2026-12-18T12:00:00",
+      "status": "ok"
     },
     {
       "id": "bnb_circulaires",
       "name": "BNB — Supervision (circulars, decisions)",
       "country": "BE",
       "kind": "primary",
-      "fetched": 0,
-      "newest": null,
-      "status": "error"
+      "fetched": 10,
+      "newest": "2026-12-18T00:00:00",
+      "status": "ok"
     },
     {
       "id": "eba_rss",
@@ -501,7 +501,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 10,
-      "newest": "2026-12-19T11:26:52.262133",
+      "newest": "2026-12-20T11:33:44.733541",
       "status": "ok"
     },
     {
@@ -510,7 +510,7 @@
       "country": "EU",
       "kind": "primary",
       "fetched": 10,
-      "newest": "2026-12-18T14:01:51",
+      "newest": "2026-12-20T09:51:15",
       "status": "ok"
     },
     {

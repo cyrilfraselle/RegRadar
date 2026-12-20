@@ -2,10 +2,100 @@
  "_meta": {
   "purpose": "Proposal stubs: inputs for human and fact-checker review of possible new or changed obligations. NOT obligations, never auto-published.",
   "method": "One stub per new or changed in-scope document version. Quotes are verbatim paragraphs (with locators) that carry normative wording and a topic tag; for a changed document only added paragraphs are quoted. 'may_touch' lists register obligations whose article the document cites or whose topic it shares.",
-  "generated": "2026-12-19T11:29:27+00:00",
-  "count": 130
+  "generated": "2026-12-20T11:35:23+00:00",
+  "count": 132
  },
  "proposals": [
+  {
+   "id": "prop-celex-32026D2842-8d8f7d5d",
+   "created": "2026-12-20T11:35:23+00:00",
+   "doc_id": "celex-32026D2842",
+   "source": "eurlex-cellar-ojl-recent",
+   "authority": "EU Publications Office (EUR-Lex data)",
+   "title": "Council Decision (CFSP) 2026/2842 of 17 December 2026 amending Decision 2012/642/CFSP concerning restrictive measures in view of the situation in Belarus and the involvement of Belarus in the Russian aggression against Ukraine",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2842",
+   "type": "legislation",
+   "status": "in force",
+   "change": "new",
+   "what_changed": {
+    "summary": "new document"
+   },
+   "topics": [
+    "sanctions"
+   ],
+   "may_touch": {
+    "obligations": [],
+    "topics": [
+     "sanctions"
+    ]
+   },
+   "quotes": [
+    {
+     "text": "In the interest of legal certainty and to prevent an undue or disproportionate impact on natural persons who are lawfully resident in the Union, the prohibition on providing crypto-asset services, issuing payment instruments, acquiring payment transactions or providing payment initiation services, and on issuing electronic money to Belarusian nationals or natural persons residing in Belarus, or to legal persons, entities or bodies established in Belarus, should not apply to natural persons having a temporary or permanent residence permit or holding an authorisation or permission to stay under the relevant national law of a Member State, or a member of the European Economic Area or of Switzerland.",
+     "loc": "amending Decision 2012/642/CFSP concerning restrictive measures in view of the s, para 28",
+     "topics": [
+      "crypto-assets",
+      "payments-emoney"
+     ],
+     "why": "normative wording (should) on crypto-assets, payments-emoney"
+    }
+   ],
+   "review_status": "needs-review"
+  },
+  {
+   "id": "prop-celex-32026R2829-bb8c9535",
+   "created": "2026-12-20T11:35:23+00:00",
+   "doc_id": "celex-32026R2829",
+   "source": "eurlex-cellar-ojl-recent",
+   "authority": "EU Publications Office (EUR-Lex data)",
+   "title": "Council Implementing Regulation (EU) 2026/2829 of 17 December 2026 implementing Regulation (EU) No 269/2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2829",
+   "type": "legislation",
+   "status": "in force",
+   "change": "new",
+   "what_changed": {
+    "summary": "new document"
+   },
+   "topics": [
+    "beneficial-ownership",
+    "reporting-str",
+    "sanctions",
+    "training"
+   ],
+   "may_touch": {
+    "obligations": [
+     {
+      "obligation_id": "AMLR-art24",
+      "why": [
+       "topic UBO"
+      ]
+     },
+     {
+      "obligation_id": "AMLR-art69",
+      "why": [
+       "topic STR/SAR"
+      ]
+     }
+    ],
+    "topics": [
+     "beneficial-ownership",
+     "reporting-str",
+     "sanctions",
+     "training"
+    ]
+   },
+   "quotes": [
+    {
+     "text": "In particular, the Council considers that 81 individuals and 80 entities should be added to the list of natural and legal persons, entities and bodies subject to restrictive measures set out in Annex I to Regulation (EU) No 269/2014.",
+     "loc": "implementing Regulation (EU) No 269/2014 concerning restrictive measures in resp, para 13",
+     "topics": [
+      "sanctions"
+     ],
+     "why": "normative wording (should) on sanctions"
+    }
+   ],
+   "review_status": "needs-review"
+  },
   {
    "id": "prop-celex-32026R2843-1222d3c0",
    "created": "2026-12-19T11:29:27+00:00",
