@@ -1,20 +1,27 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-20T11:35:23+00:00"
+  "generated": "2026-12-21T14:08:57+00:00"
  },
  "run": {
-  "duration_s": 176.6,
-  "requests": 81,
-  "bytes": 8213765,
+  "duration_s": 82.5,
+  "requests": 32,
+  "bytes": 1056558,
   "not_modified_304": 0,
   "retries": 0,
-  "http_errors": 1,
+  "http_errors": 8,
   "robots_blocked": 0,
-  "politeness_wait_s": 139.8,
+  "politeness_wait_s": 71.3,
   "budget": 220,
   "errors": [
-   "amla-instruments: HTTP 410"
+   "amla-instruments: HTTP 410",
+   "nbb-supervision-news: HTTP 403 (bot challenge page)",
+   "nbb-aml-decisions: HTTP 403 (bot challenge page)",
+   "nbb-news: HTTP 403 (bot challenge page)",
+   "doc celex-32026R2841: HTTP 404",
+   "doc celex-32026D2840: HTTP 404",
+   "doc celex-32026D2837: HTTP 404",
+   "doc celex-32026R2836: HTTP 404"
   ]
  },
  "sources": {
@@ -23,52 +30,53 @@
   "planned": 6,
   "blocked": 4,
   "excluded": 2,
-  "polled_this_run": 15,
-  "skipped_not_due": 3,
+  "polled_this_run": 11,
+  "skipped_not_due": 4,
   "health": {
-   "healthy": 18,
-   "failing": 1
+   "healthy": 15,
+   "failing": 1,
+   "degraded": 3
   }
  },
  "entries": {
-  "total": 850,
-  "in_scope": 312,
-  "new": 0,
-  "changed": 1,
+  "total": 871,
+  "in_scope": 320,
+  "new": 21,
+  "changed": 3,
   "withdrawn": 0,
   "pending_docs": 0
  },
  "documents": {
-  "total": 322,
-  "new": 2,
+  "total": 326,
+  "new": 4,
   "changed": 0,
   "unchanged": 0,
-  "errors": 0,
-  "paragraphs": 23988,
-  "corpus_bytes": 7814409,
+  "errors": 4,
+  "paragraphs": 24121,
+  "corpus_bytes": 7857830,
   "corpus_warning": false
  },
  "freshness_hours": {
   "this_run": {
-   "n": 0,
-   "p50": null,
-   "p90": null
+   "n": 19,
+   "p50": 14.1,
+   "p90": 14.1
   },
   "last_30_days": {
-   "n": 380,
-   "p50": 22.4,
+   "n": 386,
+   "p50": 20.0,
    "p90": 40.1
   },
   "definition": "first_seen (engine) minus the publication date the source states (date only, so up to 24 h of the figure is the date's own precision). Entries found on the engine's first run are excluded from last_30_days because they are backfill."
  },
- "proposals_new": 2,
- "deadlines": 154,
+ "proposals_new": 1,
+ "deadlines": 162,
  "coverage": [
   {
    "source": "eba-news",
-   "recall": 1.0,
+   "recall": 0.933,
    "in_period": 15,
-   "matched": 15,
+   "matched": 14,
    "error": null
   },
   {
@@ -90,19 +98,19 @@
   "cards": 400,
   "tiers": {
    "critical": 69,
-   "important": 199,
-   "info": 132
+   "important": 207,
+   "info": 124
   },
-  "news_cards": 173,
-  "news_dropped": 20,
+  "news_cards": 176,
+  "news_dropped": 14,
   "clustered_items": 546,
   "f028": {
-   "archive_items": 971,
+   "archive_items": 977,
    "before": {
-    "critical": 365,
-    "share": 0.376,
-    "informational": 196,
-    "distinct_stories": 344
+    "critical": 368,
+    "share": 0.377,
+    "informational": 198,
+    "distinct_stories": 347
    },
    "after": {
     "critical": 3,
