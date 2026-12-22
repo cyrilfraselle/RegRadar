@@ -3,13 +3,13 @@
   "purpose": "Recall check: items on the authority's own listing page compared with what the engine ingested from that authority (any source), over the period both cover.",
   "method": "Listing items dated before our oldest entry for the authority are out of period and not counted. A listing item is matched when an ingested entry has the same canonical URL, the same normalised title, or passes the story-similarity rule of regwatch_sources/dedupe.py.",
   "rerun": "python collect_sources.py --only <source ids> --coverage-only",
-  "generated": "2026-12-21T14:08:57+00:00"
+  "generated": "2026-12-22T13:26:45+00:00"
  },
  "checks": [
   {
    "source": "amla-consultations",
    "reference": "amla-consultations-list",
-   "checked": "2026-12-21T14:10:17+00:00",
+   "checked": "2026-12-22T13:28:00+00:00",
    "period_from": "2025-12-16",
    "listing_items": 15,
    "in_period": 15,
@@ -20,24 +20,29 @@
   {
    "source": "eba-news",
    "reference": "https://www.eba.europa.eu/publications-and-media/press-releases",
-   "checked": "2026-12-21T14:10:17+00:00",
+   "checked": "2026-12-22T13:28:00+00:00",
    "period_from": "2026-10-14",
    "listing_items": 15,
    "in_period": 15,
-   "matched": 14,
-   "recall": 0.933,
+   "matched": 13,
+   "recall": 0.867,
    "missed": [
     {
-     "title": "The EBA implements an efficient, transparent and comparable Pillar 3 disclosure framework, especially for SNCIs",
-     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-implements-efficient-transparent-and-comparable-pillar-3-disclosure-framework-especially-sncis",
-     "date": "2026-12-21"
+     "title": "​The EBA publishes amended Guidelines on limits on exposures to shadow banking entities",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-amended-guidelines-limits-exposures-shadow-banking-entities",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "​The EBA consults on streamlining the prior permission process for reducing own funds and eligible liabilities and recommends further changes to simplify the regulatory framework",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-streamlining-prior-permission-process-reducing-own-funds-and-eligible-liabilities-and",
+     "date": "2026-12-22"
     }
    ]
   },
   {
    "source": "esma-news",
    "reference": "https://www.esma.europa.eu/press-news/esma-news",
-   "checked": "2026-12-21T14:10:17+00:00",
+   "checked": "2026-12-22T13:28:00+00:00",
    "period_from": "",
    "listing_items": 10,
    "in_period": 10,
