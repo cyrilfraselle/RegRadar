@@ -1,20 +1,23 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-22T13:26:45+00:00"
+  "generated": "2026-12-23T13:04:19+00:00"
  },
  "run": {
-  "duration_s": 77.5,
-  "requests": 26,
-  "bytes": 1247457,
-  "not_modified_304": 0,
+  "duration_s": 90.2,
+  "requests": 31,
+  "bytes": 21226118,
+  "not_modified_304": 1,
   "retries": 0,
-  "http_errors": 2,
+  "http_errors": 5,
   "robots_blocked": 0,
-  "politeness_wait_s": 62.3,
+  "politeness_wait_s": 65.3,
   "budget": 220,
   "errors": [
-   "amla-instruments: HTTP 410"
+   "amla-instruments: HTTP 410",
+   "nbb-supervision-news: HTTP 403 (bot challenge page)",
+   "nbb-aml-decisions: HTTP 403 (bot challenge page)",
+   "nbb-news: HTTP 403 (bot challenge page)"
   ]
  },
  "sources": {
@@ -23,52 +26,53 @@
   "planned": 6,
   "blocked": 4,
   "excluded": 2,
-  "polled_this_run": 14,
+  "polled_this_run": 11,
   "skipped_not_due": 4,
   "health": {
-   "healthy": 18,
-   "failing": 1
+   "healthy": 15,
+   "failing": 1,
+   "degraded": 3
   }
  },
  "entries": {
-  "total": 867,
-  "in_scope": 322,
-  "new": 13,
-  "changed": 1,
+  "total": 882,
+  "in_scope": 326,
+  "new": 23,
+  "changed": 6,
   "withdrawn": 0,
   "pending_docs": 0
  },
  "documents": {
-  "total": 327,
-  "new": 1,
-  "changed": 0,
-  "unchanged": 0,
+  "total": 330,
+  "new": 3,
+  "changed": 2,
+  "unchanged": 1,
   "errors": 0,
-  "paragraphs": 24149,
-  "corpus_bytes": 7863850,
+  "paragraphs": 25072,
+  "corpus_bytes": 8224246,
   "corpus_warning": false
  },
  "freshness_hours": {
   "this_run": {
-   "n": 12,
-   "p50": 13.4,
-   "p90": 37.4
+   "n": 21,
+   "p50": 13.1,
+   "p90": 37.1
   },
   "last_30_days": {
-   "n": 398,
+   "n": 400,
    "p50": 20.0,
-   "p90": 39.4
+   "p90": 39.3
   },
   "definition": "first_seen (engine) minus the publication date the source states (date only, so up to 24 h of the figure is the date's own precision). Entries found on the engine's first run are excluded from last_30_days because they are backfill."
  },
- "proposals_new": 0,
+ "proposals_new": 2,
  "deadlines": 163,
  "coverage": [
   {
    "source": "eba-news",
-   "recall": 0.867,
+   "recall": 0.933,
    "in_period": 15,
-   "matched": 13,
+   "matched": 14,
    "error": null
   },
   {
@@ -90,19 +94,19 @@
   "cards": 400,
   "tiers": {
    "critical": 69,
-   "important": 207,
-   "info": 124
+   "important": 208,
+   "info": 123
   },
-  "news_cards": 178,
-  "news_dropped": 12,
-  "clustered_items": 548,
+  "news_cards": 179,
+  "news_dropped": 9,
+  "clustered_items": 553,
   "f028": {
-   "archive_items": 983,
+   "archive_items": 988,
    "before": {
-    "critical": 372,
-    "share": 0.378,
-    "informational": 201,
-    "distinct_stories": 351
+    "critical": 376,
+    "share": 0.381,
+    "informational": 202,
+    "distinct_stories": 355
    },
    "after": {
     "critical": 3,
