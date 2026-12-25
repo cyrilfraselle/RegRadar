@@ -5,7 +5,7 @@ Reviewer: CHECK stream (did not write the drafts). Sources: `docs/data/laws/3202
 Verdict key: **yes** = register as an obligation; **merge X** = fold into unit X; **no** = not a register item for an obliged entity; **split** = one unit holds several register items.
 
 ## Summary
-- 25 units reviewed: **16 yes**, **8 merge**, **1 no**, **0 split**. All 25 are tier 1.
+- 25 units reviewed: **22 yes**, **2 merge**, **1 no**, **0 split**. All 25 are tier 1.
 - Text check: all 25 draft texts occur verbatim in the law text (scripted check, whitespace and apostrophes normalised).
 - **`no`:** `AMLR-art80-p3` ("When limits already exist at national level which are below the limit set out in paragraph 1, they shall continue to apply"). The duty holder is the Member State (the second sentence: Member States notify those limits to the Commission by 10 October 2024). Draft `binds: obliged_entity` is wrong. It is context for Art. 80(1) (EUR 10 000 cash limit for persons trading in goods or providing services): a firm must check whether a lower national cash limit applies. Do not register it as a firm duty.
 - **`binds` wrong on units marked yes:** `AMLR-art75-p5` draft says `obliged_entity, fiu`. The restriction on onward transmission binds the party that received the information (obliged entities in the partnership). The FIU is only a recipient in exception (b). Use `obliged_entity`.
