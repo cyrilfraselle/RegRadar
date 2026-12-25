@@ -1,17 +1,17 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-24T13:11:20+00:00"
+  "generated": "2026-12-25T12:59:10+00:00"
  },
  "run": {
-  "duration_s": 86.6,
-  "requests": 28,
-  "bytes": 1459248,
-  "not_modified_304": 1,
+  "duration_s": 70.2,
+  "requests": 23,
+  "bytes": 1186295,
+  "not_modified_304": 0,
   "retries": 0,
   "http_errors": 1,
   "robots_blocked": 0,
-  "politeness_wait_s": 63.6,
+  "politeness_wait_s": 59.3,
   "budget": 220,
   "errors": [
    "amla-instruments: HTTP 410"
@@ -33,16 +33,16 @@
  "entries": {
   "total": 871,
   "in_scope": 326,
-  "new": 3,
-  "changed": 6,
+  "new": 0,
+  "changed": 0,
   "withdrawn": 0,
   "pending_docs": 0
  },
  "documents": {
   "total": 330,
   "new": 0,
-  "changed": 2,
-  "unchanged": 2,
+  "changed": 0,
+  "unchanged": 0,
   "errors": 0,
   "paragraphs": 25072,
   "corpus_bytes": 8224450,
@@ -50,14 +50,14 @@
  },
  "freshness_hours": {
   "this_run": {
-   "n": 3,
-   "p50": 37.2,
-   "p90": 56.4
+   "n": 0,
+   "p50": null,
+   "p90": null
   },
   "last_30_days": {
-   "n": 390,
-   "p50": 22.0,
-   "p90": 40.1
+   "n": 376,
+   "p50": 22.8,
+   "p90": 40.9
   },
   "definition": "first_seen (engine) minus the publication date the source states (date only, so up to 24 h of the figure is the date's own precision). Entries found on the engine's first run are excluded from last_30_days because they are backfill."
  },
@@ -90,11 +90,11 @@
   "cards": 400,
   "tiers": {
    "critical": 69,
-   "important": 208,
-   "info": 123
+   "important": 207,
+   "info": 124
   },
-  "news_cards": 179,
-  "news_dropped": 8,
+  "news_cards": 178,
+  "news_dropped": 9,
   "clustered_items": 552,
   "f028": {
    "archive_items": 991,
