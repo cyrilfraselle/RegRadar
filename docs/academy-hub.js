@@ -771,7 +771,7 @@ Promise.all([getJSON('data/academy/curriculum.json'), getJSON('data/academy/expl
   render(false);
   if(location.hash==='#practice-rooms'){ var pr=document.getElementById('practice-rooms'); if(pr) pr.scrollIntoView(); }
 }).catch(function(e){
-  APP.innerHTML='<header class="head"><div><div class="kicker">REGRADAR ACADEMY</div><h1>The programme could not load</h1><p>Open this page from the RegRadar site (it reads small data files). The practice rooms still work: <a href="laundromat.html">Laundromat</a>, <a href="ownership.html">Ownership</a>, <a href="desk.html">The Desk</a>, <a href="workstation.html">Workstation</a>.</p></div></header>';
+  APP.innerHTML='<header class="head"><div><div class="kicker">REGRADAR ACADEMY</div><h1>The programme could not load</h1><p>Open this page from the RegRadar site (it reads small data files). The practice rooms still work: <a href="ownership.html">Ownership</a>, <a href="triage.html">The Queue</a>, <a href="shift.html">Night Shift</a>, <a href="casefile.html">Casefile</a>, <a href="workstation.html">Workstation</a>.</p></div></header>';
   if(window.console) console.warn('Academy: '+e.message);
 });
 })();
