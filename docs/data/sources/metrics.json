@@ -1,17 +1,17 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-27T12:36:07+00:00"
+  "generated": "2026-12-28T15:30:25+00:00"
  },
  "run": {
-  "duration_s": 217.6,
-  "requests": 78,
-  "bytes": 7708973,
+  "duration_s": 73.2,
+  "requests": 23,
+  "bytes": 1175320,
   "not_modified_304": 0,
   "retries": 0,
   "http_errors": 1,
   "robots_blocked": 0,
-  "politeness_wait_s": 137.3,
+  "politeness_wait_s": 59.2,
   "budget": 220,
   "errors": [
    "amla-instruments: HTTP 410"
@@ -23,18 +23,18 @@
   "planned": 6,
   "blocked": 4,
   "excluded": 2,
-  "polled_this_run": 15,
-  "skipped_not_due": 3,
+  "polled_this_run": 14,
+  "skipped_not_due": 4,
   "health": {
    "healthy": 18,
    "failing": 1
   }
  },
  "entries": {
-  "total": 871,
+  "total": 874,
   "in_scope": 326,
-  "new": 0,
-  "changed": 0,
+  "new": 3,
+  "changed": 2,
   "withdrawn": 0,
   "pending_docs": 0
  },
@@ -50,12 +50,12 @@
  },
  "freshness_hours": {
   "this_run": {
-   "n": 0,
-   "p50": null,
-   "p90": null
+   "n": 3,
+   "p50": 15.5,
+   "p90": 15.5
   },
   "last_30_days": {
-   "n": 342,
+   "n": 345,
    "p50": 24.4,
    "p90": 41.6
   },
@@ -95,14 +95,14 @@
   },
   "news_cards": 178,
   "news_dropped": 8,
-  "clustered_items": 552,
+  "clustered_items": 554,
   "f028": {
-   "archive_items": 991,
+   "archive_items": 993,
    "before": {
-    "critical": 377,
-    "share": 0.38,
-    "informational": 203,
-    "distinct_stories": 356
+    "critical": 378,
+    "share": 0.381,
+    "informational": 204,
+    "distinct_stories": 355
    },
    "after": {
     "critical": 3,
