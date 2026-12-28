@@ -665,7 +665,7 @@
       "who": [
         "other"
       ],
-      "what": "If you are a natural person practising a regulated profession as an employee of a legal person, the AML/CFT requirements apply to that legal person (your employer) rather than to you personally.",
+      "what": "If you are a natural person in one of the categories in Art. 3(3) (for example auditors, notaries, lawyers, estate agents) and you work as an employee of a legal person, the AMLR requirements apply to that legal person (your employer), not to you personally.",
       "deadline": "2027-07-10",
       "status": "scheduled",
       "legal_basis": "AMLR Art. 15",
@@ -692,7 +692,7 @@
         "fund",
         "other"
       ],
-      "what": "If a branch or subsidiary sits in a non-EU country with weaker AML/CFT rules, the parent must make it comply with the AMLR (or equivalent). If local law blocks compliance, take additional measures to handle the risk and tell your home supervisor; the supervisor may require you to stop business or close the operation.",
+      "what": "If a branch or subsidiary sits in a non-EU country with weaker AML/CFT rules, the parent must make it comply with the AMLR (or equivalent). If local law blocks compliance, take additional measures to handle the risk and tell your home supervisor; if the home supervisor considers the measures insufficient it must take additional supervisory action, including requiring the group not to enter into business relationships, to terminate existing ones or not to undertake transactions, or to close down its operations in that country.",
       "deadline": "2027-07-10",
       "status": "scheduled",
       "legal_basis": "AMLR Art. 17",
@@ -704,11 +704,11 @@
       "sub_requirements": [
         "Third-country branches and subsidiaries comply with the AMLR or equivalent, including data protection requirements",
         "Where local law prevents compliance: additional measures to handle the risk, and inform the home supervisor",
-        "Supervisor may require no new business, termination of relationships or closure of the operation if the measures are not sufficient"
+        "If the home supervisor considers the measures insufficient, it must take additional supervisory action, including requiring no business relationship, termination of existing ones or no transactions, or closure of the operation in the third country"
       ],
       "criticality": "medium",
       "academy_cases": [],
-      "who_note": "Only relevant for groups with branches or subsidiaries outside the EU. AMLA's draft technical standards on the additional measures are due by 10 July 2026 (Art. 17(3)); check their final form before relying on the detail."
+      "who_note": "Only relevant for groups with branches or subsidiaries outside the EU. AMLA was due to submit draft technical standards on these additional measures by 10 July 2026 (Art. 17(3)); check whether they have been adopted (not verified in this repository)."
     },
     {
       "id": "AMLR-art51",
@@ -721,7 +721,7 @@
         "fund",
         "other"
       ],
-      "what": "For a corporate customer, the beneficial owners are the natural persons who own it directly or indirectly, or who control it directly or indirectly. Control by other means is identified separately and in parallel to ownership: you cannot stop at the ownership percentages.",
+      "what": "For a corporate customer, the beneficial owners are the natural persons who have a direct or indirect ownership interest in it (25% or more, Art. 52), or who control it directly or indirectly. Control by other means is identified separately and in parallel to ownership: you cannot stop at the ownership percentages.",
       "deadline": "2027-07-10",
       "status": "scheduled",
       "legal_basis": "AMLR Art. 51",
@@ -751,7 +751,7 @@
         "fund",
         "other"
       ],
-      "what": "An ownership interest means 25% or more of the shares, voting rights or other ownership interest, direct or indirect. Indirect holdings are calculated by multiplying percentages along each chain and adding the chains together; every level of the structure counts. Entities where ownership cannot be calculated are handled through control instead.",
+      "what": "An ownership interest means 25% or more of the shares, voting rights or other ownership interest, direct or indirect. Indirect holdings are calculated by multiplying percentages along each chain and adding the chains together (unless Art. 54 applies, see the next entry); every level of the structure counts. Legal entities other than corporate entities, where it is not appropriate or possible to calculate ownership, are handled through control by other means (Art. 53(3) and (4)); foundation-type entities under Art. 57 follow Art. 57 instead.",
       "deadline": "2027-07-10",
       "status": "scheduled",
       "legal_basis": "AMLR Art. 52",
@@ -759,18 +759,18 @@
       "priority": "high",
       "source_url": "law.html?celex=32024R1624&art=52",
       "detected": "2026-09-29",
-      "verbatim": "‘an ownership interest in the corporate entity’ shall mean direct or indirect ownership of 25 % or more of the shares or voting rights or other ownership interest in the corporate entity, including rights to a share of profits, other internal resources or liquidation balance. The indirect ownership shall be calculated by multiplying the shares or voting rights or other ownership interests held by the intermediate entities in the chain of entities in which the beneficial owner holds shares or voting rights and by adding together the results from those various chains, unless Article 54 applies. For the purposes of assessing whether an ownership interest exists in the corporate entity, all shareholdings on every level of ownership shall be taken into account. [...] In the case of legal entities other than corporate entities, for which, having regard to their form and structure, it is not appropriate or possible to calculate ownership, the beneficial owners shall be the natural persons who control via other means, directly or indirectly, the legal entity",
+      "verbatim": "‘an ownership interest in the corporate entity’ shall mean direct or indirect ownership of 25 % or more of the shares or voting rights or other ownership interest in the corporate entity, including rights to a share of profits, other internal resources or liquidation balance. The indirect ownership shall be calculated by multiplying the shares or voting rights or other ownership interests held by the intermediate entities in the chain of entities in which the beneficial owner holds shares or voting rights and by adding together the results from those various chains, unless Article 54 applies. For the purposes of assessing whether an ownership interest exists in the corporate entity, all shareholdings on every level of ownership shall be taken into account. [...] In the case of legal entities other than corporate entities, for which, having regard to their form and structure, it is not appropriate or possible to calculate ownership, the beneficial owners shall be the natural persons who control via other means, directly or indirectly, the legal entity, pursuant to Article 53(3) and (4), except where Article 57 applies.",
       "sub_requirements": [
         "Threshold: 25% or more of shares, voting rights or other ownership interest (including profit and liquidation rights)",
         "Indirect ownership: multiply along each chain, then add the chains together",
         "All shareholdings on every level are taken into account",
-        "Non-corporate entities where ownership cannot be calculated: identify those who control by other means"
+        "Legal entities other than corporate entities where ownership cannot be calculated: identify those who control by other means (Art. 53(3) and (4)), except where Art. 57 applies"
       ],
       "criticality": "high",
       "academy_cases": [
         "OWN-01"
       ],
-      "who_note": "The Commission may lower the threshold (max 15%, or below 25% on a risk basis) for categories of higher-risk corporate entities by delegated act after 10 July 2029 (Art. 52(2)); none exists today."
+      "who_note": "By 10 July 2029 the Commission must assess whether a lower threshold is appropriate for categories of higher-risk corporate entities identified by Member States and, if it concludes so, adopt delegated acts (Art. 52(2)): at most 15%, or a higher figure below 25% if it concludes on the basis of risk that this is more proportionate. None has been adopted (not verified beyond the repo text)."
     },
     {
       "id": "AMLR-art53",
@@ -783,7 +783,7 @@
         "fund",
         "other"
       ],
-      "what": "Control means the possibility to exercise significant influence and impose relevant decisions in the entity. Control through ownership means 50% plus one. Control by other means always includes a majority of voting rights, the right to appoint or remove most of the board, relevant veto rights, and decisions on profit distribution; it may also arise from agreements, family relationships or nominee arrangements.",
+      "what": "Control means the possibility to exercise significant influence and impose relevant decisions in the entity. Control through ownership means 50% plus one. Control by other means in any case includes the possibility to exercise: a majority of the voting rights (corporate entities), the right to appoint or remove a majority of the board or similar body, relevant veto or decision rights attached to the share, or decisions on profit distribution or shifts of assets; it may also arise from agreements, family relationships or nominee arrangements.",
       "deadline": "2027-07-10",
       "status": "scheduled",
       "legal_basis": "AMLR Art. 53",
@@ -794,7 +794,7 @@
       "verbatim": "‘control of the legal entity’ means the possibility to exercise, directly or indirectly, significant influence and impose relevant decisions within the legal entity; [...] ‘control through ownership interest of the corporate entity’ means direct or indirect ownership of 50 % plus one of the shares or voting rights or other ownership interest in the corporate entity. [...] Control of the legal entity via other means shall in any case include the possibility to exercise: (a) in the case of a corporate entity, the majority of the voting rights in the corporate entity, whether or not shared by persons acting in concert; (b) the right to appoint or remove a majority of the members of the board or the administrative, management or supervisory body or similar officers of the legal entity; (c) relevant veto rights or decision rights attached to the share of the corporate entity; (d) decisions regarding distribution of profit of the legal entity or leading to a shift in assets in the legal entity. [...] formal or informal agreements with owners, members or the legal entities, provisions in the articles of association, partnership agreements, syndication agreements, or equivalent documents or agreements depending on the specific characteristics of the legal entity, as well as voting arrangements; (b) relationships between family members; (c) use of formal or informal nominee arrangements.",
       "sub_requirements": [
         "Control through ownership interest: 50% plus one of shares or voting rights",
-        "Control via other means always includes: majority of voting rights, board appointment or removal rights, relevant veto or decision rights, profit-distribution decisions",
+        "Control via other means in any case includes the possibility to exercise: majority of voting rights, board appointment or removal rights, relevant veto or decision rights, profit-distribution or asset-shift decisions",
         "Other means may include agreements, articles of association, voting arrangements, family relationships and nominee arrangements",
         "Indirect control: direct control identified on each level of the structure"
       ],
@@ -814,7 +814,7 @@
         "fund",
         "other"
       ],
-      "what": "In a multi-layered structure where ownership and control sit on different layers of a chain, the beneficial owners include the people who control an entity that holds a direct ownership interest, and the people who own an interest in an entity that controls the corporate entity: so a person can be a beneficial owner without reaching 25% by the multiplication method.",
+      "what": "In a multi-layered structure where ownership and control sit on different layers of a chain, the beneficial owners include the people who control an entity that holds a direct ownership interest, and the people who own an interest in an entity that controls the corporate entity. In that situation Art. 54 decides who the beneficial owners are, instead of the multiplication method in Art. 52(1).",
       "deadline": "2027-07-10",
       "status": "scheduled",
       "legal_basis": "AMLR Art. 54",
@@ -884,11 +884,11 @@
       "sub_requirements": [
         "Identify founders, management and supervisory body members, beneficiaries and any other controller",
         "Where a position is held by a legal entity, also identify that entity's beneficial owners",
-        "Beneficiaries not yet determined: identify the class and its characteristics (Art. 59)"
+        "Beneficiaries not yet determined: identify the class and its general characteristics (Art. 59; not for discretionary trusts under Art. 58)"
       ],
       "criticality": "medium",
       "academy_cases": [],
-      "who_note": "The list of entity types covered is notified by each Member State; check the national list for the foreign or domestic entity you are dealing with."
+      "who_note": "Each Member State must notify the Commission, by 10 October 2027, the types of legal entity covered by this article (Art. 57(3)); once published, use that list to decide whether a foreign or domestic entity falls here. Until then, judge by whether the entity is similar to an express trust, such as a foundation."
     },
     {
       "id": "AMLR-art58",
@@ -929,7 +929,7 @@
         "fund",
         "other"
       ],
-      "what": "As a legal entity yourself, hold adequate, accurate and up-to-date beneficial ownership information, give it to obliged entities doing CDD on you, report it to the central register without undue delay (changes within 28 calendar days), verify it at least annually, and keep records of the steps taken if no beneficial owner can be identified.",
+      "what": "If your firm is a legal entity created in the Union, hold adequate, accurate and up-to-date beneficial ownership information, give it to obliged entities doing CDD on you, report it to the central register without undue delay (changes within 28 calendar days), verify it at least annually, and keep records of the actions taken if, having exhausted all means, no beneficial owner is identified or there is substantial and justified uncertainty about the persons identified. Your beneficial owners and the entities in your structure must give you the information you need (Art. 63(2)). If no owner is identified, you also give the statement and senior managing officials' details of Art. 63(4) and keep that information for 5 years after dissolution (Art. 63(6)).",
       "deadline": "2027-07-10",
       "status": "scheduled",
       "legal_basis": "AMLR Art. 63",
@@ -937,13 +937,13 @@
       "priority": "high",
       "source_url": "law.html?celex=32024R1624&art=63",
       "detected": "2026-09-29",
-      "verbatim": "All legal entities created in the Union shall obtain and hold adequate, accurate and up-to-date beneficial ownership information. Legal entities shall provide, in addition to information about their legal owners, information on the beneficial owners to obliged entities where the obliged entities are applying customer due diligence measures in accordance with Chapter III. [...] A legal entity shall report beneficial ownership information to the central register without undue delay after its creation. Any change to that information shall be reported to the central register without undue delay and, in any case, within 28 calendar days thereof. The legal entity shall regularly verify that it holds up-to-date information on its beneficial ownership. As a minimum, such verification shall be performed annually [...]. [...] legal entities shall keep records of the actions taken in order to identify their beneficial owners. [...] Legal entities shall make the information collected pursuant to this Article available, upon request and without delay, to competent authorities.",
+      "verbatim": "All legal entities created in the Union shall obtain and hold adequate, accurate and up-to-date beneficial ownership information. Legal entities shall provide, in addition to information about their legal owners, information on the beneficial owners to obliged entities where the obliged entities are applying customer due diligence measures in accordance with Chapter III. [...] A legal entity shall report beneficial ownership information to the central register without undue delay after its creation. Any change to that information shall be reported to the central register without undue delay and, in any case, within 28 calendar days thereof. The legal entity shall regularly verify that it holds up-to-date information on its beneficial ownership. As a minimum, such verification shall be performed annually [...]. [...] legal entities shall keep records of the actions taken in order to identify their beneficial owners. [...] a statement that there is no beneficial owner or that the beneficial owners could not be determined, accompanied by a justification [...] the details of all natural persons who hold the position of senior managing officials in the legal entity [...] Legal entities shall make the information collected pursuant to this Article available, upon request and without delay, to competent authorities.",
       "sub_requirements": [
         "Obtain and hold adequate, accurate and up-to-date beneficial ownership information",
         "Provide beneficial ownership information to obliged entities applying CDD",
         "Report to the central register without undue delay; changes within 28 calendar days",
         "Verify the information at least annually",
-        "Where no beneficial owner can be identified: keep records of the actions taken and give the Art. 63(4) statement and senior managing officials' details",
+        "Where, having exhausted all means, no beneficial owner is identified or there is substantial and justified uncertainty: keep records of the actions taken and give the Art. 63(4) statement and senior managing officials' details (kept 5 years after dissolution, Art. 63(6))",
         "Make the information available to competent authorities upon request and without delay"
       ],
       "criticality": "high",
