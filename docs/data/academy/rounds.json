@@ -955,7 +955,7 @@
         "text": "Health data about a customer appears in a document and the firm wants to process it.",
         "hint": "Hint: it concerns special categories of personal data.",
         "answer": "dat",
-        "why": "Special categories of data may be processed only to the extent strictly necessary for preventing money laundering and terrorist financing, with the safeguards in Art. 76(2) and (3).",
+        "why": "Special categories of data, such as health data, may be processed only to the extent strictly necessary for preventing money laundering and terrorist financing, with the safeguards in Art. 76(2).",
         "cite": {
           "celex": "32024R1624",
           "art": "76",
@@ -1050,7 +1050,7 @@
         {
           "id": "c8",
           "kicker": "What is shared",
-          "text": "Only information on the customer, risk factors, transactions and suspicions, and only as far as necessary, is exchanged.",
+          "text": "Only the kinds of information listed in the Regulation (for example information on the customer, on transactions, on risk factors and on suspicions), and only as far as necessary, is exchanged.",
           "answer": "shr",
           "why": "Information exchanged is limited to a list of kinds of information, and only to the extent necessary for the partnership's activities.",
           "cite": {
@@ -1293,13 +1293,13 @@
       "id": "d-records",
       "module": "records-data",
       "title": "Delete my data",
-      "text": "Brindle Pay, a fictional payment and e-money firm. A former customer closed their account three years ago and writes: 'Delete everything you hold about me.' The AML file is the only thing left. What do you do?",
+      "text": "Brindle Pay, a fictional payment and e-money firm. A former customer closed their account three years ago, which ended the business relationship, and writes: 'Delete everything you hold about me.' The AML file is the only thing left. What do you do?",
       "options": [
         {
           "id": "a",
-          "label": "Explain that the AML records are kept until five years after the relationship ended, then deleted, and check whether other law requires anything longer",
+          "label": "Explain that the AML records are kept until five years after the relationship ended and the personal data are then deleted, and check whether other law or a competent authority requires longer retention",
           "verdict": "best",
-          "consequence": "The five-year period runs from the end of the business relationship, and personal data are deleted when it expires, without prejudice to retention periods under other law.",
+          "consequence": "The five-year period runs from the end of the business relationship. The firm then deletes the personal data, without prejudice to retention periods under other Union law or national law, and competent authorities may require further retention, case by case, for up to 5 more years (Art. 77(3)). This is not legal advice about data-subject requests: ask the data protection officer.",
           "cite": {
             "celex": "32024R1624",
             "art": "77",
@@ -1310,7 +1310,7 @@
           "id": "b",
           "label": "Delete the whole file now to respect the request",
           "verdict": "poor",
-          "consequence": "The AMLR requires the firm to keep the due diligence documents and the other records for five years from the end of the relationship, so deleting after three years is too early.",
+          "consequence": "The AMLR requires the firm to keep the due diligence documents and the other records for five years from the end of the relationship, so deleting three years after the relationship ended is too early.",
           "cite": {
             "celex": "32024R1624",
             "art": "77",
@@ -1321,7 +1321,7 @@
           "id": "c",
           "label": "Keep the file for ever, to be safe",
           "verdict": "poor",
-          "consequence": "When the five-year period expires, the firm deletes the personal data, unless another legal act or national law requires otherwise. Keeping it for ever is not what the rule says.",
+          "consequence": "When the five-year period expires, the firm deletes the personal data, without prejudice to retention periods under other Union law or national law, and to further retention that a competent authority requires case by case. Keeping it for ever is not what the rule says.",
           "cite": {
             "celex": "32024R1624",
             "art": "77",
