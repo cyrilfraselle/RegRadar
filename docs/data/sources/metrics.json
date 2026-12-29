@@ -1,17 +1,17 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-28T15:30:25+00:00"
+  "generated": "2026-12-29T14:28:41+00:00"
  },
  "run": {
-  "duration_s": 73.2,
+  "duration_s": 76.9,
   "requests": 23,
-  "bytes": 1175320,
+  "bytes": 1167905,
   "not_modified_304": 0,
   "retries": 0,
   "http_errors": 1,
   "robots_blocked": 0,
-  "politeness_wait_s": 59.2,
+  "politeness_wait_s": 59.3,
   "budget": 220,
   "errors": [
    "amla-instruments: HTTP 410"
@@ -31,9 +31,9 @@
   }
  },
  "entries": {
-  "total": 874,
+  "total": 889,
   "in_scope": 326,
-  "new": 3,
+  "new": 18,
   "changed": 2,
   "withdrawn": 0,
   "pending_docs": 0
@@ -50,13 +50,13 @@
  },
  "freshness_hours": {
   "this_run": {
-   "n": 3,
-   "p50": 15.5,
-   "p90": 15.5
+   "n": 18,
+   "p50": 14.5,
+   "p90": 14.5
   },
   "last_30_days": {
-   "n": 345,
-   "p50": 24.4,
+   "n": 363,
+   "p50": 22.8,
    "p90": 41.6
   },
   "definition": "first_seen (engine) minus the publication date the source states (date only, so up to 24 h of the figure is the date's own precision). Entries found on the engine's first run are excluded from last_30_days because they are backfill."
