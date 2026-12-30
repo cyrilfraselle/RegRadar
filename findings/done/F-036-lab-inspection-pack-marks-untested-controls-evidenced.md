@@ -4,12 +4,12 @@ title: Inspection-pack lab calls controls and training "Evidenced" on mere exist
 area: compliance
 severity: P2
 risk: medium
-status: open
+status: done
 effort: S
 files:
   - docs/labs/001-inspection-pack/pack.js
 found: 2026-11-19
-fixed_by:
+fixed_by: max/inspection-pack-real
 ---
 
 ## Evidence
@@ -35,3 +35,5 @@ assessment has a decision. Keep rule text in each row. Depends on F-035.
 ## How to verify
 Four demo controls without tests show "Gap: 4 never tested"; the green pill
 appears only after tests are recorded in the workspace.
+
+fixed: 2026-12-30, max/inspection-pack-real
