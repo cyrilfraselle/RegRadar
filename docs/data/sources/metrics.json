@@ -1,20 +1,23 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-30T13:36:34+00:00"
+  "generated": "2026-12-31T13:51:31+00:00"
  },
  "run": {
-  "duration_s": 78.1,
+  "duration_s": 76.5,
   "requests": 26,
-  "bytes": 1134261,
+  "bytes": 912436,
   "not_modified_304": 2,
   "retries": 0,
-  "http_errors": 1,
+  "http_errors": 4,
   "robots_blocked": 0,
-  "politeness_wait_s": 62.3,
+  "politeness_wait_s": 62.4,
   "budget": 220,
   "errors": [
-   "amla-instruments: HTTP 410"
+   "amla-instruments: HTTP 410",
+   "nbb-supervision-news: HTTP 403 (bot challenge page)",
+   "nbb-aml-decisions: HTTP 403 (bot challenge page)",
+   "nbb-news: HTTP 403 (bot challenge page)"
   ]
  },
  "sources": {
@@ -23,18 +26,19 @@
   "planned": 6,
   "blocked": 4,
   "excluded": 2,
-  "polled_this_run": 14,
+  "polled_this_run": 11,
   "skipped_not_due": 4,
   "health": {
-   "healthy": 18,
-   "failing": 1
+   "healthy": 15,
+   "failing": 1,
+   "degraded": 3
   }
  },
  "entries": {
-  "total": 873,
-  "in_scope": 318,
-  "new": 2,
-  "changed": 3,
+  "total": 871,
+  "in_scope": 316,
+  "new": 0,
+  "changed": 2,
   "withdrawn": 0,
   "pending_docs": 0
  },
@@ -50,19 +54,19 @@
  },
  "freshness_hours": {
   "this_run": {
-   "n": 2,
-   "p50": 13.6,
-   "p90": 13.6
+   "n": 0,
+   "p50": null,
+   "p90": null
   },
   "last_30_days": {
-   "n": 345,
-   "p50": 24.4,
+   "n": 334,
+   "p50": 22.8,
    "p90": 41.6
   },
   "definition": "first_seen (engine) minus the publication date the source states (date only, so up to 24 h of the figure is the date's own precision). Entries found on the engine's first run are excluded from last_30_days because they are backfill."
  },
  "proposals_new": 0,
- "deadlines": 155,
+ "deadlines": 153,
  "coverage": [
   {
    "source": "eba-news",
@@ -90,8 +94,8 @@
   "cards": 400,
   "tiers": {
    "critical": 69,
-   "important": 199,
-   "info": 132
+   "important": 197,
+   "info": 134
   },
   "news_cards": 175,
   "news_dropped": 11,
