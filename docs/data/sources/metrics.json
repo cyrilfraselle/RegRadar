@@ -1,23 +1,20 @@
 {
  "_meta": {
   "purpose": "Numbers for this run of the RegWatch engine v2. Generated; see strategy/scraper-audit.md for definitions.",
-  "generated": "2026-12-31T13:51:31+00:00"
+  "generated": "2027-01-01T14:26:42+00:00"
  },
  "run": {
-  "duration_s": 76.5,
+  "duration_s": 73.7,
   "requests": 26,
-  "bytes": 912436,
+  "bytes": 1137301,
   "not_modified_304": 2,
   "retries": 0,
-  "http_errors": 4,
+  "http_errors": 1,
   "robots_blocked": 0,
-  "politeness_wait_s": 62.4,
+  "politeness_wait_s": 62.3,
   "budget": 220,
   "errors": [
-   "amla-instruments: HTTP 410",
-   "nbb-supervision-news: HTTP 403 (bot challenge page)",
-   "nbb-aml-decisions: HTTP 403 (bot challenge page)",
-   "nbb-news: HTTP 403 (bot challenge page)"
+   "amla-instruments: HTTP 410"
   ]
  },
  "sources": {
@@ -26,19 +23,18 @@
   "planned": 6,
   "blocked": 4,
   "excluded": 2,
-  "polled_this_run": 11,
+  "polled_this_run": 14,
   "skipped_not_due": 4,
   "health": {
-   "healthy": 15,
-   "failing": 1,
-   "degraded": 3
+   "healthy": 18,
+   "failing": 1
   }
  },
  "entries": {
-  "total": 871,
+  "total": 873,
   "in_scope": 316,
-  "new": 0,
-  "changed": 2,
+  "new": 2,
+  "changed": 4,
   "withdrawn": 0,
   "pending_docs": 0
  },
@@ -54,12 +50,12 @@
  },
  "freshness_hours": {
   "this_run": {
-   "n": 0,
-   "p50": null,
-   "p90": null
+   "n": 2,
+   "p50": 38.4,
+   "p90": 38.4
   },
   "last_30_days": {
-   "n": 334,
+   "n": 320,
    "p50": 22.8,
    "p90": 41.6
   },
@@ -97,7 +93,7 @@
    "important": 197,
    "info": 134
   },
-  "news_cards": 175,
+  "news_cards": 174,
   "news_dropped": 11,
   "clustered_items": 555,
   "f028": {
