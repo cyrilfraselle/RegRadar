@@ -65,6 +65,8 @@ html{scroll-behavior:smooth}
 .trk h3{font-size:16.5px;letter-spacing:-.01em;line-height:1.25}
 .trk h3 a{color:var(--text);text-decoration:none}
 .trk h3 a:hover{color:var(--accent);text-decoration:underline}
+.trk h3 a,.lvl-end h3 a{display:inline-flex;align-items:center;min-height:44px}
+.fine a{display:inline-block;padding:12px 2px}
 .trk p{color:var(--text-2);font-size:14px;margin-top:3px}
 .trk-meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
 .dots{display:inline-flex;gap:4px;align-items:center}
