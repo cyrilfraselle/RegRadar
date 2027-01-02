@@ -4,12 +4,12 @@ title: Inspection-pack lab reads retired storage keys, so it never sees controls
 area: compliance
 severity: P2
 risk: medium
-status: open
+status: done
 effort: S
 files:
   - docs/labs/001-inspection-pack/pack.js
 found: 2026-11-19
-fixed_by:
+fixed_by: max/inspection-pack-real
 ---
 
 ## Evidence
@@ -40,3 +40,5 @@ Keep the read-only rule (never write) and the "No data" state.
 ## How to verify
 Repeat the reproduction above: the pack shows "Reading this device only", and
 Policies, Issues and Controls rows show counts matching the module pages.
+
+fixed: 2026-12-30, max/inspection-pack-real
