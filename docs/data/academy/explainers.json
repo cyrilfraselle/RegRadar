@@ -4740,6 +4740,356 @@
      ]
     }
    ]
+  },
+  {
+   "id": "records-data",
+   "title": "Records, personal data and answering the authorities",
+   "scenes": [
+    {
+     "title": "What the firm keeps",
+     "caption": "The firm retains a copy of the documents and information obtained in customer due diligence, a record of each assessment of a suspicion (whether or not a report to the FIU follows) and the supporting evidence and records of transactions. Records are kept as they are: not redacted.",
+     "items": [
+      {
+       "t": "box",
+       "x": 15,
+       "y": 30,
+       "w": 220,
+       "h": 60,
+       "text": "Customer due diligence\ncopies",
+       "tone": "brand",
+       "d": 0.2
+      },
+      {
+       "t": "box",
+       "x": 245,
+       "y": 30,
+       "w": 220,
+       "h": 60,
+       "text": "Assessments of\nsuspicion, with reasons",
+       "tone": "violet",
+       "d": 0.8
+      },
+      {
+       "t": "box",
+       "x": 15,
+       "y": 110,
+       "w": 220,
+       "h": 60,
+       "text": "Transaction records\nand evidence",
+       "tone": "brand",
+       "d": 1.4
+      },
+      {
+       "t": "box",
+       "x": 245,
+       "y": 110,
+       "w": 220,
+       "h": 60,
+       "text": "Not redacted",
+       "tone": "warn",
+       "d": 2.0
+      },
+      {
+       "t": "text",
+       "x": 240,
+       "y": 220,
+       "text": "Whether or not a report is made",
+       "tone": "mute",
+       "d": 2.4
+      }
+     ]
+    },
+    {
+     "title": "A copy, or a reference",
+     "caption": "A firm may keep a reference to information instead of a copy, but only if it can give the information immediately to competent authorities and the information cannot be modified or altered. It sets out in its internal procedures which categories it keeps by reference and how it retrieves them.",
+     "items": [
+      {
+       "t": "box",
+       "x": 15,
+       "y": 40,
+       "w": 210,
+       "h": 64,
+       "text": "Reference instead\nof a copy",
+       "tone": "brand",
+       "d": 0.2
+      },
+      {
+       "t": "box",
+       "x": 255,
+       "y": 40,
+       "w": 210,
+       "h": 64,
+       "text": "Provided immediately",
+       "tone": "ok",
+       "d": 0.9
+      },
+      {
+       "t": "box",
+       "x": 15,
+       "y": 130,
+       "w": 210,
+       "h": 64,
+       "text": "Cannot be altered",
+       "tone": "ok",
+       "d": 1.6
+      },
+      {
+       "t": "box",
+       "x": 255,
+       "y": 130,
+       "w": 210,
+       "h": 64,
+       "text": "Written in the\ninternal procedures",
+       "tone": "violet",
+       "d": 2.3
+      }
+     ]
+    },
+    {
+     "title": "Five years, then delete",
+     "caption": "The retention period is 5 years, counted from the end of the business relationship, from the occasional transaction, or from the refusal to enter into a relationship. When it ends, the firm deletes the personal data, without prejudice to retention periods in other Union law or national law. A competent authority can require further retention case by case, for no more than 5 more years.",
+     "items": [
+      {
+       "t": "box",
+       "x": 15,
+       "y": 100,
+       "w": 140,
+       "h": 70,
+       "text": "Relationship ends,\nor refusal",
+       "tone": "mute",
+       "d": 0.2
+      },
+      {
+       "t": "arrow",
+       "pts": [
+        155,
+        135,
+        185,
+        135
+       ],
+       "tone": "mute",
+       "d": 0.8,
+       "dur": 0.5
+      },
+      {
+       "t": "box",
+       "x": 185,
+       "y": 100,
+       "w": 110,
+       "h": 70,
+       "text": "5 years",
+       "tone": "brand",
+       "d": 1.0
+      },
+      {
+       "t": "arrow",
+       "pts": [
+        295,
+        135,
+        325,
+        135
+       ],
+       "tone": "mute",
+       "d": 1.6,
+       "dur": 0.5
+      },
+      {
+       "t": "box",
+       "x": 325,
+       "y": 100,
+       "w": 140,
+       "h": 70,
+       "text": "Delete personal\ndata",
+       "tone": "ok",
+       "d": 1.8
+      },
+      {
+       "t": "text",
+       "x": 240,
+       "y": 215,
+       "text": "Authority may require up to 5 more years, case by case",
+       "tone": "mute",
+       "d": 2.4
+      }
+     ]
+    },
+    {
+     "title": "Personal data, with limits",
+     "caption": "The firm may process special categories of personal data only to the extent strictly necessary to prevent money laundering and terrorist financing, with safeguards. Data collected under the AMLR is used only for that purpose, and commercial use is prohibited. Automated decisions on accepting or refusing a customer need meaningful human intervention, and the customer can ask for an explanation and challenge the decision.",
+     "items": [
+      {
+       "t": "box",
+       "x": 15,
+       "y": 40,
+       "w": 210,
+       "h": 64,
+       "text": "Strictly necessary,\nwith safeguards",
+       "tone": "brand",
+       "d": 0.2
+      },
+      {
+       "t": "box",
+       "x": 255,
+       "y": 40,
+       "w": 210,
+       "h": 64,
+       "text": "AML purpose only,\nnever commercial",
+       "tone": "crit",
+       "d": 0.9
+      },
+      {
+       "t": "box",
+       "x": 15,
+       "y": 130,
+       "w": 210,
+       "h": 64,
+       "text": "Human intervention\nin automated decisions",
+       "tone": "violet",
+       "d": 1.6
+      },
+      {
+       "t": "box",
+       "x": 255,
+       "y": 130,
+       "w": 210,
+       "h": 64,
+       "text": "Explain and challenge",
+       "tone": "ok",
+       "d": 2.3
+      },
+      {
+       "t": "text",
+       "x": 240,
+       "y": 235,
+       "text": "Not for a suspicious transaction report",
+       "tone": "mute",
+       "d": 2.7
+      }
+     ]
+    },
+    {
+     "title": "Answer the authorities",
+     "caption": "The firm has systems that let it respond fully and speedily to enquiries from its FIU or other competent authorities about whether it has had a business relationship with specified persons in the previous five years, and about its nature, through secure channels and with full confidentiality of the enquiries.",
+     "items": [
+      {
+       "t": "box",
+       "x": 15,
+       "y": 100,
+       "w": 130,
+       "h": 70,
+       "text": "FIU or competent\nauthority",
+       "tone": "violet",
+       "d": 0.2
+      },
+      {
+       "t": "arrow",
+       "pts": [
+        145,
+        135,
+        185,
+        135
+       ],
+       "tone": "mute",
+       "d": 0.8,
+       "dur": 0.5
+      },
+      {
+       "t": "box",
+       "x": 185,
+       "y": 100,
+       "w": 110,
+       "h": 70,
+       "text": "Secure\nchannel",
+       "tone": "brand",
+       "d": 1.0
+      },
+      {
+       "t": "arrow",
+       "pts": [
+        295,
+        135,
+        335,
+        135
+       ],
+       "tone": "mute",
+       "d": 1.6,
+       "dur": 0.5
+      },
+      {
+       "t": "box",
+       "x": 335,
+       "y": 100,
+       "w": 130,
+       "h": 70,
+       "text": "Full, speedy\nanswer",
+       "tone": "ok",
+       "d": 1.8
+      },
+      {
+       "t": "text",
+       "x": 240,
+       "y": 215,
+       "text": "Relationships in the previous five years",
+       "tone": "mute",
+       "d": 2.4
+      }
+     ]
+    },
+    {
+     "title": "What goes wrong",
+     "caption": "Common mistakes, as teaching examples: deleting files when an account closes, keeping everything for ever, closing alerts with no written reasons, and reusing AML data for marketing. Member States must ensure pecuniary sanctions for serious, repeated or systematic breaches of the record retention article (AMLD6 Art. 55(1)(d)).",
+     "items": [
+      {
+       "t": "box",
+       "x": 15,
+       "y": 40,
+       "w": 210,
+       "h": 64,
+       "text": "Deleted too early",
+       "tone": "crit",
+       "d": 0.2
+      },
+      {
+       "t": "box",
+       "x": 255,
+       "y": 40,
+       "w": 210,
+       "h": 64,
+       "text": "Kept for ever",
+       "tone": "crit",
+       "d": 0.8
+      },
+      {
+       "t": "box",
+       "x": 15,
+       "y": 130,
+       "w": 210,
+       "h": 64,
+       "text": "No reasons recorded",
+       "tone": "warn",
+       "d": 1.4
+      },
+      {
+       "t": "box",
+       "x": 255,
+       "y": 130,
+       "w": 210,
+       "h": 64,
+       "text": "Reused for marketing",
+       "tone": "warn",
+       "d": 2.0
+      },
+      {
+       "t": "text",
+       "x": 240,
+       "y": 235,
+       "text": "Teaching examples, not an exhaustive list",
+       "tone": "mute",
+       "d": 2.5
+      }
+     ]
+    }
+   ]
   }
  ]
 }

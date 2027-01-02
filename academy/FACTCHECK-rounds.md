@@ -351,6 +351,35 @@ Governance explainer, curriculum and wording rows checked in the PR-48 independe
 | Red flags and common mistakes (sales-line reporting, click-through training) | teaching examples, not law; not verified by a primary source |
 | `d-gov/a` "keep the checks in place while you escalate" | reworded, ok |
 
+
+## Game `g-records-rules`: Which rule is it? (sort, topic `records-data`, added 2026-12-24; independent check pending)
+
+Facts: AMLR Arts 76 to 78 only. Rules: record retention, personal data, answering authorities.
+
+| Key | Reason shown | Citation shown | Source checked | Verdict |
+|---|---|---|---|---|
+| `g-records-rules/p` | Obliged entities retain a copy of the documents and information obtained in customer due diligence, and records kept under Article 77 are not redacted. | Art. 77 para. 1 | AMLR Art. 77(1)(a) and last sentence of 77(1) | self-checked, independent check pending |
+| `g-records-rules/c1` | Article 77(3): the firm deletes personal data upon expiry of the five-year period, without prejudice to retention periods in other Union legal acts or national law complying with the GDPR. | Art. 77 para. 3 | AMLR Art. 77(3): deletion of personal data on expiry, without prejudice to other Union or national law | self-checked, independent check pending |
+| `g-records-rules/c2` | Article 76(1): processing is allowed to the extent strictly necessary, subject to the safeguards in paragraphs 2 and 3. | Art. 76 para. 1 | AMLR Art. 76(1) | self-checked, independent check pending |
+| `g-records-rules/c3` | Article 78: systems that enable the firm to respond fully and speedily to enquiries from its FIU or other competent authorities about relationships in the five years before the enquiry. | Art. 78 | AMLR Art. 78 | self-checked, independent check pending |
+| `g-records-rules/c4` | Article 76(4): processing on the basis of the AMLR is only for preventing money laundering and terrorist financing, and processing for commercial purposes is prohibited. | Art. 76 para. 4 | AMLR Art. 76(4) | self-checked, independent check pending |
+| `g-records-rules/c5` | Article 78: responses are given through secure channels and in a manner that ensures full confidentiality of the enquiries. | Art. 78 | AMLR Art. 78: secure channels, full confidentiality of the enquiries | self-checked, independent check pending |
+| `g-records-rules/c6` | Article 77(1)(b): the firm retains a record of the assessment, including the information and circumstances considered and the results, whether or not a report is made. | Art. 77 para. 1 | AMLR Art. 77(1)(b), referring to Art. 69(2) | self-checked, independent check pending |
+| `g-records-rules/c7` | Article 76(5)(b): decisions to enter, refuse or maintain a business relationship made by automated processes are subject to meaningful human intervention. | Art. 76 para. 5 | AMLR Art. 76(5)(b) | self-checked, independent check pending |
+| `g-records-rules/c8` | Article 77(2): the firm may keep a reference instead of a copy, provided it can provide the information immediately to competent authorities and the information cannot be modified or altered. The categories and retrieval procedures are set in its internal procedures. | Art. 77 para. 2 | AMLR Art. 77(2): reference instead of copy; categories and retrieval in internal procedures drawn up under Art. 9 | self-checked, independent check pending |
+
+### `d-records`: The storage clean-up (topic `records-data`, added 2026-12-24)
+
+Situation (fictional): Brindle Pay, a fictional payment and e-money firm. The data team proposes deleting files of customers whose accounts closed over a year ago.
+
+| Key | Option | Verdict shown | Consequence on screen | Citation shown | Source checked | Verdict |
+|---|---|---|---|---|---|---|
+| `d-records/a` | Keep the files for 5 years from the end of each relationship, then delete the personal data, unless other law requires longer | best | The information is retained for 5 years from the termination of the business relationship, and personal data is deleted when that period expires, without prejudice to retention periods in other Union law or national law. A competent authority can require further retention, case by case, for no more than 5 more years. | Art. 77 para. 3 | AMLR Art. 77(3): five years from termination; deletion of personal data on expiry; further retention by authorities up to 5 years. Option c: 'just in case' is not a ground in the article (a reading) | self-checked, independent check pending |
+| `d-records/b` | Agree: delete after a year, the account is closed | poor | The AMLR sets the retention period at 5 years from the end of the business relationship. Deleting after one year cuts it short, and the firm may not then be able to answer an enquiry about relationships in the previous five years. | Art. 77 para. 3 | AMLR Art. 77(3): five years from termination; deletion of personal data on expiry; further retention by authorities up to 5 years. Option c: 'just in case' is not a ground in the article (a reading) | self-checked, independent check pending |
+| `d-records/c` | Keep everything for ever, just in case | poor | Article 77(3) says obliged entities shall delete personal data upon expiry of the five-year period, without prejudice to retention periods in other Union law or national law. 'Just in case' is not a ground the article gives. | Art. 77 para. 3 | AMLR Art. 77(3): five years from termination; deletion of personal data on expiry; further retention by authorities up to 5 years. Option c: 'just in case' is not a ground in the article (a reading) | self-checked, independent check pending |
+
+Records-data explainer, curriculum and four questions: self-checked 2026-12-24 against AMLR Arts 76 to 78 and AMLD6 Art. 55(1)(d). Not covered here: partnerships for information sharing (Chapter VI), which remain a follow-up. Red flags and common mistakes are teaching examples, not law.
+
 ## Not verified by a primary source in this repository
 
 - The three-stage model (placement, layering, integration), structuring, and the layering and

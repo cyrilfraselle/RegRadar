@@ -3,8 +3,8 @@
   "name": "Academy curriculum",
   "version": 1,
   "purpose": "The AMLR programme: short topics in three levels (see programme.json). Each topic: film or explainer, risks, questions, Spot it, Decide and what the law says.",
-  "content_version": "1.2.0",
-  "content_date": "2026-11-17",
+  "content_version": "1.3.0",
+  "content_date": "2026-12-24",
   "content_version_note": "Semantic version of the teaching content (lessons, checks, law quotes). Bump it whenever a lesson, a check question or a law quote changes in substance. New completions record this version (AcademyProgress, key regradar-academy-training); certificates and the team register print it. Completions made before the field existed show 'not recorded'.",
   "evidence": {
    "art12": {
@@ -2022,6 +2022,196 @@
      "label": "Close relationships with customers",
      "quote": "shall inform the compliance officer of any close private or professional relationship established with the obliged entity’s customers or prospective customers and shall be prevented from undertaking any tasks related to the obliged entity’s compliance in relation to those customers.",
      "note": ""
+    }
+   ],
+   "reading": []
+  },
+  {
+   "id": "records-data",
+   "no": 12,
+   "title": "Records and personal data",
+   "short": "What the firm keeps and for how long, the limits on personal data, and answering enquiries from the FIU and competent authorities (Arts 76 to 78).",
+   "minutes": {
+    "watch": 2,
+    "risks": 1,
+    "check": 3,
+    "law": 3,
+    "practice": 0
+   },
+   "skill": "reg",
+   "learn": [
+    "What records the firm retains, and that they are not redacted",
+    "The five-year period, when it starts, and what happens to personal data when it ends",
+    "The limits on personal data and automated decisions, and the duty to answer the FIU and competent authorities"
+   ],
+   "explainer": "records-data",
+   "risks": {
+    "wrong": [
+     "Deleting customer files when an account closes, or keeping them for ever",
+     "No record of why an alert was closed without a report",
+     "A scoring tool that refuses applicants with no person reviewing the decision",
+     "No way to find out quickly whether the firm had a relationship with a named person"
+    ],
+    "consequences": [
+     {
+      "text": "Member States must ensure that pecuniary sanctions are imposed for serious, repeated or systematic breaches of Article 77 (Record retention) of the AMLR (AMLD6 Art. 55(1)(d)).",
+      "cite": {
+       "celex": "32024L1640",
+       "art": "55",
+       "para": "1"
+      }
+     },
+     {
+      "text": "Business effect (judgement): a firm that cannot show what it checked and why has little to put in front of its supervisor.",
+      "cite": null
+     }
+    ],
+    "redflags": [
+     "Closed alerts with no written reasons",
+     "Retention rules set by the storage team, not by the compliance procedures",
+     "Customer files with parts blacked out",
+     "Data collected for AML checks reused for marketing"
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "A firm keeps the customer due diligence file of a client whose relationship ended on 1 March 2030. When does the five-year retention period start?",
+     "options": [
+      "When the file was created",
+      "On 1 March 2030, the date the business relationship ended",
+      "When the supervisor next inspects",
+      "When the customer asks for the file"
+     ],
+     "answer": 1,
+     "why": "The five years start on the date of the termination of the business relationship, or the date of the occasional transaction, or the date of refusal to enter into a relationship or carry out a transaction.",
+     "law": {
+      "celex": "32024R1624",
+      "art": "77",
+      "para": "3"
+     },
+     "scenario": "Fictional example."
+    },
+    {
+     "type": "mcq",
+     "q": "A firm starts customer due diligence on an applicant, then refuses to onboard them. What happens to the file?",
+     "options": [
+      "It can be deleted straight away",
+      "It is retained: the five years run from the date of refusal",
+      "It is sent to the supervisor",
+      "It is kept for one year"
+     ],
+     "answer": 1,
+     "why": "A copy of the due diligence documents and information is retained, and the period runs from the date of refusal to enter into a business relationship or carry out an occasional transaction.",
+     "law": {
+      "celex": "32024R1624",
+      "art": "77",
+      "para": "3"
+     },
+     "scenario": "Fictional example."
+    },
+    {
+     "type": "mcq",
+     "q": "An analyst reviews an alert and decides, with reasons, that no report to the FIU is needed. What must the firm keep?",
+     "options": [
+      "Nothing: no report was made",
+      "A record of the assessment, including the information considered and the result, whether or not a report is made",
+      "Only the alert reference number",
+      "Only a copy of the report"
+     ],
+     "answer": 1,
+     "why": "The firm retains a record of the assessment, including the information and circumstances considered and its results, whether or not the assessment results in a report to the FIU.",
+     "law": {
+      "celex": "32024R1624",
+      "art": "77",
+      "para": "1"
+     },
+     "scenario": "Fictional example."
+    },
+    {
+     "type": "mcq",
+     "q": "A firm's automated tool refuses an applicant. What does the AMLR require for a decision like this?",
+     "options": [
+      "Nothing: automated decisions are free",
+      "Meaningful human intervention, and the customer may obtain an explanation and challenge the decision",
+      "The customer must be told which suspicion triggered it",
+      "The decision must be sent to the FIU"
+     ],
+     "answer": 1,
+     "why": "Automated decisions are allowed on conditions: the data is limited to data obtained in customer due diligence, a person meaningfully intervenes in decisions to enter, refuse or maintain a relationship, and the customer can obtain an explanation and challenge the decision, except in relation to a report to the FIU.",
+     "law": {
+      "celex": "32024R1624",
+      "art": "76",
+      "para": "5"
+     },
+     "scenario": "Fictional example."
+    }
+   ],
+   "practice": null,
+   "law": [
+    {
+     "celex": "32024R1624",
+     "art": "77",
+     "para": "1",
+     "label": "What must be retained",
+     "quote": "a copy of the documents and information obtained in the performance of customer due diligence pursuant to Chapter III, including information obtained through electronic identification means;",
+     "note": "First of four categories in Art. 77(1)."
+    },
+    {
+     "celex": "32024R1624",
+     "art": "77",
+     "para": "1",
+     "label": "Suspicion assessments are kept even when no report follows",
+     "quote": "a record of the assessment undertaken pursuant to Article 69(2), including the information and circumstances considered and the results of such assessment, whether or not such assessment results in a suspicious transaction report being made to the FIU, and a copy of the suspicion transaction report, if any;",
+     "note": ""
+    },
+    {
+     "celex": "32024R1624",
+     "art": "77",
+     "para": "1",
+     "label": "Records are not redacted",
+     "quote": "Obliged entities shall ensure that documents, information and records kept pursuant to this Article are not redacted.",
+     "note": ""
+    },
+    {
+     "celex": "32024R1624",
+     "art": "77",
+     "para": "3",
+     "label": "Five years, then deletion",
+     "quote": "The information referred to in paragraphs 1 and 2 shall be retained for a period of 5 years commencing on the date of the termination of the business relationship or on the date of the carrying out of the occasional transaction, or on the date of refusal to enter into a business relationship or carry out an occasional transaction. Without prejudice to retention periods for data collected for the purposes of other Union legal acts or national law complying with Regulation (EU) 2016/679, obliged entities shall delete personal data upon expiry of the five-year period.",
+     "note": ""
+    },
+    {
+     "celex": "32024R1624",
+     "art": "77",
+     "para": "3",
+     "label": "Further retention on request",
+     "quote": "Competent authorities may require further retention of the information referred to in the first subparagraph on a case-by-case basis, provided that such retention is necessary for the prevention, detection, investigation or prosecution of money laundering or terrorist financing. That further retention period shall not exceed 5 years.",
+     "note": ""
+    },
+    {
+     "celex": "32024R1624",
+     "art": "78",
+     "para": "",
+     "label": "Answering the FIU and competent authorities",
+     "quote": "Obliged entities shall have systems in place that enable them to respond fully and speedily to enquiries from their FIU or from other competent authorities, in accordance with national law, as to whether they are maintaining or have maintained, during a five-year period prior to that enquiry a business relationship with specified persons, and on the nature of that relationship, through secure channels and in a manner that ensures full confidentiality of the enquiries.",
+     "note": ""
+    },
+    {
+     "celex": "32024R1624",
+     "art": "76",
+     "para": "4",
+     "label": "Purpose limit for personal data",
+     "quote": "Personal data shall be processed by obliged entities on the basis of this Regulation only for the purposes of the prevention of money laundering and terrorist financing and shall not be further processed in a way that is incompatible with those purposes. The processing of personal data on the basis of this Regulation for commercial purposes shall be prohibited.",
+     "note": ""
+    },
+    {
+     "celex": "32024R1624",
+     "art": "76",
+     "para": "5",
+     "label": "Automated decisions",
+     "quote": "any decision to enter or refuse to enter into or maintain a business relationship with a customer or to carry out or refuse to carry out an occasional transaction for a customer, or to increase or decrease the extent of the customer due diligence measures applied pursuant to Article 20 of this Regulation, is subject to meaningful human intervention to ensure the accuracy and appropriateness of such a decision;",
+     "note": "Point (b) of Art. 76(5): the other conditions are in points (a) and (c)."
     }
    ],
    "reading": []

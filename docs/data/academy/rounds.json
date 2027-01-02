@@ -23,7 +23,8 @@
       "sanctions-screening": "Sanctions",
       "suspicious-transaction-reports": "STRs",
       "dora-mica-primer": "DORA, MiCA",
-      "governance": "Governance"
+      "governance": "Governance",
+      "records-data": "Records and data"
     }
   },
 
@@ -923,6 +924,165 @@
       "reading": [
         "AMLA guidelines on the extent of internal policies, procedures and controls (Art. 9(4), when published)"
       ]
+    },
+    {
+      "id": "g-records-rules",
+      "module": "records-data",
+      "type": "sort",
+      "title": "Which rule is it?",
+      "minutes": 2,
+      "intro": "Sort each duty under the article that sets it. The firm is a fictional payment and e-money firm. Three rules, three questions: what do we keep, what may we do with personal data, and how do we answer the authorities?",
+      "choices": [
+        {
+          "id": "rec",
+          "label": "Record retention",
+          "hint": "Art. 77"
+        },
+        {
+          "id": "dp",
+          "label": "Personal data",
+          "hint": "Art. 76"
+        },
+        {
+          "id": "enq",
+          "label": "Answering authorities",
+          "hint": "Art. 78"
+        }
+      ],
+      "practice": {
+        "id": "p",
+        "kicker": "Practice",
+        "text": "Keep a copy of the documents obtained in customer due diligence, and not redact it.",
+        "hint": "Hint: it is about what the firm keeps.",
+        "answer": "rec",
+        "why": "Obliged entities retain a copy of the documents and information obtained in customer due diligence, and records kept under Article 77 are not redacted.",
+        "cite": {
+          "celex": "32024R1624",
+          "art": "77",
+          "para": "1"
+        }
+      },
+      "cards": [
+        {
+          "id": "c1",
+          "kicker": "Keeping",
+          "text": "Delete personal data when the five-year retention period ends, without prejudice to other Union or national law that requires longer retention.",
+          "answer": "rec",
+          "why": "Article 77(3): the firm deletes personal data upon expiry of the five-year period, without prejudice to retention periods in other Union legal acts or national law complying with the GDPR.",
+          "cite": {
+            "celex": "32024R1624",
+            "art": "77",
+            "para": "3"
+          }
+        },
+        {
+          "id": "c2",
+          "kicker": "Using data",
+          "text": "Process special categories of personal data only to the extent strictly necessary to prevent money laundering and terrorist financing, with safeguards.",
+          "answer": "dp",
+          "why": "Article 76(1): processing is allowed to the extent strictly necessary, subject to the safeguards in paragraphs 2 and 3.",
+          "cite": {
+            "celex": "32024R1624",
+            "art": "76",
+            "para": "1"
+          }
+        },
+        {
+          "id": "c3",
+          "kicker": "Enquiries",
+          "text": "Have systems to tell the FIU, fully and speedily, whether the firm had a business relationship with a named person in the previous five years.",
+          "answer": "enq",
+          "why": "Article 78: systems that enable the firm to respond fully and speedily to enquiries from its FIU or other competent authorities about relationships in the five years before the enquiry.",
+          "cite": {
+            "celex": "32024R1624",
+            "art": "78",
+            "para": ""
+          }
+        },
+        {
+          "id": "c4",
+          "kicker": "Using data",
+          "text": "Do not use personal data collected under the AMLR for commercial purposes.",
+          "answer": "dp",
+          "why": "Article 76(4): processing on the basis of the AMLR is only for preventing money laundering and terrorist financing, and processing for commercial purposes is prohibited.",
+          "cite": {
+            "celex": "32024R1624",
+            "art": "76",
+            "para": "4"
+          }
+        },
+        {
+          "id": "c5",
+          "kicker": "Enquiries",
+          "text": "Answer through secure channels and in a way that keeps the enquiry fully confidential.",
+          "answer": "enq",
+          "why": "Article 78: responses are given through secure channels and in a manner that ensures full confidentiality of the enquiries.",
+          "cite": {
+            "celex": "32024R1624",
+            "art": "78",
+            "para": ""
+          }
+        },
+        {
+          "id": "c6",
+          "kicker": "Keeping",
+          "text": "Keep a record of the assessment of a suspicion, with the reasons, even when no report to the FIU follows.",
+          "answer": "rec",
+          "why": "Article 77(1)(b): the firm retains a record of the assessment, including the information and circumstances considered and the results, whether or not a report is made.",
+          "cite": {
+            "celex": "32024R1624",
+            "art": "77",
+            "para": "1"
+          }
+        },
+        {
+          "id": "c7",
+          "kicker": "Using data",
+          "text": "Make sure a person meaningfully reviews an automated decision to refuse a customer.",
+          "answer": "dp",
+          "why": "Article 76(5)(b): decisions to enter, refuse or maintain a business relationship made by automated processes are subject to meaningful human intervention.",
+          "cite": {
+            "celex": "32024R1624",
+            "art": "76",
+            "para": "5"
+          }
+        },
+        {
+          "id": "c8",
+          "kicker": "Keeping",
+          "text": "Replace a copy with a reference to the document, if the firm can give it to the authorities immediately and it cannot be altered.",
+          "answer": "rec",
+          "why": "Article 77(2): the firm may keep a reference instead of a copy, provided it can provide the information immediately to competent authorities and the information cannot be modified or altered. The categories and retrieval procedures are set in its internal procedures.",
+          "cite": {
+            "celex": "32024R1624",
+            "art": "77",
+            "para": "2"
+          }
+        }
+      ],
+      "remember": [
+        "The retention period is 5 years, counted from the end of the business relationship, the occasional transaction or the refusal. Then delete personal data.",
+        "Keep the record of every suspicion assessment, whether or not a report is made. Do not redact records.",
+        "Personal data collected for AML is used only for AML. Automated decisions on customers need meaningful human intervention.",
+        "Systems must let the firm answer the FIU and competent authorities fully and speedily, in confidence."
+      ],
+      "law": [
+        {
+          "celex": "32024R1624",
+          "art": "77",
+          "para": "3",
+          "label": "Five years, then deletion",
+          "quote": "The information referred to in paragraphs 1 and 2 shall be retained for a period of 5 years commencing on the date of the termination of the business relationship or on the date of the carrying out of the occasional transaction, or on the date of refusal to enter into a business relationship or carry out an occasional transaction. Without prejudice to retention periods for data collected for the purposes of other Union legal acts or national law complying with Regulation (EU) 2016/679, obliged entities shall delete personal data upon expiry of the five-year period."
+        },
+        {
+          "celex": "32024R1624",
+          "art": "78",
+          "para": "",
+          "label": "Answering the FIU and competent authorities",
+          "quote": "Obliged entities shall have systems in place that enable them to respond fully and speedily to enquiries from their FIU or from other competent authorities, in accordance with national law, as to whether they are maintaining or have maintained, during a five-year period prior to that enquiry a business relationship with specified persons, and on the nature of that relationship, through secure channels and in a manner that ensures full confidentiality of the enquiries."
+        }
+      ],
+      "reading": []
     }
   ],
 
@@ -1125,6 +1285,47 @@
             "celex": "32024R1624",
             "art": "11",
             "para": "4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d-records",
+      "module": "records-data",
+      "title": "The storage clean-up",
+      "text": "Brindle Pay, a fictional payment and e-money firm. To cut storage costs, the data team proposes deleting the files of customers whose accounts closed more than a year ago. The compliance officer asks what the AMLR says about the files.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Keep the files for 5 years from the end of each relationship, then delete the personal data, unless other law requires longer",
+          "verdict": "best",
+          "consequence": "The information is retained for 5 years from the termination of the business relationship, and personal data is deleted when that period expires, without prejudice to retention periods in other Union law or national law. A competent authority can require further retention, case by case, for no more than 5 more years.",
+          "cite": {
+            "celex": "32024R1624",
+            "art": "77",
+            "para": "3"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Agree: delete after a year, the account is closed",
+          "verdict": "poor",
+          "consequence": "The AMLR sets the retention period at 5 years from the end of the business relationship. Deleting after one year cuts it short, and the firm may not then be able to answer an enquiry about relationships in the previous five years.",
+          "cite": {
+            "celex": "32024R1624",
+            "art": "77",
+            "para": "3"
+          }
+        },
+        {
+          "id": "c",
+          "label": "Keep everything for ever, just in case",
+          "verdict": "poor",
+          "consequence": "Article 77(3) says obliged entities shall delete personal data upon expiry of the five-year period, without prejudice to retention periods in other Union law or national law. 'Just in case' is not a ground the article gives.",
+          "cite": {
+            "celex": "32024R1624",
+            "art": "77",
+            "para": "3"
           }
         }
       ]
