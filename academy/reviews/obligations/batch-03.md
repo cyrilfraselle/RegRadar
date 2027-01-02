@@ -1,0 +1,77 @@
+# Obligations review, batch 03 (queue ranks 51 to 75, tier 0)
+
+Reviewer: CHECK stream (did not write the drafts). Source: `docs/data/laws/32024R1624_EN.json`, Arts 18(2) s2 to 21(3). Draft records: `docs/data/obligations-draft.json`. Nothing is promoted to `obligations.json`; the MAX builder does that from these verdicts. Batches 01 and 02 are on review branches (PR 75, PR 80), not yet on `main`; batch 02 stopped at Art. 18(2) s1 and this batch continues from Art. 18(2) s2.
+
+Verdict key: **yes** = register as an obligation; **merge X** = fold into unit X; **no** = not a register item; **split** = one unit holds several register items.
+
+## Summary
+- 25 units reviewed: **18 yes** (of which `art19-p6` and `art20-p1` come with a split suggestion), **7 merge**, **0 no**.
+- Text check: all 25 draft texts occur verbatim in the AMLR text after normalising quote marks and spaces (scripted check).
+- `binds` wrong: `art18-p3-s2` (carries a spurious `member_state`; the text binds only the obliged entity), `art18-p4-s5` (`unspecified`, should be `obliged_entity`).
+- Topic tags wrong or doubtful: `art19-p5` (gambling) and `art19-p6` (customer definitions) are tagged `crypto`; nothing in the text concerns crypto-assets. `art18-*` tagged `cdd`: outsourcing is governance (`gov`), as already noted in batch 02. `art21-p3*` (record of CDD actions) fit `cdd`; `rec` (records) is plausible if a records topic exists.
+- Many units hold a **conditional or sector-specific** duty (Art. 19(2) to (6)). They must carry an `applies_to` so that, for example, a payment firm is not shown the gambling row.
+- Missing from the draft, present in the law text: Art. 18(1) sentence 1 (batch 02 note), Art. 18(7) (exception for collective investment undertakings), Art. 19(7), (8), (9), Art. 20(3), Art. 21(1) sentences 2 and 3, Art. 21(2) (see the end).
+- Repository checks (on `main`, c6c7c16): `node academy/verify.mjs` ok; `node tests/topics.test.mjs` 12/12; `python3 build_obligations.py` run, output not committed; `node tests/spine.test.mjs` 38/38.
+
+## Not a clean "yes" first
+
+| id | locator | verdict | issue | proposed fix |
+|---|---|---|---|---|
+| AMLR-art18-p3-s2 | Art. 18(3) | yes, binds wrong, dependency | `binds` has `member_state`; the list is a prohibition on the obliged entity only. The words "under any circumstances" are in the law, but Art. 18(7) makes a derogation for collective investment undertakings without legal personality (they may outsource points (c), (d), (e)). Do not write "never outsource" in plain language without that exception. Point (e) also has its own exception (outsourcing to another obliged entity of the same group in the same Member State). | binds `obliged_entity`; add dependency art18-p7; in plain wording keep "except where the law allows". |
+| AMLR-art18-p4-s5 | Art. 18(4) | merge art18-p4-s4, binds wrong | `unspecified`; the sentence fixes how often the entity checks. | binds `obliged_entity`. Quote "on the basis of the critical nature of the tasks outsourced"; the law sets no fixed interval. |
+| AMLR-art19-p5 | Art. 19(5) | yes, tag wrong | Tagged `cdd`, `crypto`. Applies to providers of gambling services. | topics `cdd`; `applies_to` = providers of gambling services. |
+| AMLR-art19-p6 | Art. 19(6) | yes (split suggested), tag wrong | Tagged `crypto`: wrong. One paragraph with five groups of obliged entities (goods traders, notaries and lawyers, real estate agents, payment initiation, crowdfunding). | topics `cdd`; either one row "Who counts as your customer" with `applies_to` per sector, or one row per sub-point (a) to (e). |
+| AMLR-art19-p3 | Art. 19(3) | yes, wording caution | A derogation from 19(1)(b) for crypto-asset service providers; below EUR 1 000 at least Art. 20(1)(a) (identify and verify the customer). Do not state "CASPs do CDD from EUR 1 000": they do CDD on all transactions, full above EUR 1 000. | State both limbs (a) and (b). |
+
+## All units
+
+| id | locator | register? | binds ok? | topic tags | proposed plain-language "what to do" | suggested register title | dependencies |
+|---|---|---|---|---|---|---|---|
+| AMLR-art18-p2-s2 | Art. 18(2) | yes | ok | `gov` (draft `cdd`) | Outsourcing does not move responsibility: you remain fully liable for any act or omission of the service provider connected to the outsourced tasks. | Liability stays with the obliged entity | art18-p1, p2 |
+| AMLR-art18-p3 | Art. 18(3) | yes | ok | `gov` | Do not outsource in a way that materially weakens your AML policies and procedures or the controls that test them (also under Reg. (EU) 2023/1113). | Outsourcing must not weaken compliance | Reg. (EU) 2023/1113 not in repo; "materially" is a judgement |
+| AMLR-art18-p3-s2 | Art. 18(3) | yes (own row) | wrong (extra `member_state`) | `gov` | Do not outsource: approving the business-wide risk assessment, approving internal policies and controls, deciding the customer's risk profile, deciding to enter a relationship or transaction, reporting to the FIU (with the group exception in (e)), approving the criteria for detecting suspicious transactions. | Tasks that cannot be outsourced | Art. 10(2), 9, 69, 74, 80 (all checked to exist); Art. 18(7) exception |
+| AMLR-art18-p4 | Art. 18(4) | yes | ok | `gov` | Before outsourcing, make sure the provider is sufficiently qualified for the task. | Check the provider is qualified | art18-p1 |
+| AMLR-art18-p4-s2 | Art. 18(4) | merge art18-p4 (or own row) | ok | `gov` | Make sure the provider and any sub-outsourcing provider apply your policies and procedures. | (Provider applies your policies) | art18-p4. Sub-outsourcing is in the text |
+| AMLR-art18-p4-s3 | Art. 18(4) | merge art18-p4-s2 | ok | `gov` | Set the conditions in a written agreement with the provider. | (Written outsourcing agreement) | none |
+| AMLR-art18-p4-s4 | Art. 18(4) | merge art18-p4-s2 | ok | `gov` | Run regular controls to check that the provider really applies your policies. | (Regular controls of the provider) | art18-p4-s5 |
+| AMLR-art18-p4-s5 | Art. 18(4) | merge art18-p4-s4 | wrong (`unspecified`) | `gov` | Set how often you check, based on how critical the outsourced tasks are. | (in Regular controls of the provider) | AMLA guidelines due 10 July 2027 (Art. 18(8), not an obligation of the entity) |
+| AMLR-art18-p5 | Art. 18(5) | yes | ok | `gov` | Do not outsource in a way that materially prevents supervisors from monitoring and retracing your compliance. | Outsourcing must stay supervisable | none |
+| AMLR-art18-p6 | Art. 18(6) | yes | ok | `gov` | Do not outsource AMLR tasks to providers in third countries identified under Section 2 of Chapter III, unless all conditions hold: same group, group applies rules fully compliant or equivalent, group supervised by the home Member State supervisor. | No outsourcing to high-risk third countries | "third countries identified pursuant to Section 2 of Chapter III" (list not in this unit); Directive (EU) 2024/1640 not in repo |
+| AMLR-art19-p1 | Art. 19(1) | yes (split in sub-rows (a) to (f) is possible) | ok | `cdd` | Apply CDD: when establishing a business relationship; for an occasional transaction of at least EUR 10 000 (single or linked); when taking part in creating legal entities or arrangements (and in ownership transfers for the Art. 3(3)(a) to (c) professions); on suspicion of ML/TF regardless of any threshold; on doubts about earlier identification data; on doubts that the person is the customer or authorised. | When to apply CDD | Art. 19(9) RTS (lower values, due 10 July 2026; whether adopted not verified here); Art. 3(3) |
+| AMLR-art19-p2 | Art. 19(2) | yes | ok | `cdd` | If you are a credit or financial institution other than a CASP, also apply CDD to an occasional transfer of funds of at least EUR 1 000 (single or linked). | CDD for transfers of funds from EUR 1 000 | Art. 3(9) of Reg. (EU) 2023/1113; `applies_to` credit and financial institutions excluding CASPs |
+| AMLR-art19-p3 | Art. 19(3) | yes | ok | `cdd`, `crypto` ok | If you are a CASP: CDD for occasional transactions of at least EUR 1 000; below that, at least identify and verify the customer (Art. 20(1)(a)). | CASP occasional transactions | `applies_to` CASPs |
+| AMLR-art19-p4 | Art. 19(4) | yes | ok | `cdd` (cash) | For occasional cash transactions of at least EUR 3 000 (single or linked), apply at least customer identification and verification (Art. 20(1)(a)). | Cash transactions from EUR 3 000 | Draft is a derogation from 19(1)(b); applies to all obliged entities |
+| AMLR-art19-p5 | Art. 19(5) | yes | ok | `cdd` (draft also `crypto`: wrong) | Gambling providers: also apply CDD when collecting winnings, wagering a stake, or both, in transactions of at least EUR 2 000 (single or linked). | Gambling: CDD from EUR 2 000 | `applies_to` gambling providers; Art. 19(8) allows identification at entry to premises (missing from draft) |
+| AMLR-art19-p6 | Art. 19(6) | yes (split suggested) | ok | `cdd` (draft also `crypto`: wrong) | Treat as your customers, besides the direct customer: the supplier of goods (for the listed traders), both parties (notaries, lawyers, estate agents), the merchant (payment initiation), the funding seeker and funder (crowdfunding). | Who counts as your customer | Art. 3(3)(e), (f), (i), (j) sector scope; `applies_to` per sub-point |
+| AMLR-art20-p1 | Art. 20(1) | yes (split suggested) | ok | `cdd`, `bo`, `pep`, `sanctions` ok | Apply all nine CDD measures (a) to (i): identify and verify the customer; identify the beneficial owners and understand the ownership and control structure; understand the purpose and intended nature; check targeted financial sanctions (including the 50 % ownership test for legal entities); understand the customer's business; ongoing monitoring; determine PEP status; identify the natural persons on whose behalf you act; verify who is authorised to act for the customer. | Customer due diligence measures | Art. 26 (ongoing monitoring), Chapter IV (beneficial owner), Section 4 (enhanced). Suggest one parent row plus nine sub-rows (a) to (i) so each can be assigned an owner and control |
+| AMLR-art20-p2 | Art. 20(2) | yes | ok | `cdd`, `gov` | Set how far each CDD measure goes by an individual risk analysis of the customer and relationship, using your business-wide risk assessment, Annex I variables and Annex II and III risk factors. | Risk-based extent of CDD | Art. 10; Annexes I to III (not checked in this batch) |
+| AMLR-art20-p2-s2 | Art. 20(2) | merge art20-p2 | ok | `cdd` | When you identify increased risk, apply enhanced due diligence under Section 4 of Chapter III. | (in Risk-based extent of CDD) | Section 4 (batch later) |
+| AMLR-art20-p4 | Art. 20(4) | yes | ok | `cdd`, `gov` | Be able, at all times, to show your supervisor that your CDD measures are appropriate to the identified risks. | Demonstrate appropriate CDD to supervisor | "at all times" is in the text. Art. 20(3) (AMLA guidelines due 10 July 2026) is not an entity obligation |
+| AMLR-art21-p1 | Art. 21(1) | yes | ok | `cdd`, `str` plausible | If you cannot complete CDD: do not carry out the transaction or establish the relationship, terminate the relationship, and consider a suspicious transaction report to the FIU under Art. 69. | If CDD cannot be completed | Sentences 2 and 3 (carve-outs for receiving funds and protecting assets) missing from the draft; Art. 21(2) exemption for legal professionals; Art. 69 |
+| AMLR-art21-p1-s4 | Art. 21(1) | yes (own row) | ok | `cdd` | Life insurance: as an alternative to terminating the relationship, where necessary, refrain from transactions including payouts to beneficiaries until CDD is complete. | Life insurance: alternative to termination | `applies_to` life insurance; "where necessary" is conditional |
+| AMLR-art21-p3 | Art. 21(3) | yes | ok | `cdd`, `rec` plausible | Keep a record of the CDD actions taken, with decisions, supporting documents and justifications. | Record of CDD actions | Retention rules are elsewhere (not in this unit); do not state a retention period here |
+| AMLR-art21-p3-s2 | Art. 21(3) | merge art21-p3 | ok | `cdd` | Update the documents, data and information you hold whenever CDD is reviewed under Art. 26. | (in Record of CDD actions) | Art. 26; the text ties updating to the review, it does not set an interval |
+| AMLR-art21-p3-s3 | Art. 21(3) | merge art21-p3 | ok | `cdd` | The record-keeping duty also applies when you refuse a business relationship, terminate one, or apply alternative measures. | (in Record of CDD actions) | art21-p1 |
+
+Counting: yes = art18-p2-s2, art18-p3, art18-p3-s2, art18-p4, art18-p5, art18-p6, art19-p1, art19-p2, art19-p3, art19-p4, art19-p5, art19-p6, art20-p1, art20-p2, art20-p4, art21-p1, art21-p1-s4, art21-p3 = 18. Merge = art18-p4-s2, art18-p4-s3, art18-p4-s4, art18-p4-s5, art20-p2-s2, art21-p3-s2, art21-p3-s3 = 7. No = 0. Total 25.
+
+Note: `art18-p4-s2` and `art21-p1-s4` may stay as own rows if the owner wants finer granularity.
+
+## Missing units (not in the draft, in the law text)
+- Art. 18(1) sentence 1 (permission to outsource): see batch 02.
+- Art. 18(7): derogation from Art. 18(3) for collective investment undertakings without legal personality, or with only a board of directors, that delegated subscriptions and fund collection to another entity: they may outsource Art. 18(3)(c), (d), (e) to one of their service providers. Needed to read Art. 18(3) correctly.
+- Art. 19(7): supervisors may exempt e-money (not reloadable, up to EUR 150, further conditions) from Art. 20(1)(a) to (c). Power of the supervisor, not an obligation; relevant for e-money issuers.
+- Art. 19(8): gambling providers may identify at entry to premises, provided transactions can be attributed to customers.
+- Art. 19(9) and Art. 20(3): AMLA tasks (RTS on lower thresholds, guidelines on risk variables), due 10 July 2026. Whether adopted: not verified.
+- Art. 21(1) sentences 2 and 3: termination does not prohibit receipt of funds (Art. 4(25) of Directive (EU) 2015/2366) due to the entity; a duty to protect customer assets does not require disposing of them.
+- Art. 21(2): paragraph 1 does not apply to legal professionals, auditors, external accountants and tax advisors when ascertaining the client's legal position or defending or representing the client, except in the cases (a) to (c). Without this the row `art21-p1` overstates the duty for these professions.
+
+## Other notes
+- Wording: Art. 19(1)(b) says "at least EUR 10 000"; Art. 19(2) and (3) "at least EUR 1 000"; Art. 19(4) "at least EUR 3 000"; Art. 19(5) "at least EUR 2 000". These figures are in the law text; keep them verbatim, mention "or the equivalent in national currency", and keep the "single operation or linked" wording.
+- Art. 19(4) is a floor ("at least" Art. 20(1)(a)), not a full CDD trigger; Art. 19(1)(b) still applies from EUR 10 000.
+- The existing verified register entries for these articles (if any) were not compared here.
+
+## What I could not verify
+- Contents of Annexes I to III, Art. 3(3) points beyond the cited letters, Art. 3(9) of Reg. (EU) 2023/1113, Directive (EU) 2024/1640 Chapter IV, Art. 4(25) of Directive (EU) 2015/2366: only the citations are checked; no external fetch made.
+- Whether the AMLA RTS and guidelines due 10 July 2026 (Arts 19(9), 20(3)) were adopted: not searched.
+- Whether Art. 18(6)'s third-country list under Section 2 of Chapter III matches the Commission list: not checked.
